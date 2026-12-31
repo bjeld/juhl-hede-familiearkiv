@@ -1,4 +1,4 @@
-import type { HistDate } from '../data/types';
+import type { HistDate, LifeEvent } from '../data/types';
 
 const MONTHS = ['januar', 'februar', 'marts', 'april', 'maj', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'december'];
 
@@ -60,4 +60,11 @@ export function precisionLabel(d: HistDate | undefined): string {
 export function sortKey(d: HistDate): number {
   if (d.year == null || d.precision === 'unknown') return Number.POSITIVE_INFINITY;
   return d.year * 10000 + (d.month ?? 0) * 100 + (d.day ?? 0) - (d.precision === 'before' ? 0.5 : 0);
+}
+
+const DAY_ORDER: Partial<Record<LifeEvent['type'], number>> = { fødsel: 0, dåb: 1, død: 3, begravelse: 4 };
+
+/** Kronologisk; på samme dato kommer fødsel før dåb og død før begravelse. */
+export function byDate(a: LifeEvent, b: LifeEvent): number {
+  return sortKey(a.date) - sortKey(b.date) || (DAY_ORDER[a.type] ?? 2) - (DAY_ORDER[b.type] ?? 2);
 }

@@ -18,7 +18,7 @@ const ENUMS = {
     'privat slægtstræ', 'folketælling', 'militært register', 'billede', 'faglitteratur', 'navneopslag', 'privat familiearkiv',
     'avisindeks', 'dødsannonce', 'mindeside', 'skoleberetning', 'fotoregistrering', 'familieoplysning', 'brugeroplysning', 'navneliste', 'katalog', 'arkivoversigt', 'arkivsøgning', 'søgning', 'vejledning',
   ],
-  lead: ['arkivspor', 'registerspor', 'negativt fund', 'adgangsproblem', 'misvisende fund', 'trukket tilbage', 'kildespor', 'søgespor', 'avisindeks', 'adgang og afgrænsning'],
+  lead: ['arkivspor', 'registerspor', 'negativt fund', 'adgangsproblem', 'misvisende fund', 'trukket tilbage', 'kildespor', 'søgespor', 'avisindeks', 'adgang og afgrænsning', 'afklaret'],
 };
 
 const LISTS = [
@@ -235,6 +235,12 @@ function redact(d: FamilyData, names: string[]): string[] {
     d.meta.caveat = 'Arkivet er under udarbejdelse. Nulevende og muligvis nulevende personer vises ikke.';
     out.push('meta.caveat: erstattet af en neutral tekst');
   }
+  // Et spørgsmål, der nævner en nulevende, giver ikke mening uden navnet og udelades helt.
+  d.openQuestions = d.openQuestions.filter((q) => {
+    if (!hit(q.question)) return true;
+    out.push(`spørgsmål ${q.id}: udeladt`);
+    return false;
+  });
   const dropped = new Set(d.sources.filter((s) => hit(s.title)).map((s) => s.id));
   d.sources = d.sources.filter((s) => !dropped.has(s.id));
   dropped.forEach((id) => out.push(`kilde ${id}: udeladt`));

@@ -263,7 +263,7 @@ export interface Correction {
   citations: Citation[];
 }
 
-export type LeadKind = 'arkivspor' | 'registerspor' | 'negativt fund' | 'adgangsproblem' | 'misvisende fund' | 'trukket tilbage' | 'kildespor' | 'søgespor' | 'avisindeks' | 'adgang og afgrænsning';
+export type LeadKind = 'arkivspor' | 'registerspor' | 'negativt fund' | 'adgangsproblem' | 'misvisende fund' | 'trukket tilbage' | 'kildespor' | 'søgespor' | 'avisindeks' | 'adgang og afgrænsning' | 'afklaret';
 
 export interface ResearchLead {
   id: string;

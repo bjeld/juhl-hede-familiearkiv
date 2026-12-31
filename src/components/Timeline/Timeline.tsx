@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { events } from '../../data/events';
 import { meta } from '../../data/family';
 import type { LifeEvent } from '../../data/types';
-import { formatDate, precisionLabel, sortKey } from '../../lib/dates';
+import { formatDate, precisionLabel, byDate } from '../../lib/dates';
 import { getPerson } from '../../lib/graph';
 import { CitationList } from '../common/Citations';
 import { StatusBadge } from '../common/StatusBadge';
@@ -63,7 +63,7 @@ export function TimelineList({ items, showPersons, currentPersonId, onSelectPers
 export function FamilyTimeline({ onSelectPerson }: { onSelectPerson: (id: string) => void }) {
   const [all, setAll] = useState(() => !events.some((e) => e.familyTimeline));
   const items = useMemo(
-    () => events.filter((e) => all || e.familyTimeline).sort((a, b) => sortKey(a.date) - sortKey(b.date)),
+    () => events.filter((e) => all || e.familyTimeline).sort(byDate),
     [all],
   );
   return (

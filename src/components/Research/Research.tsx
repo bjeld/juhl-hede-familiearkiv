@@ -22,6 +22,7 @@ const LEAD_LABEL: Record<string, string> = {
   søgespor: 'Søgespor',
   avisindeks: 'Avisfund',
   'adgang og afgrænsning': 'Adgang og afgrænsning',
+  afklaret: 'Afklaret',
 };
 
 const registerLeads = researchLeads.filter((l) => l.kind === 'registerspor');

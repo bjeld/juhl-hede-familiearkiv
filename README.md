@@ -40,7 +40,7 @@ Har familien bekræftet, at en person er død, skrives personens id i `scripts/c
 
 Er udgangspersonen nulevende, bliver vedkommende og de nulevende aner til kort, hvor der kun står "Nulevende" eller "Muligvis nulevende". Så hænger træet stadig sammen, og siden åbner på den nærmeste ane med navn.
 
-Importen fjerner også sætninger, noter og kilder, der nævner en udeladt person ved fulde navn eller fornavn, og giver ID'er med sådanne fornavne neutrale navne. Felter uden for formatet tages ikke med. Alt udeladt vises i importens rapport. Nævnes en nulevende i en titel, eller står der en e-mailadresse eller et telefonnummer, stopper importen.
+Importen fjerner også sætninger, noter, kilder og åbne spørgsmål, der nævner en udeladt person ved fulde navn eller fornavn, og giver ID'er med sådanne fornavne neutrale navne. Felter uden for formatet tages ikke med. Alt udeladt vises i importens rapport. Nævnes en nulevende i en anden titel, eller står der en e-mailadresse eller et telefonnummer, stopper importen.
 
 **Importen kan ikke genkende fornavne, som en afdød også har, omskrivninger eller personer på billeder. Læs derfor teksterne og se billederne igennem, før noget deles.**
 
@@ -94,7 +94,7 @@ Se et komplet eksempel i [`examples/family.example.json`](examples/family.exampl
 | `events.type` | `fødsel`, `dåb`, `navneændring`, `vielse`, `død`, `begravelse`, `uddannelse`, `erhverv`, `bopæl`, `flytning`, `registrering`, `fotografi`, `omtale` |
 | `unions.kind` | `ægteskab`, `forældrepar`, `partner/ægtefælle` |
 | `sources.kind` | `kirkebog`, `kommunalt register`, `fagbiografi`, `årbog`, `vejviser`, `trykt slægtshistorie`, `arkivregistrering`, `lokalhistorie`, `privat slægtstræ`, `folketælling`, `militært register`, `billede`, `faglitteratur`, `navneopslag`, `privat familiearkiv`, `avisindeks`, `dødsannonce`, `mindeside`, `skoleberetning`, `fotoregistrering`, `familieoplysning`, `brugeroplysning`, `navneliste`, `katalog`, `arkivoversigt`, `arkivsøgning`, `søgning`, `vejledning` |
-| `researchLeads.kind` | `arkivspor`, `registerspor`, `negativt fund`, `adgangsproblem`, `misvisende fund`, `trukket tilbage`, `kildespor`, `søgespor`, `avisindeks`, `adgang og afgrænsning` |
+| `researchLeads.kind` | `arkivspor`, `registerspor`, `negativt fund`, `adgangsproblem`, `misvisende fund`, `trukket tilbage`, `kildespor`, `søgespor`, `avisindeks`, `adgang og afgrænsning`, `afklaret` |
 
 ### Regler for den, der samler data
 

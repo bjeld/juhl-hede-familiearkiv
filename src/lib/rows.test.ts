@@ -49,6 +49,21 @@ describe('rækker i overblikket', () => {
     expect(rows[0]).toEqual(['tantefar', 'tantemor', 'første kone', 'farfar', 'farmor']);
   });
 
+  it('stiller svigerforældre over deres børn, når flere sidegrene har kendte forældre', () => {
+    const { rows } = computeRows(
+      'barn',
+      [union('far', 'mor'), union('farfar', 'farmor'), union('farfar', 'kone1'), union('onkel', 'tante'), union('tantefar', 'tantemor'), union('A1', 'A2'), union('B1', 'B2'), union('C1', 'C2'), union('D1', 'D2')],
+      [
+        pc('far', 'barn', 'far'), pc('mor', 'barn', 'mor'), pc('farfar', 'far', 'far'), pc('farmor', 'far', 'mor'), pc('farfar', 'onkel', 'far'), pc('farmor', 'onkel', 'mor'),
+        pc('tantefar', 'tante', 'far'), pc('tantemor', 'tante', 'mor'), pc('A1', 'tantefar', 'far'), pc('A2', 'tantefar', 'mor'), pc('B1', 'tantemor', 'far'), pc('B2', 'tantemor', 'mor'),
+        pc('C1', 'kone1', 'far'), pc('C2', 'kone1', 'mor'), pc('D1', 'farfar', 'far'), pc('D2', 'farfar', 'mor'),
+      ],
+      () => 0,
+    );
+    expect(rows[1]).toEqual(['tantefar', 'tantemor', 'kone1', 'farfar', 'farmor']);
+    expect(rows[0]).toEqual(['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'D1', 'D2']);
+  });
+
   it('sætter en person med to ægtefæller mellem dem', () => {
     const { rows } = computeRows('barn', [union('mand', 'kone1'), union('mand', 'kone2')], [pc('mand', 'barn', 'far'), pc('kone1', 'barn', 'mor')], () => 0);
     expect(rows[0]).toHaveLength(3);

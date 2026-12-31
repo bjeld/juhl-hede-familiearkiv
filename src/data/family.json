@@ -94,8 +94,7 @@
       "living": "no",
       "sideBranch": false,
       "uncertainties": [
-        "Død ikke bekræftet i originalkilde.",
-        "Klakring angiver august 1873 og 36 år. Dagstallet og årstallet i As skal kontrolleres mod dåben. Det private træ anslår ca. 1874."
+        "Dødsindførsel mangler. Fødselsåret ca. 1874 i det private træ afviger fra originalerne fra 1873 og 1898."
       ],
       "occupations": [
         {
@@ -264,8 +263,19 @@
         "Fødselsindførsel mangler.",
         "Dødsindførsel mangler."
       ],
+      "variants": [
+        {
+          "value": "Nielsine Jørgensen",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-as-1898-jens",
+              "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+            }
+          ]
+        }
+      ],
       "sex": "F",
-      "variants": [],
       "occupations": [],
       "residences": [],
       "group": "familie",
@@ -323,9 +333,7 @@
       "name": "Jensine Marie Rasmussen",
       "living": "no",
       "sideBranch": true,
-      "uncertainties": [
-        "Fødselsindførsel mangler."
-      ],
+      "uncertainties": [],
       "sex": "F",
       "variants": [],
       "occupations": [],
@@ -347,6 +355,97 @@
       "residences": [],
       "group": "familie",
       "fullName": "Jørgine Jørgensen"
+    },
+    {
+      "id": "michael-rasmussen-korby",
+      "name": "Michael Rasmussen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Michael Rasmussen"
+    },
+    {
+      "id": "grethe-hansen-korby",
+      "name": "Grethe Hansen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Grethe Hansen"
+    },
+    {
+      "id": "holger-hansen-overby",
+      "name": "Holger Christian Vilhelm Hansen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Holger Christian Vilhelm Hansen"
+    },
+    {
+      "id": "johanne-margrethe-joergensen",
+      "name": "Johanne Margrethe Jørgensen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Johanne Margrethe Jørgensen"
+    },
+    {
+      "id": "mads-nielsen-hojen",
+      "name": "Mads Nielsen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Mads Nielsen"
+    },
+    {
+      "id": "birgitte-christensen-hojen",
+      "name": "Birgitte Christensen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egen fødsel, vielsesdato og død er ikke kontrolleret.",
+        "Christensdatter på den private side. Se billedsporet og kontroller Højen 1873."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Birgitte Christensen"
     }
   ],
   "events": [
@@ -628,6 +727,10 @@
       "status": "kirkebog",
       "citations": [
         {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        },
+        {
           "sourceId": "src-as-vielse-christian-louise",
           "locator": "As Sogn, viede 1901, s. 173, opslag 120, nr. 7"
         }
@@ -699,14 +802,24 @@
       "place": "Kirkholm",
       "citations": [
         {
+          "sourceId": "src-as-1873-jens",
+          "locator": "As, fødte drenge 1873, opslag 36, s. 34, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
+        {
           "sourceId": "src-klakring-1909-9",
           "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
         }
       ],
       "status": "kirkebog",
       "date": {
+        "precision": "exact",
         "year": 1873,
-        "precision": "year"
+        "month": 8,
+        "day": 15
       },
       "familyTimeline": true
     },
@@ -807,6 +920,153 @@
         "precision": "exact",
         "month": 5,
         "day": 9
+      },
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-jens-jensine",
+      "type": "vielse",
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen",
+        "jensine-marie-rasmussen"
+      ],
+      "title": "Jens og Jensine bliver gift",
+      "place": "As Kirke",
+      "citations": [
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "precision": "exact",
+        "year": 1898,
+        "month": 10,
+        "day": 28
+      },
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-jens-hede-daab",
+      "type": "dåb",
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen"
+      ],
+      "title": "Jens bliver hjemmedøbt",
+      "place": "Kirkholm, As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-1873-jens",
+          "locator": "As, fødte drenge 1873, opslag 36, s. 34, nr. 9"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "precision": "exact",
+        "year": 1873,
+        "month": 8,
+        "day": 15
+      },
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-jensine-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "jensine-marie-rasmussen"
+      ],
+      "title": "Jensine Marie Rasmussen fødes",
+      "place": "Korby, As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-1878-jensine",
+          "locator": "As, fødte piger 1878, opslag 37, nr. 3"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "precision": "exact",
+        "year": 1878,
+        "month": 7,
+        "day": 19
+      },
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-jensine-daab",
+      "type": "dåb",
+      "personIds": [
+        "jensine-marie-rasmussen"
+      ],
+      "title": "Jensine bliver døbt",
+      "place": "As Kirke",
+      "citations": [
+        {
+          "sourceId": "src-as-1878-jensine",
+          "locator": "As, fødte piger 1878, opslag 37, nr. 3"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "precision": "exact",
+        "year": 1878,
+        "month": 9,
+        "day": 29
+      },
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-louise-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "louise-hansen"
+      ],
+      "title": "Louise Hansen fødes",
+      "place": "Overby, As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-1872-louise",
+          "locator": "As, fødte piger 1872, opslag 29, s. 81, nr. 5"
+        },
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "precision": "exact",
+        "year": 1872,
+        "month": 5,
+        "day": 28
+      },
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-christian-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "christian-madsen-nielsen"
+      ],
+      "title": "Christian Madsen Nielsen fødes",
+      "place": "Stubberup Mark, Højen Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "precision": "exact",
+        "year": 1873,
+        "month": 3,
+        "day": 7
       },
       "familyTimeline": false
     }
@@ -913,6 +1173,10 @@
       "status": "kirkebog",
       "citations": [
         {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        },
+        {
           "sourceId": "src-as-vielse-christian-louise",
           "locator": "As Sogn, viede 1901, s. 173, opslag 120, nr. 7"
         },
@@ -937,6 +1201,10 @@
       "status": "kirkebog",
       "citations": [
         {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
+        {
           "sourceId": "src-as-1902-kvinder",
           "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 2"
         },
@@ -952,7 +1220,8 @@
           "sourceId": "src-as-1909-nb",
           "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
         }
-      ]
+      ],
+      "marriageEventId": "ev-jens-jensine"
     },
     {
       "id": "u-hans-nielsine",
@@ -963,6 +1232,14 @@
       "kind": "ægteskab",
       "status": "kirkebog",
       "citations": [
+        {
+          "sourceId": "src-as-1873-jens",
+          "locator": "As, fødte drenge 1873, opslag 36, s. 34, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
         {
           "sourceId": "src-klakring-1909-9",
           "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
@@ -989,6 +1266,63 @@
         {
           "sourceId": "src-as-1909-nb",
           "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "u-foraeldre-jensine",
+      "partners": [
+        "michael-rasmussen-korby",
+        "grethe-hansen-korby"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1878-jensine",
+          "locator": "As, fødte piger 1878, opslag 37, nr. 3"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "Opslag 165, s. 220, nr. 4"
+        }
+      ]
+    },
+    {
+      "id": "u-foraeldre-louise",
+      "partners": [
+        "holger-hansen-overby",
+        "johanne-margrethe-joergensen"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1872-louise",
+          "locator": "As, fødte piger 1872, opslag 29, s. 81, nr. 5"
+        },
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "u-foraeldre-christian",
+      "partners": [
+        "mads-nielsen-hojen",
+        "birgitte-christensen-hojen"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
         }
       ]
     }
@@ -1229,6 +1563,14 @@
       "status": "kirkebog",
       "citations": [
         {
+          "sourceId": "src-as-1873-jens",
+          "locator": "As, fødte drenge 1873, opslag 36, s. 34, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
+        {
           "sourceId": "src-klakring-1909-9",
           "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
         },
@@ -1246,6 +1588,14 @@
       "unionId": "u-hans-nielsine",
       "status": "kirkebog",
       "citations": [
+        {
+          "sourceId": "src-as-1873-jens",
+          "locator": "As, fødte drenge 1873, opslag 36, s. 34, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
         {
           "sourceId": "src-klakring-1909-9",
           "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
@@ -1289,6 +1639,114 @@
         {
           "sourceId": "src-as-1909-nb",
           "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "pc-jensine-far",
+      "parentId": "michael-rasmussen-korby",
+      "childId": "jensine-marie-rasmussen",
+      "role": "far",
+      "unionId": "u-foraeldre-jensine",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1878-jensine",
+          "locator": "As, fødte piger 1878, opslag 37, nr. 3"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "Opslag 165, s. 220, nr. 4"
+        }
+      ]
+    },
+    {
+      "id": "pc-jensine-mor",
+      "parentId": "grethe-hansen-korby",
+      "childId": "jensine-marie-rasmussen",
+      "role": "mor",
+      "unionId": "u-foraeldre-jensine",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1878-jensine",
+          "locator": "As, fødte piger 1878, opslag 37, nr. 3"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "Opslag 165, s. 220, nr. 4"
+        }
+      ]
+    },
+    {
+      "id": "pc-louise-far",
+      "parentId": "holger-hansen-overby",
+      "childId": "louise-hansen",
+      "role": "far",
+      "unionId": "u-foraeldre-louise",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1872-louise",
+          "locator": "As, fødte piger 1872, opslag 29, s. 81, nr. 5"
+        },
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-louise-mor",
+      "parentId": "johanne-margrethe-joergensen",
+      "childId": "louise-hansen",
+      "role": "mor",
+      "unionId": "u-foraeldre-louise",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1872-louise",
+          "locator": "As, fødte piger 1872, opslag 29, s. 81, nr. 5"
+        },
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-christian-far",
+      "parentId": "mads-nielsen-hojen",
+      "childId": "christian-madsen-nielsen",
+      "role": "far",
+      "unionId": "u-foraeldre-christian",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-christian-mor",
+      "parentId": "birgitte-christensen-hojen",
+      "childId": "christian-madsen-nielsen",
+      "role": "mor",
+      "unionId": "u-foraeldre-christian",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1901-7",
+          "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
         }
       ]
     }
@@ -1781,15 +2239,6 @@
       "note": "Navnekolonner gennemset i originalen. Kun et udsnit af bindet."
     },
     {
-      "id": "src-aale-ft-1940",
-      "title": "Århus → Åle → Åle, 1940, opslag 1 af 482",
-      "kind": "folketælling",
-      "status": "folketaelling",
-      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=225487#225487,42565542",
-      "repository": "Danmarks Statistik, Rigsarkivet",
-      "note": "Forsiden af første skema læst. Ingen bestemt husstand identificeret."
-    },
-    {
       "id": "src-stroemming-359",
       "title": "Privat billedoversigt I359",
       "kind": "privat slægtstræ",
@@ -1806,6 +2255,240 @@
       "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I358.html",
       "repository": "Stroemming.dk",
       "note": "Fotograf, identitet og rettigheder skal afklares."
+    },
+    {
+      "id": "src-as-1873-jens",
+      "title": "As, fødte drenge 1873, opslag 36, s. 34, nr. 9",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=21637688#396421,74407647",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-as-1878-jensine",
+      "title": "As, fødte piger 1878, opslag 37, nr. 3",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=21637688#396427,74407824",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-as-1898-jens",
+      "title": "As, viede 1898, opslag 114, s. 167, nr. 8",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864618",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-as-1872-louise",
+      "title": "As, fødte piger 1872, opslag 29, s. 81, nr. 5",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=21637688#396427,74407816",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-as-1901-7",
+      "title": "As, viede 1901, opslag 120, s. 173, nr. 7",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864624",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-ft-aale-198",
+      "title": "Åle 1940, opslag 198 af 482, navnekolonnen, linje 1–5",
+      "kind": "folketælling",
+      "status": "folketaelling",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=225487#225487,42565739",
+      "repository": "Danmarks Statistik, Rigsarkivet",
+      "note": "Original læst. Begge voksne og tre børn genkendt ved navnekombinationen. Øvrige oplysninger udeladt."
+    },
+    {
+      "id": "src-orr-v-2",
+      "title": "Ørridslev, viede 1907–1929, opslag 2",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794333",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-3",
+      "title": "Ørridslev, viede 1907–1929, opslag 3",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794334",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-4",
+      "title": "Ørridslev, viede 1907–1929, opslag 4",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794335",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-5",
+      "title": "Ørridslev, viede 1907–1929, opslag 5",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794336",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-9",
+      "title": "Ørridslev, viede 1907–1929, opslag 9",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794340",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-10",
+      "title": "Ørridslev, viede 1907–1929, opslag 10",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794341",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-11",
+      "title": "Ørridslev, viede 1907–1929, opslag 11",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794342",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-12",
+      "title": "Ørridslev, viede 1907–1929, opslag 12",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794343",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-13",
+      "title": "Ørridslev, viede 1907–1929, opslag 13",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794344",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-14",
+      "title": "Ørridslev, viede 1907–1929, opslag 14",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794345",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-15",
+      "title": "Ørridslev, viede 1907–1929, opslag 15",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794346",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-16",
+      "title": "Ørridslev, viede 1907–1929, opslag 16",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794347",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-17",
+      "title": "Ørridslev, viede 1907–1929, opslag 17",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794348",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-18",
+      "title": "Ørridslev, viede 1907–1929, opslag 18",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794349",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-19",
+      "title": "Ørridslev, viede 1907–1929, opslag 19",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794350",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-20",
+      "title": "Ørridslev, viede 1907–1929, opslag 20",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794351",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-21",
+      "title": "Ørridslev, viede 1907–1929, opslag 21",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794352",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-orr-v-22",
+      "title": "Ørridslev, viede 1907–1929, opslag 22",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794353",
+      "repository": "Rigsarkivet",
+      "note": "Håndskrevet original læst i Arkivalieronline."
+    },
+    {
+      "id": "src-minjyske-ottosminde",
+      "title": "Christian Madsen Nielsen og Louise Hansen, afsnittet Billeder",
+      "kind": "privat slægtstræ",
+      "status": "sandsynlig",
+      "url": "https://minjyskeslaegt.dk/index.php?title=Christian_Madsen_Nielsen_%26_Louise_Hansen",
+      "repository": "Min jyske slægt",
+      "note": "Privat slægtsside. Kan have fælles ophav med Stroemming. Ingen gengivelsestilladelse dokumenteret."
+    },
+    {
+      "id": "src-ask-1921",
+      "title": "As-Klakring Sogneråd, trykt s. 30, periode 27, nr. 1 og 3",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://juelsminde-lokalarkiv.dk/wp-content/uploads/2024/01/ASK-Sogneraad.pdf#page=27",
+      "repository": "Juelsminde Lokalarkiv",
+      "note": "Lokalhistorisk oversigt. Personidentitet ikke efterprøvet i folketællingen."
     }
   ],
   "portraits": [],
@@ -1990,7 +2673,7 @@
       "title": "Forbindelsen til ældre generationer",
       "kind": "adgang og afgrænsning",
       "body": [
-        "Vielsen i Ørridslev og fødselsindførslerne i As og Ørridslev bekræfter de fire oldeforældre. Åle 1940 er ikke verificeret."
+        "Vielsen og fødselsindførslerne bekræfter de fire oldeforældre. Åle 1940 er nu kontrolleret."
       ],
       "status": "uafklaret",
       "citations": [
@@ -2005,6 +2688,10 @@
         {
           "sourceId": "src-oerridslev-nanna",
           "locator": "Opslag 122, s. 127, nr. 8"
+        },
+        {
+          "sourceId": "src-ft-aale-198",
+          "locator": "Åle 1940, opslag 198 af 482, navnekolonnen, linje 1–5"
         }
       ],
       "personIds": [
@@ -2027,6 +2714,14 @@
         "jens-joergen-hede-mathaeus-joergensen"
       ],
       "citations": [
+        {
+          "sourceId": "src-as-1873-jens",
+          "locator": "As, fødte drenge 1873, opslag 36, s. 34, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
         {
           "sourceId": "src-stroemming-4163",
           "locator": "I4163, familieoversigt"
@@ -2094,13 +2789,17 @@
       "id": "lead-as-forste",
       "title": "Jens og Jensines vielse",
       "body": [
-        "Parret blev ikke fundet på opslag 116–119. Undersøg opslag 115 og tidligere samt Jørgines dåb i 1901."
+        "Vielsen er fundet på opslag 114. Opslag 116–119 ligger senere. Næste spor er fødte i As fra slutningen af 1898 til 1902."
       ],
       "personIds": [
         "jens-joergen-hede-mathaeus-joergensen",
         "jensine-marie-rasmussen"
       ],
       "citations": [
+        {
+          "sourceId": "src-as-1898-jens",
+          "locator": "As, viede 1898, opslag 114, s. 167, nr. 8"
+        },
         {
           "sourceId": "src-as-v-116",
           "locator": "As, viede, opslag 116, s. 169"
@@ -2126,20 +2825,36 @@
           "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 4"
         }
       ],
-      "status": "uafklaret",
-      "kind": "negativt fund"
+      "status": "kirkebog",
+      "kind": "afklaret"
     },
     {
       "id": "lead-orr-vielser",
       "title": "Tvingstrup og vielsesstedet",
       "body": [
-        "Ingen sikker genkendelse på opslag 6–8. Fortsæt på opslag 2–5 og fra 9. Andre sogne er mulige."
+        "Navnekolonner på opslag 2–22 gennemgået til maj 1913 uden sikkert match. Enkelte små tilføjelser er svære at tyde. Undersøg slutningen af 1892–1906 og de ældre børns dåb i Tvingstrup."
       ],
       "personIds": [
         "niels-peder-nielsen",
         "marie-kirstine-bojsen"
       ],
       "citations": [
+        {
+          "sourceId": "src-orr-v-2",
+          "locator": "Ørridslev, viede 1907–1929, opslag 2"
+        },
+        {
+          "sourceId": "src-orr-v-3",
+          "locator": "Ørridslev, viede 1907–1929, opslag 3"
+        },
+        {
+          "sourceId": "src-orr-v-4",
+          "locator": "Ørridslev, viede 1907–1929, opslag 4"
+        },
+        {
+          "sourceId": "src-orr-v-5",
+          "locator": "Ørridslev, viede 1907–1929, opslag 5"
+        },
         {
           "sourceId": "src-orr-v-6",
           "locator": "Ørridslev, viede 1907–1929, opslag 6"
@@ -2151,32 +2866,73 @@
         {
           "sourceId": "src-orr-v-8",
           "locator": "Ørridslev, viede 1907–1929, opslag 8"
+        },
+        {
+          "sourceId": "src-orr-v-9",
+          "locator": "Ørridslev, viede 1907–1929, opslag 9"
+        },
+        {
+          "sourceId": "src-orr-v-10",
+          "locator": "Ørridslev, viede 1907–1929, opslag 10"
+        },
+        {
+          "sourceId": "src-orr-v-11",
+          "locator": "Ørridslev, viede 1907–1929, opslag 11"
+        },
+        {
+          "sourceId": "src-orr-v-12",
+          "locator": "Ørridslev, viede 1907–1929, opslag 12"
+        },
+        {
+          "sourceId": "src-orr-v-13",
+          "locator": "Ørridslev, viede 1907–1929, opslag 13"
+        },
+        {
+          "sourceId": "src-orr-v-14",
+          "locator": "Ørridslev, viede 1907–1929, opslag 14"
+        },
+        {
+          "sourceId": "src-orr-v-15",
+          "locator": "Ørridslev, viede 1907–1929, opslag 15"
+        },
+        {
+          "sourceId": "src-orr-v-16",
+          "locator": "Ørridslev, viede 1907–1929, opslag 16"
+        },
+        {
+          "sourceId": "src-orr-v-17",
+          "locator": "Ørridslev, viede 1907–1929, opslag 17"
+        },
+        {
+          "sourceId": "src-orr-v-18",
+          "locator": "Ørridslev, viede 1907–1929, opslag 18"
+        },
+        {
+          "sourceId": "src-orr-v-19",
+          "locator": "Ørridslev, viede 1907–1929, opslag 19"
+        },
+        {
+          "sourceId": "src-orr-v-20",
+          "locator": "Ørridslev, viede 1907–1929, opslag 20"
+        },
+        {
+          "sourceId": "src-orr-v-21",
+          "locator": "Ørridslev, viede 1907–1929, opslag 21"
+        },
+        {
+          "sourceId": "src-orr-v-22",
+          "locator": "Ørridslev, viede 1907–1929, opslag 22"
         }
       ],
       "status": "uafklaret",
       "kind": "negativt fund"
     },
     {
-      "id": "lead-ft-aale",
-      "title": "Åle 1940",
-      "body": [
-        "Begynd ved opslag 2. Kontroller skiftet mellem forsider og personlister. Købstadsserien er ikke den relevante indgang."
-      ],
-      "personIds": [],
-      "citations": [
-        {
-          "sourceId": "src-aale-ft-1940",
-          "locator": "Århus → Åle → Åle, 1940, opslag 1 af 482"
-        }
-      ],
-      "status": "uafklaret",
-      "kind": "kildespor"
-    },
-    {
       "id": "lead-fotos-dagmar",
       "title": "Mulige portrætter af Dagmars forældre",
       "body": [
-        "To billedhenvisninger pr. person. Christian optræder som Christen i filnavne. Ingen billedfiler kopieret."
+        "To billedhenvisninger pr. person. Christian optræder som Christen i filnavne. Ingen billedfiler kopieret.",
+        "Min jyske slægt beskriver ungdomsportrætter og familiebilleder. Navneændring fra Kristen til Christian 28. august 1901 skal undersøges i Højen. Siden bruger Christensdatter for moderen, hvor vielsen læses Christensen."
       ],
       "personIds": [
         "christian-madsen-nielsen",
@@ -2190,10 +2946,33 @@
         {
           "sourceId": "src-stroemming-358",
           "locator": "Privat billedoversigt I358"
+        },
+        {
+          "sourceId": "src-minjyske-ottosminde",
+          "locator": "Christian Madsen Nielsen og Louise Hansen, afsnittet Billeder"
         }
       ],
       "status": "uafklaret",
       "kind": "kildespor"
+    },
+    {
+      "id": "lead-ask-1921",
+      "kind": "kildespor",
+      "title": "To gårdejere i Overby",
+      "status": "sandsynlig",
+      "body": [
+        "Jens Jørgen Hede M. Jørgensen og Christian Madsen Nielsen står i samme sognerådsoversigt. Kontroller identiteterne i As 1921 og periodens slutår i protokollen."
+      ],
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen",
+        "christian-madsen-nielsen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-ask-1921",
+          "locator": "As-Klakring Sogneråd, trykt s. 30, periode 27, nr. 1 og 3"
+        }
+      ]
     }
   ],
   "corrections": [],

@@ -7,6 +7,7 @@ import type { ParentChild, Union } from '../data/types';
  * - Aner fordeles ved halvering, så faderens slægt står til venstre og moderens til højre.
  * - Søskende til en ane lægger sig på ydersiden af anen.
  * - Børn uden for den lige linje lægger sig under deres forældre.
+ * - Til sidst stilles forældrepar i samme rækkefølge som deres børn, så linjerne ikke krydser.
  */
 export interface Rows {
   rows: string[][];
@@ -83,18 +84,21 @@ export function computeRows(rootId: string, unions: Union[], links: ParentChild[
 
   const gens = [...gen.values()];
   const top = Math.max(...gens);
-  const rows: string[][] = [];
+  const blockRows: string[][][] = [];
   for (let g = top; g >= Math.min(...gens); g--) {
     const members = [...gen].filter(([, x]) => x === g).map(([id]) => id).sort((a, b) => pos.get(a)! - pos.get(b)!);
-    rows.push(arrange(members, partners, pos, direct));
+    blockRows.push(arrange(members, partners, pos, direct));
   }
+  // Nedefra og op, så hver række retter sig efter den færdige række under den
+  for (let r = blockRows.length - 2; r >= 0; r--) blockRows[r] = followChildren(blockRows[r], blockRows[r + 1].flat(), children);
+  const rows = blockRows.map((blocks) => blocks.flat());
   // Personer uden slægtslinje (mulig samme person) står yderst til venstre i udgangspersonens række
   rows[top].unshift(...loose.filter((id) => !gen.has(id)));
   return { rows, rootRow: top };
 }
 
 /** Samler ægtefæller i sammenhængende blokke. En person med to ægtefæller står imellem dem. */
-function arrange(members: string[], partners: Map<string, string[]>, pos: Map<string, number>, direct: Set<string>): string[] {
+function arrange(members: string[], partners: Map<string, string[]>, pos: Map<string, number>, direct: Set<string>): string[][] {
   const inRow = new Set(members);
   const mates = (id: string) => (partners.get(id) ?? []).filter((p) => inRow.has(p));
   const seen = new Set<string>();
@@ -117,7 +121,24 @@ function arrange(members: string[], partners: Map<string, string[]>, pos: Map<st
     const line = ids.some((m) => direct.has(m)) ? ids.filter((m) => direct.has(m)) : ids;
     blocks.push({ ids, x: line.reduce((sum, m) => sum + pos.get(m)!, 0) / line.length });
   }
-  return blocks.sort((a, b) => a.x - b.x).flatMap((b) => b.ids);
+  return blocks.sort((a, b) => a.x - b.x).map((b) => b.ids);
+}
+
+/** Bytter om på blokke med børn i rækken under, så de står i børnenes rækkefølge. Blokke uden børn bliver, hvor de er. */
+function followChildren(blocks: string[][], below: string[], children: Map<string, string[]>): string[][] {
+  const at = new Map(below.map((id, i) => [id, i]));
+  const center = (ids: string[]) => {
+    const xs = [...new Set(ids.flatMap((id) => children.get(id) ?? []))].flatMap((c) => at.get(c) ?? []);
+    return xs.length ? xs.reduce((sum, x) => sum + x, 0) / xs.length : null;
+  };
+  const withKids = blocks.flatMap((ids) => {
+    const x = center(ids);
+    return x == null ? [] : [{ ids, x }];
+  });
+  const moved = new Set(withKids.map((b) => b.ids));
+  withKids.sort((a, b) => a.x - b.x);
+  let next = 0;
+  return blocks.map((ids) => (moved.has(ids) ? withKids[next++].ids : ids));
 }
 
 const OLDER = ['Forældre', 'Bedsteforældre', 'Oldeforældre', 'Tipoldeforældre'];

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { events } from '../data/events';
 import { sources } from '../data/sources';
-import { sortKey } from './dates';
+import { byDate, sortKey } from './dates';
 import { ROOT_ID } from './graph';
 import { buildStory, sceneDuration, storyLine } from './story';
 
@@ -20,6 +20,12 @@ describe('den filmiske fortælling', () => {
     expect(used.every((e) => e && e.status !== 'afvist' && e.status !== 'uafklaret')).toBe(true);
     const keys = used.map((e) => sortKey(e.date));
     expect(keys).toEqual([...keys].sort((a, b) => a - b));
+  });
+
+  it('viser fødslen før dåben, når de har samme dato', () => {
+    const [birth] = events.filter((e) => e.type === 'fødsel');
+    const baptism = { ...birth, id: 'dåb', type: 'dåb' as const };
+    expect([baptism, birth].sort(byDate)).toEqual([birth, baptism]);
   });
 
   it('tæller kilder og begivenheder direkte fra data', () => {

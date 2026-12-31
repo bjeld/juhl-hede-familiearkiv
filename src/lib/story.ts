@@ -4,7 +4,7 @@ import { people } from '../data/people';
 import { openQuestions } from '../data/research-notes';
 import { sources } from '../data/sources';
 import type { EvidenceStatus, LifeEvent, Person, Portrait } from '../data/types';
-import { formatDate, sortKey } from './dates';
+import { byDate, formatDate, sortKey } from './dates';
 import { childLinks, getPerson, parentLinks, partnerIn, portraitFor, ROOT_ID, rootLabel, unionsOf } from './graph';
 import { generationLabel } from './rows';
 import { STATUS } from './status';
@@ -268,7 +268,7 @@ export function buildStory(): StoryScene[] {
     );
     chosen = chosen.filter((e) => keep.has(e.id));
   }
-  chosen.sort((a, b) => sortKey(a.date) - sortKey(b.date) || a.id.localeCompare(b.id));
+  chosen.sort((a, b) => byDate(a, b) || a.id.localeCompare(b.id));
 
   const years = chosen.map((e) => e.date.year!).filter(Boolean);
   const span = years.length ? ` · ${Math.min(...years)}–${Math.max(...years)}` : '';

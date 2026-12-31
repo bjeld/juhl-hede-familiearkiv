@@ -4,7 +4,7 @@ import { people, personById } from '../data/people';
 import { portraitById } from '../data/portraits';
 import { identityHypotheses, parentChild, unions } from '../data/relationships';
 import type { Citation, EvidenceStatus, LifeEvent, ParentChild, Person, Union } from '../data/types';
-import { formatYear, sortKey } from './dates';
+import { byDate, formatYear, sortKey } from './dates';
 import { STATUS_ORDER } from './status';
 
 export const ROOT_ID: string = meta.rootPersonId;
@@ -100,7 +100,7 @@ export function siblings(personId: string): { person: Person; shared: string[] }
 }
 
 export const eventsOf = (personId: string): LifeEvent[] =>
-  events.filter((e) => e.personIds.includes(personId)).sort((a, b) => sortKey(a.date) - sortKey(b.date));
+  events.filter((e) => e.personIds.includes(personId)).sort(byDate);
 
 export const vitalEvent = (personId: string, type: LifeEvent['type']) => events.find((e) => e.type === type && e.personIds.includes(personId));
 
