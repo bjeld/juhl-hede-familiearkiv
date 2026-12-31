@@ -94,11 +94,27 @@
       "living": "no",
       "sideBranch": false,
       "uncertainties": [
-        "Død ikke bekræftet i originalkilde."
+        "Død ikke bekræftet i originalkilde.",
+        "Klakring angiver august 1873 og 36 år. Dagstallet og årstallet i As skal kontrolleres mod dåben. Det private træ anslår ca. 1874."
+      ],
+      "occupations": [
+        {
+          "value": "Gårdejer (1909)",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-klakring-1909-9",
+              "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+            },
+            {
+              "sourceId": "src-as-1909-nb",
+              "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+            }
+          ]
+        }
       ],
       "sex": "M",
       "variants": [],
-      "occupations": [],
       "residences": [],
       "group": "familie",
       "fullName": "Jens Jørgen Hede Mathæus Jørgensen"
@@ -111,9 +127,24 @@
       "uncertainties": [
         "Død ikke bekræftet i originalkilde."
       ],
+      "occupations": [
+        {
+          "value": "Husholderske (1909)",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-klakring-1909-9",
+              "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+            },
+            {
+              "sourceId": "src-as-1909-nb",
+              "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+            }
+          ]
+        }
+      ],
       "sex": "F",
       "variants": [],
-      "occupations": [],
       "residences": [],
       "group": "familie",
       "fullName": "Ane Kirstine Offersen"
@@ -207,6 +238,115 @@
       "residences": [],
       "group": "familie",
       "fullName": "Louise Hansen"
+    },
+    {
+      "id": "hans-joergensen-kirkholm",
+      "name": "Hans Jørgensen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Fødselsindførsel mangler.",
+        "Dødsindførsel mangler."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Hans Jørgensen"
+    },
+    {
+      "id": "nielsine-joergensdatter-kirkholm",
+      "name": "Nielsine Jørgensdatter",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Fødselsindførsel mangler.",
+        "Dødsindførsel mangler."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Nielsine Jørgensdatter"
+    },
+    {
+      "id": "rasmus-offersen-klakring",
+      "name": "Rasmus Offersen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Fødselsindførsel mangler.",
+        "Dødsindførsel mangler."
+      ],
+      "occupations": [
+        {
+          "value": "Gårdejer (1909)",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-klakring-1909-9",
+              "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+            },
+            {
+              "sourceId": "src-as-1909-nb",
+              "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+            }
+          ]
+        }
+      ],
+      "sex": "M",
+      "variants": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Rasmus Offersen"
+    },
+    {
+      "id": "inger-marie-hansen-klakring",
+      "name": "Inger Marie Hansen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Fødselsindførsel mangler.",
+        "Dødsindførsel mangler."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Inger Marie Hansen"
+    },
+    {
+      "id": "jensine-marie-rasmussen",
+      "name": "Jensine Marie Rasmussen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Fødselsindførsel mangler."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Jensine Marie Rasmussen"
+    },
+    {
+      "id": "joergine-joergensen",
+      "name": "Jørgine Jørgensen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Fødselsindførsel mangler."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Jørgine Jørgensen"
     }
   ],
   "events": [
@@ -493,6 +633,182 @@
         }
       ],
       "familyTimeline": false
+    },
+    {
+      "id": "ev-jens-ane",
+      "type": "vielse",
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen",
+        "ane-kirstine-offersen"
+      ],
+      "title": "Jens og Ane bliver gift",
+      "place": "Klakring Kirke",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "year": 1909,
+        "precision": "exact",
+        "month": 11,
+        "day": 26
+      },
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-ane-offersen-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "ane-kirstine-offersen"
+      ],
+      "title": "Ane Kirstine Offersen fødes",
+      "place": "Klakring",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "year": 1884,
+        "precision": "exact",
+        "month": 3,
+        "day": 1
+      },
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-jens-hede-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen"
+      ],
+      "title": "Jens Jørgen Hede Mathæus Jørgensen fødes",
+      "place": "Kirkholm",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "year": 1873,
+        "precision": "year"
+      },
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-jensine-doed",
+      "type": "død",
+      "personIds": [
+        "jensine-marie-rasmussen"
+      ],
+      "title": "Jensine Marie Rasmussen dør",
+      "place": "Kirkholm, As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 4"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "year": 1902,
+        "precision": "exact",
+        "month": 10,
+        "day": 22
+      },
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-jensine-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "jensine-marie-rasmussen"
+      ],
+      "title": "Jensine Marie Rasmussen begraves",
+      "place": "As Kirkegård",
+      "citations": [
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 4"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "year": 1902,
+        "precision": "exact",
+        "month": 10,
+        "day": 28
+      },
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-joergine-doed",
+      "type": "død",
+      "personIds": [
+        "joergine-joergensen"
+      ],
+      "title": "Jørgine Jørgensen dør",
+      "place": "Kirkholm, As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 2"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "year": 1902,
+        "precision": "exact",
+        "month": 5,
+        "day": 3
+      },
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-joergine-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "joergine-joergensen"
+      ],
+      "title": "Jørgine Jørgensen begraves",
+      "place": "As Kirkegård",
+      "citations": [
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 2"
+        }
+      ],
+      "status": "kirkebog",
+      "date": {
+        "year": 1902,
+        "precision": "exact",
+        "month": 5,
+        "day": 9
+      },
+      "familyTimeline": false
     }
   ],
   "unions": [
@@ -540,8 +856,17 @@
         {
           "sourceId": "src-oerridslev-vielse",
           "locator": "Opslag 20, s. 16, nr. 8"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
         }
-      ]
+      ],
+      "marriageEventId": "ev-jens-ane"
     },
     {
       "id": "u-foraeldre-nanna",
@@ -601,6 +926,71 @@
         }
       ],
       "marriageEventId": "ev-christian-louise"
+    },
+    {
+      "id": "u-jens-jensine",
+      "partners": [
+        "jens-joergen-hede-mathaeus-joergensen",
+        "jensine-marie-rasmussen"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 2"
+        },
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 4"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "u-hans-nielsine",
+      "partners": [
+        "hans-joergensen-kirkholm",
+        "nielsine-joergensdatter-kirkholm"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "u-rasmus-inger",
+      "partners": [
+        "rasmus-offersen-klakring",
+        "inger-marie-hansen-klakring"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
     }
   ],
   "parentChild": [
@@ -799,6 +1189,106 @@
         {
           "sourceId": "src-as-vielse-hans",
           "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-jens-jensine-far",
+      "parentId": "jens-joergen-hede-mathaeus-joergensen",
+      "childId": "joergine-joergensen",
+      "role": "far",
+      "unionId": "u-jens-jensine",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 2"
+        }
+      ]
+    },
+    {
+      "id": "pc-jens-jensine-mor",
+      "parentId": "jensine-marie-rasmussen",
+      "childId": "joergine-joergensen",
+      "role": "mor",
+      "unionId": "u-jens-jensine",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 2"
+        }
+      ]
+    },
+    {
+      "id": "pc-hans-nielsine-far",
+      "parentId": "hans-joergensen-kirkholm",
+      "childId": "jens-joergen-hede-mathaeus-joergensen",
+      "role": "far",
+      "unionId": "u-hans-nielsine",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "pc-hans-nielsine-mor",
+      "parentId": "nielsine-joergensdatter-kirkholm",
+      "childId": "jens-joergen-hede-mathaeus-joergensen",
+      "role": "mor",
+      "unionId": "u-hans-nielsine",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "pc-rasmus-inger-far",
+      "parentId": "rasmus-offersen-klakring",
+      "childId": "ane-kirstine-offersen",
+      "role": "far",
+      "unionId": "u-rasmus-inger",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "pc-rasmus-inger-mor",
+      "parentId": "inger-marie-hansen-klakring",
+      "childId": "ane-kirstine-offersen",
+      "role": "mor",
+      "unionId": "u-rasmus-inger",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
         }
       ]
     }
@@ -1153,7 +1643,7 @@
       "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I4163.html",
       "repository": "Stroemming.dk",
       "status": "sandsynlig",
-      "note": "I4163. Samme private træ som I4162. Ingen uafhængig bekræftelse af forældrene."
+      "note": "Privat træ. Sammenhold med Klakring 1909 nr. 9 om moderens efternavn og sønnens fødselsår."
     },
     {
       "id": "src-stroemming-4165",
@@ -1162,7 +1652,7 @@
       "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I4165.html",
       "repository": "Stroemming.dk",
       "status": "sandsynlig",
-      "note": "I4165. Samme private træ som I4162. Ingen uafhængig bekræftelse af forældrene."
+      "note": "Privat træ. Sammenhold med Klakring 1909 nr. 9 om moderens efternavn og sønnens fødselsår."
     },
     {
       "id": "src-as-vielse-hans",
@@ -1199,6 +1689,123 @@
       "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As,%20Bjerre,%20Vejle%20KMB%201892-1912%20FKVD%20-%20P.%20173,%20opsl.%20120,%20anno%201901,%20nr.%207.jpg",
       "repository": "Stroemming.dk",
       "note": "Udsnit af håndskrevet original læst."
+    },
+    {
+      "id": "src-klakring-1909-9",
+      "title": "Klakring, viede 1909, opslag 176, s. 176, nr. 9",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17124508#165498,27798840",
+      "repository": "Rigsarkivet",
+      "note": "Original læst. Begge forældrepar og forrige hustru er angivet."
+    },
+    {
+      "id": "src-as-1909-nb",
+      "title": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864631",
+      "repository": "Rigsarkivet",
+      "note": "Original læst. Vielsen foregik i Klakring. Samme begivenhed som Klakring nr. 9."
+    },
+    {
+      "id": "src-as-1902-kvinder",
+      "title": "As, døde kvinder 1902, opslag 165, s. 220",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864669",
+      "repository": "Rigsarkivet",
+      "note": "Original læst. Nr. 2 angiver forældrene og nr. 4 ægtefællen."
+    },
+    {
+      "id": "src-as-v-116",
+      "title": "As, viede, opslag 116, s. 169",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864620",
+      "repository": "Rigsarkivet",
+      "note": "Originalens brudepar gennemgået."
+    },
+    {
+      "id": "src-as-v-117",
+      "title": "As, viede, opslag 117, s. 170",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864621",
+      "repository": "Rigsarkivet",
+      "note": "Originalens brudepar gennemgået."
+    },
+    {
+      "id": "src-as-v-118",
+      "title": "As, viede, opslag 118, s. 171",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864622",
+      "repository": "Rigsarkivet",
+      "note": "Originalens brudepar gennemgået."
+    },
+    {
+      "id": "src-as-v-119",
+      "title": "As, viede, opslag 119, s. 172",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864623",
+      "repository": "Rigsarkivet",
+      "note": "Originalens brudepar gennemgået."
+    },
+    {
+      "id": "src-orr-v-6",
+      "title": "Ørridslev, viede 1907–1929, opslag 6",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794337",
+      "repository": "Rigsarkivet",
+      "note": "Navnekolonner gennemset i originalen. Kun et udsnit af bindet."
+    },
+    {
+      "id": "src-orr-v-7",
+      "title": "Ørridslev, viede 1907–1929, opslag 7",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794338",
+      "repository": "Rigsarkivet",
+      "note": "Navnekolonner gennemset i originalen. Kun et udsnit af bindet."
+    },
+    {
+      "id": "src-orr-v-8",
+      "title": "Ørridslev, viede 1907–1929, opslag 8",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313470,27794339",
+      "repository": "Rigsarkivet",
+      "note": "Navnekolonner gennemset i originalen. Kun et udsnit af bindet."
+    },
+    {
+      "id": "src-aale-ft-1940",
+      "title": "Århus → Åle → Åle, 1940, opslag 1 af 482",
+      "kind": "folketælling",
+      "status": "folketaelling",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?bsid=225487#225487,42565542",
+      "repository": "Danmarks Statistik, Rigsarkivet",
+      "note": "Forsiden af første skema læst. Ingen bestemt husstand identificeret."
+    },
+    {
+      "id": "src-stroemming-359",
+      "title": "Privat billedoversigt I359",
+      "kind": "privat slægtstræ",
+      "status": "sandsynlig",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I359.html",
+      "repository": "Stroemming.dk",
+      "note": "Fotograf, identitet og rettigheder skal afklares."
+    },
+    {
+      "id": "src-stroemming-358",
+      "title": "Privat billedoversigt I358",
+      "kind": "privat slægtstræ",
+      "status": "sandsynlig",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I358.html",
+      "repository": "Stroemming.dk",
+      "note": "Fotograf, identitet og rettigheder skal afklares."
     }
   ],
   "portraits": [],
@@ -1229,11 +1836,9 @@
     },
     {
       "id": "q-oldeforaeldre",
-      "question": "Hvor og hvornår blev de to oldeforældrepar viet?",
-      "context": "Kirkholm i As Sogn og Tvingstrup i Ørridslev Sogn er dokumenterede spor. Vielsesstederne er uafklarede.",
+      "question": "Hvor og hvornår blev Niels Peder Nielsen og Marie Kirstine Bojsen viet?",
+      "context": "Jens og Anes vielse er fundet i Klakring. Tvingstrup er fortsat et spor for det andet par.",
       "personIds": [
-        "jens-joergen-hede-mathaeus-joergensen",
-        "ane-kirstine-offersen",
         "niels-peder-nielsen",
         "marie-kirstine-bojsen"
       ],
@@ -1253,6 +1858,14 @@
         {
           "sourceId": "src-oerridslev-vielse",
           "locator": "Opslag 20, s. 16, nr. 8"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
         }
       ],
       "status": "uafklaret"
@@ -1405,9 +2018,9 @@
     },
     {
       "id": "lead-jens-foraeldre",
-      "title": "Mulige forældre til Jens Jørgen Hede Mathæus Jørgensen",
+      "title": "Jens’ forældre og navneformen Jørgensdatter",
       "body": [
-        "Et privat træ angiver Hans Jørgensen (ca. 1842) og Nielsine Jørgensen (ca. 1847). Søg efter sønnens fødselsindførsel omkring 1874. Den ældre Hans må holdes adskilt fra Hans Jørgensen født i 1911."
+        "Vielsesbøgerne angiver Hans Jørgensen og Nielsine Jørgensdatter. Det private træ bruger Nielsine Jørgensen og anslår sønnens fødsel til ca. 1874. Klakring angiver 1873. Den ældre Hans holdes adskilt fra Hans født 1911."
       ],
       "kind": "kildespor",
       "personIds": [
@@ -1421,9 +2034,17 @@
         {
           "sourceId": "src-stroemming-4165",
           "locator": "I4165, familieoversigt"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
         }
       ],
-      "status": "uafklaret"
+      "status": "kirkebog"
     },
     {
       "id": "lead-hans-vielse",
@@ -1468,6 +2089,111 @@
         }
       ],
       "status": "uafklaret"
+    },
+    {
+      "id": "lead-as-forste",
+      "title": "Jens og Jensines vielse",
+      "body": [
+        "Parret blev ikke fundet på opslag 116–119. Undersøg opslag 115 og tidligere samt Jørgines dåb i 1901."
+      ],
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen",
+        "jensine-marie-rasmussen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-as-v-116",
+          "locator": "As, viede, opslag 116, s. 169"
+        },
+        {
+          "sourceId": "src-as-v-117",
+          "locator": "As, viede, opslag 117, s. 170"
+        },
+        {
+          "sourceId": "src-as-v-118",
+          "locator": "As, viede, opslag 118, s. 171"
+        },
+        {
+          "sourceId": "src-as-v-119",
+          "locator": "As, viede, opslag 119, s. 172"
+        },
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 2"
+        },
+        {
+          "sourceId": "src-as-1902-kvinder",
+          "locator": "As, døde kvinder 1902, opslag 165, s. 220, nr. 4"
+        }
+      ],
+      "status": "uafklaret",
+      "kind": "negativt fund"
+    },
+    {
+      "id": "lead-orr-vielser",
+      "title": "Tvingstrup og vielsesstedet",
+      "body": [
+        "Ingen sikker genkendelse på opslag 6–8. Fortsæt på opslag 2–5 og fra 9. Andre sogne er mulige."
+      ],
+      "personIds": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-orr-v-6",
+          "locator": "Ørridslev, viede 1907–1929, opslag 6"
+        },
+        {
+          "sourceId": "src-orr-v-7",
+          "locator": "Ørridslev, viede 1907–1929, opslag 7"
+        },
+        {
+          "sourceId": "src-orr-v-8",
+          "locator": "Ørridslev, viede 1907–1929, opslag 8"
+        }
+      ],
+      "status": "uafklaret",
+      "kind": "negativt fund"
+    },
+    {
+      "id": "lead-ft-aale",
+      "title": "Åle 1940",
+      "body": [
+        "Begynd ved opslag 2. Kontroller skiftet mellem forsider og personlister. Købstadsserien er ikke den relevante indgang."
+      ],
+      "personIds": [],
+      "citations": [
+        {
+          "sourceId": "src-aale-ft-1940",
+          "locator": "Århus → Åle → Åle, 1940, opslag 1 af 482"
+        }
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor"
+    },
+    {
+      "id": "lead-fotos-dagmar",
+      "title": "Mulige portrætter af Dagmars forældre",
+      "body": [
+        "To billedhenvisninger pr. person. Christian optræder som Christen i filnavne. Ingen billedfiler kopieret."
+      ],
+      "personIds": [
+        "christian-madsen-nielsen",
+        "louise-hansen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-stroemming-359",
+          "locator": "Privat billedoversigt I359"
+        },
+        {
+          "sourceId": "src-stroemming-358",
+          "locator": "Privat billedoversigt I358"
+        }
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor"
     }
   ],
   "corrections": [],

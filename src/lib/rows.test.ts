@@ -36,6 +36,19 @@ describe('rækker i overblikket', () => {
     expect(rows.slice(0, 2)).toEqual([['tantefar', 'tantemor', 'farfar', 'farmor'], ['tante', 'onkel', 'far', 'mor']]);
   });
 
+  it('flytter ikke bedsteforældrene, når farfar også har været gift før', () => {
+    const { rows } = computeRows(
+      'barn',
+      [union('far', 'mor'), union('farfar', 'farmor'), union('farfar', 'første kone'), union('onkel', 'tante'), union('tantefar', 'tantemor')],
+      [
+        pc('far', 'barn', 'far'), pc('mor', 'barn', 'mor'), pc('farfar', 'far', 'far'), pc('farmor', 'far', 'mor'), pc('farfar', 'onkel', 'far'), pc('farmor', 'onkel', 'mor'),
+        pc('tantefar', 'tante', 'far'), pc('tantemor', 'tante', 'mor'),
+      ],
+      () => 0,
+    );
+    expect(rows[0]).toEqual(['tantefar', 'tantemor', 'første kone', 'farfar', 'farmor']);
+  });
+
   it('sætter en person med to ægtefæller mellem dem', () => {
     const { rows } = computeRows('barn', [union('mand', 'kone1'), union('mand', 'kone2')], [pc('mand', 'barn', 'far'), pc('kone1', 'barn', 'mor')], () => 0);
     expect(rows[0]).toHaveLength(3);

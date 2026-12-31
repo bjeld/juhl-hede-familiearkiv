@@ -6,7 +6,7 @@
  */
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
-import { normalize, omitLiving, validate } from '../src/data/prepare.ts';
+import { confirmDeceased, normalize, omitLiving, validate } from '../src/data/prepare.ts';
 
 const args = process.argv.slice(2);
 const check = args.includes('--check');
@@ -23,11 +23,13 @@ const say = (title: string, list: string[]) => {
 
 try {
   const incoming = normalize(JSON.parse(readFileSync(file, 'utf8')));
+  const confirmed = confirmDeceased(incoming, JSON.parse(readFileSync(join(root, 'scripts/confirmed-deceased.json'), 'utf8')));
   const { data, removed, anonymised, ignored, redacted, names } = omitLiving(incoming, new Date().getFullYear());
   const { errors, warnings } = validate(data, names);
   const images = data.portraits.map((p) => ({ from: join(dirname(resolve(file)), p.file ?? ''), to: join(root, 'public', p.file ?? '') }));
   for (const i of images) if (!existsSync(i.from) && !existsSync(i.to)) errors.push(`billedet findes ikke: ${i.from}`);
 
+  say('Bekræftet døde af familien (scripts/confirmed-deceased.json)', confirmed);
   say('Udeladt som nulevende eller muligvis nulevende', removed);
   say('Vises kun som "Nulevende" eller "Muligvis nulevende"', anonymised);
   say('Felter, arkivet ikke bruger, og som ikke er taget med', ignored);

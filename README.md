@@ -36,6 +36,8 @@ Trælayout, generationsnavne, tidslinje og film beregnes ud fra data. Der skal i
 
 Importen fjerner alle med `living: "yes"` eller `"possibly"` samt deres begivenheder, relationer, portrætter og de kilder, der kun vedrører dem. Mangler `living`, regnes en person som muligvis nulevende, medmindre der er et dødsfald eller en fødsel for mindst 110 år siden.
 
+Har familien bekræftet, at en person er død, skrives personens id i `scripts/confirmed-deceased.json`. Så vises personen, også selvom en ny datafil stadig siger `"possibly"`.
+
 Er udgangspersonen nulevende, bliver vedkommende og de nulevende aner til kort, hvor der kun står "Nulevende" eller "Muligvis nulevende". Så hænger træet stadig sammen, og siden åbner på den nærmeste ane med navn.
 
 Importen fjerner også sætninger, noter og kilder, der nævner en udeladt person ved fulde navn eller fornavn, og giver ID'er med sådanne fornavne neutrale navne. Felter uden for formatet tages ikke med. Alt udeladt vises i importens rapport. Nævnes en nulevende i en titel, eller står der en e-mailadresse eller et telefonnummer, stopper importen.

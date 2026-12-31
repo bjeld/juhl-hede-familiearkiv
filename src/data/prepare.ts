@@ -1,4 +1,4 @@
-import type { Citation, FamilyData, HistDate, Person } from './types';
+import type { Citation, FamilyData, HistDate, Person, SourceKind } from './types';
 
 /**
  * Klargøring og kontrol af familiens data. Bruges af `npm run import` og af testene.
@@ -40,6 +40,9 @@ const STATUS_ALIAS: Record<string, string> = {
   skoleberetning: 'fagbiografi', // dækker i forvejen skolemeddelelser
 };
 
+/** Andre skrivemåder for kildetyper. */
+const KIND_ALIAS: Record<string, SourceKind> = { folketaelling: 'folketælling', brugsvejledning: 'vejledning' };
+
 const alias = (x: object) => {
   const s = x as { status?: string };
   if (s.status && STATUS_ALIAS[s.status]) s.status = STATUS_ALIAS[s.status];
@@ -75,12 +78,20 @@ export function normalize(input: unknown): FamilyData {
       alias(x);
     }
   }
+  for (const s of d.sources) s.kind = KIND_ALIAS[s.kind] ?? s.kind;
   for (const r of d.rejectedConfusions) {
     r.people ??= [];
     r.whyRejected ??= [];
   }
   for (const x of [...d.openQuestions, ...d.researchLeads]) x.personIds ??= [];
   return d;
+}
+
+/** Familiens egne bekræftelser af, at en person er død. De gælder, også når filen siger "possibly" – men ikke "yes". */
+export function confirmDeceased(d: FamilyData, ids: string[]): string[] {
+  const hits = d.people.filter((p) => ids.includes(p.id) && p.living !== 'no' && p.living !== 'yes');
+  for (const p of hits) p.living = 'no';
+  return hits.map((p) => p.name);
 }
 
 /** Nulevende, medmindre data siger "no". Uden `living` afgør dødsfald og alder det. */

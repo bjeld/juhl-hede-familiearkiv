@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import example from '../../examples/family.example.json';
 import { family } from './family';
-import { normalize, omitLiving, validate } from './prepare';
+import { confirmDeceased, normalize, omitLiving, validate } from './prepare';
 import type { FamilyData, Person } from './types';
 
 const YEAR = 2026;
@@ -31,6 +31,14 @@ describe('import', () => {
     const d = fresh();
     delete (d.people.find((p) => p.id === 'nulev-eksempel') as Partial<Person>).living;
     expect(prepared(d).removed).toEqual(['Nulev Eksempel']);
+  });
+
+  it('lader familiens bekræftelse gælde ved "possibly", men ikke ved "yes"', () => {
+    const d = fresh();
+    expect(confirmDeceased(d, ['nulev-eksempel'])).toEqual([]);
+    d.people.find((p) => p.id === 'nulev-eksempel')!.living = 'possibly';
+    expect(confirmDeceased(d, ['nulev-eksempel'])).toEqual(['Nulev Eksempel']);
+    expect(prepared(d).removed).toEqual([]);
   });
 
   it('gør en nulevende udgangsperson anonym, så træet hænger sammen', () => {

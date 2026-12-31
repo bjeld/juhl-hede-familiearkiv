@@ -59,6 +59,8 @@ export function computeRows(rootId: string, unions: Union[], links: ParentChild[
   placeAncestors(rootId, 0, SPAN, -1);
   (partners.get(rootId) ?? []).forEach((id, i) => placeAncestors(id, SPAN * (i + 1), SPAN, 1));
 
+  const direct = new Set(pos.keys());
+
   // Resten placeres ud fra dem, de er i familie med
   const queue = [...pos.keys()];
   for (let i = 0; i < queue.length; i++) {
@@ -84,7 +86,7 @@ export function computeRows(rootId: string, unions: Union[], links: ParentChild[
   const rows: string[][] = [];
   for (let g = top; g >= Math.min(...gens); g--) {
     const members = [...gen].filter(([, x]) => x === g).map(([id]) => id).sort((a, b) => pos.get(a)! - pos.get(b)!);
-    rows.push(arrange(members, partners, pos));
+    rows.push(arrange(members, partners, pos, direct));
   }
   // Personer uden slægtslinje (mulig samme person) står yderst til venstre i udgangspersonens række
   rows[top].unshift(...loose.filter((id) => !gen.has(id)));
@@ -92,7 +94,7 @@ export function computeRows(rootId: string, unions: Union[], links: ParentChild[
 }
 
 /** Samler ægtefæller i sammenhængende blokke. En person med to ægtefæller står imellem dem. */
-function arrange(members: string[], partners: Map<string, string[]>, pos: Map<string, number>): string[] {
+function arrange(members: string[], partners: Map<string, string[]>, pos: Map<string, number>, direct: Set<string>): string[] {
   const inRow = new Set(members);
   const mates = (id: string) => (partners.get(id) ?? []).filter((p) => inRow.has(p));
   const seen = new Set<string>();
@@ -111,7 +113,9 @@ function arrange(members: string[], partners: Map<string, string[]>, pos: Map<st
     };
     walk(start);
     if (pos.get(ids[0])! > pos.get(ids[ids.length - 1])!) ids.reverse();
-    blocks.push({ ids, x: ids.reduce((sum, m) => sum + pos.get(m)!, 0) / ids.length });
+    // Anerne bestemmer pladsen, så en tidligere ægtefælle ikke trækker blokken væk fra børnene
+    const line = ids.some((m) => direct.has(m)) ? ids.filter((m) => direct.has(m)) : ids;
+    blocks.push({ ids, x: line.reduce((sum, m) => sum + pos.get(m)!, 0) / line.length });
   }
   return blocks.sort((a, b) => a.x - b.x).flatMap((b) => b.ids);
 }
