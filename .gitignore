@@ -1,0 +1,9 @@
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+.claude/
+
+# Rå datafiler kan indeholde nulevende personer og må aldrig committes
+incoming/*
+!incoming/.gitkeep

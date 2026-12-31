@@ -1,0 +1,1476 @@
+{
+  "meta": {
+    "familyName": "Juhl Hede",
+    "siteTitle": "Familien Juhl Hedes arkiv",
+    "language": "da",
+    "rootPersonId": "nulevende-1",
+    "caveat": "Arkivet er under udarbejdelse. Nulevende og muligvis nulevende personer vises ikke.",
+    "livingOmitted": true
+  },
+  "people": [
+    {
+      "id": "nulevende-1",
+      "name": "Muligvis nulevende",
+      "fullName": "Muligvis nulevende",
+      "sex": "U",
+      "living": "no",
+      "anonymous": true,
+      "group": "familie",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "uncertainties": []
+    },
+    {
+      "id": "nulevende-2",
+      "name": "Muligvis nulevende",
+      "fullName": "Muligvis nulevende",
+      "sex": "U",
+      "living": "no",
+      "anonymous": true,
+      "group": "familie",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "uncertainties": []
+    },
+    {
+      "id": "niels-joergen-hede-joergensen",
+      "name": "Niels Jørgen Hede Jørgensen",
+      "living": "no",
+      "sideBranch": true,
+      "variants": [
+        {
+          "value": "Niels Jørg. Hede Jørgensen",
+          "status": "fagbiografi",
+          "citations": [
+            {
+              "sourceId": "src-skole-1956",
+              "locator": "Trykt s. 10, I M, nr. 12, PDF-s. 11"
+            }
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Dødsannoncen er et sandsynligt match på navn og fuld fødselsdato. Vielse og efterkommere er ikke verificeret."
+      ],
+      "sex": "U",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Niels Jørgen Hede Jørgensen"
+    },
+    {
+      "id": "joergen-hede-joergensen",
+      "name": "Jørgen Hede Jørgensen",
+      "living": "no",
+      "uncertainties": [
+        "Dødsdato ikke verificeret."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Jørgen Hede Jørgensen"
+    },
+    {
+      "id": "nanna-nielsen",
+      "name": "Nanna Kirstine Nielsen",
+      "living": "no",
+      "uncertainties": [
+        "Dødsdato ikke verificeret."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Nanna Kirstine Nielsen"
+    },
+    {
+      "id": "jens-joergen-hede-mathaeus-joergensen",
+      "name": "Jens Jørgen Hede Mathæus Jørgensen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Død ikke bekræftet i originalkilde."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Jens Jørgen Hede Mathæus Jørgensen"
+    },
+    {
+      "id": "ane-kirstine-offersen",
+      "name": "Ane Kirstine Offersen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Død ikke bekræftet i originalkilde."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Ane Kirstine Offersen"
+    },
+    {
+      "id": "niels-peder-nielsen",
+      "name": "Niels Peder Nielsen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Død ikke bekræftet i originalkilde."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Niels Peder Nielsen"
+    },
+    {
+      "id": "marie-kirstine-bojsen",
+      "name": "Marie Kirstine Bojsen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Død ikke bekræftet i originalkilde."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Marie Kirstine Bojsen"
+    },
+    {
+      "id": "hans-joergensen-1911",
+      "name": "Hans Jørgensen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Død ikke bekræftet i originalkilde."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Hans Jørgensen"
+    },
+    {
+      "id": "dagmar-elisabeth-nielsen",
+      "name": "Dagmar Elisabeth Nielsen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Død ikke verificeret i originalkilde."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Dagmar Elisabeth Nielsen"
+    },
+    {
+      "id": "christian-madsen-nielsen",
+      "name": "Christian Madsen Nielsen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Død ikke verificeret i originalkilde."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Christian Madsen Nielsen"
+    },
+    {
+      "id": "louise-hansen",
+      "name": "Louise Hansen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Død ikke verificeret i originalkilde."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Louise Hansen"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-niels-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "niels-joergen-hede-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1939,
+        "month": 3,
+        "day": 5
+      },
+      "title": "Niels Jørgen bliver født på Åle Skole",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-aale-1939",
+          "locator": "Opslag 21, s. 18, fødte drenge 1939 nr. 1"
+        },
+        {
+          "sourceId": "src-skole-1956",
+          "locator": "Trykt s. 10, I M, nr. 12, PDF-s. 11"
+        }
+      ],
+      "familyTimeline": true,
+      "place": "Åle Skole, Åle Sogn"
+    },
+    {
+      "id": "ev-niels-daab",
+      "type": "dåb",
+      "personIds": [
+        "niels-joergen-hede-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1939,
+        "month": 4,
+        "day": 2
+      },
+      "title": "Niels Jørgen bliver døbt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-aale-1939",
+          "locator": "Opslag 21, s. 18, fødte drenge 1939 nr. 1"
+        }
+      ],
+      "familyTimeline": true,
+      "place": "Åle Kirke"
+    },
+    {
+      "id": "ev-niels-doed",
+      "type": "død",
+      "personIds": [
+        "niels-joergen-hede-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 2022,
+        "month": 10,
+        "day": 24
+      },
+      "title": "Niels Jørgens sandsynlige dødsdato",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-minde-296608",
+          "locator": "Annonce 29.10.2022"
+        },
+        {
+          "sourceId": "src-aale-1939",
+          "locator": "Opslag 21, s. 18, fødte drenge 1939 nr. 1"
+        }
+      ],
+      "familyTimeline": true,
+      "description": "Annoncens fulde navn og fødselsdato stemmer med kirkebogen."
+    },
+    {
+      "id": "ev-joergen-nanna-vielse",
+      "type": "vielse",
+      "personIds": [
+        "joergen-hede-joergensen",
+        "nanna-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1934,
+        "month": 10,
+        "day": 27
+      },
+      "title": "Jørgen og Nanna bliver gift",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ],
+      "familyTimeline": true,
+      "description": "Vielsesindførslen navngiver både brudens og brudgommens forældre.",
+      "place": "Ørridslev Kirke"
+    },
+    {
+      "id": "ev-hans-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "hans-joergensen-1911"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1911,
+        "month": 9,
+        "day": 18
+      },
+      "title": "Hans Jørgensen bliver født",
+      "place": "Kirkholm Mark, As Sogn",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-hans",
+          "locator": "Opslag 30, s. 26, nr. 7"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-hans-daab",
+      "type": "dåb",
+      "personIds": [
+        "hans-joergensen-1911"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1911,
+        "month": 11,
+        "day": 5
+      },
+      "title": "Hans Jørgensen bliver døbt",
+      "place": "As Kirke",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-hans",
+          "locator": "Opslag 30, s. 26, nr. 7"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-hans-doed",
+      "type": "død",
+      "personIds": [
+        "hans-joergensen-1911"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1998
+      },
+      "title": "Muligt dødsår for Hans Jørgensen",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-hans-trae",
+          "locator": "Person I4162. Dødsår kun oplyst i privat træ"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-hans-dagmar",
+      "type": "vielse",
+      "personIds": [
+        "hans-joergensen-1911",
+        "dagmar-elisabeth-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1935,
+        "month": 11,
+        "day": 22
+      },
+      "title": "Hans og Dagmar bliver gift",
+      "citations": [
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false,
+      "place": "As Kirke"
+    },
+    {
+      "id": "ev-dagmar-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "dagmar-elisabeth-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1913,
+        "month": 3,
+        "day": 8
+      },
+      "title": "Dagmar bliver født",
+      "citations": [
+        {
+          "sourceId": "src-as-dagmar",
+          "locator": "As Sogn, fødte piger 1913, s. 42, opslag 46, nr. 3"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false,
+      "place": "Overby Mark, As Sogn"
+    },
+    {
+      "id": "ev-dagmar-daab",
+      "type": "dåb",
+      "personIds": [
+        "dagmar-elisabeth-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1913,
+        "month": 4,
+        "day": 20
+      },
+      "title": "Dagmar bliver døbt",
+      "citations": [
+        {
+          "sourceId": "src-as-dagmar",
+          "locator": "As Sogn, fødte piger 1913, s. 42, opslag 46, nr. 3"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false,
+      "place": "As Kirke"
+    },
+    {
+      "id": "ev-dagmar-doed",
+      "type": "død",
+      "personIds": [
+        "dagmar-elisabeth-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 2000,
+        "month": 11,
+        "day": 4
+      },
+      "title": "Mulig dødsdato for Dagmar",
+      "citations": [
+        {
+          "sourceId": "src-dagmar-trae",
+          "locator": "Dagmar Elisabeth Nielsen, I4155"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-christian-louise",
+      "type": "vielse",
+      "personIds": [
+        "christian-madsen-nielsen",
+        "louise-hansen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1901,
+        "month": 11,
+        "day": 25
+      },
+      "title": "Christian og Louise bliver gift",
+      "place": "As Kirke",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-vielse-christian-louise",
+          "locator": "As Sogn, viede 1901, s. 173, opslag 120, nr. 7"
+        }
+      ],
+      "familyTimeline": false
+    }
+  ],
+  "unions": [
+    {
+      "id": "u-joergen-nanna",
+      "partners": [
+        "joergen-hede-joergensen",
+        "nanna-nielsen"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "marriageEventId": "ev-joergen-nanna-vielse",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        },
+        {
+          "sourceId": "src-aale-1939",
+          "locator": "Opslag 21, s. 18, fødte drenge 1939 nr. 1"
+        },
+        {
+          "sourceId": "src-aale-1935",
+          "locator": "Opslag 11, s. 8, fødte drenge 1935 nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "u-foraeldre-joergen",
+      "partners": [
+        "jens-joergen-hede-mathaeus-joergensen",
+        "ane-kirstine-offersen"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-joergen",
+          "locator": "Opslag 27, s. 23, nr. 7"
+        },
+        {
+          "sourceId": "src-as-hans",
+          "locator": "Opslag 30, s. 26, nr. 7"
+        },
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ]
+    },
+    {
+      "id": "u-foraeldre-nanna",
+      "partners": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Opslag 122, s. 127, nr. 8"
+        },
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ]
+    },
+    {
+      "id": "u-hans-dagmar",
+      "partners": [
+        "hans-joergensen-1911",
+        "dagmar-elisabeth-nielsen"
+      ],
+      "kind": "ægteskab",
+      "marriageEventId": "ev-hans-dagmar",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "u-dagmar-foraeldre",
+      "partners": [
+        "christian-madsen-nielsen",
+        "louise-hansen"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-vielse-christian-louise",
+          "locator": "As Sogn, viede 1901, s. 173, opslag 120, nr. 7"
+        },
+        {
+          "sourceId": "src-as-dagmar",
+          "locator": "As Sogn, fødte piger 1913, s. 42, opslag 46, nr. 3"
+        },
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ],
+      "marriageEventId": "ev-christian-louise"
+    }
+  ],
+  "parentChild": [
+    {
+      "id": "pc-joergen-hede-joergensen-niels-joergen-hede-joergensen",
+      "parentId": "joergen-hede-joergensen",
+      "childId": "niels-joergen-hede-joergensen",
+      "role": "far",
+      "unionId": "u-joergen-nanna",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-aale-1939",
+          "locator": "Opslag 21, s. 18, fødte drenge 1939 nr. 1"
+        }
+      ]
+    },
+    {
+      "id": "pc-nanna-nielsen-niels-joergen-hede-joergensen",
+      "parentId": "nanna-nielsen",
+      "childId": "niels-joergen-hede-joergensen",
+      "role": "mor",
+      "unionId": "u-joergen-nanna",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-aale-1939",
+          "locator": "Opslag 21, s. 18, fødte drenge 1939 nr. 1"
+        }
+      ]
+    },
+    {
+      "id": "pc-nulevende-3",
+      "parentId": "nulevende-2",
+      "childId": "nulevende-1",
+      "role": "mor",
+      "status": "familieoplysning",
+      "citations": []
+    },
+    {
+      "id": "pc-nulevende-4",
+      "parentId": "joergen-hede-joergensen",
+      "childId": "nulevende-2",
+      "role": "far",
+      "unionId": "u-joergen-nanna",
+      "status": "kirkebog",
+      "citations": []
+    },
+    {
+      "id": "pc-nulevende-5",
+      "parentId": "nanna-nielsen",
+      "childId": "nulevende-2",
+      "role": "mor",
+      "unionId": "u-joergen-nanna",
+      "status": "kirkebog",
+      "citations": []
+    },
+    {
+      "id": "pc-jens-joergen-hede-mathaeus-joergensen-joergen-hede-joergensen",
+      "parentId": "jens-joergen-hede-mathaeus-joergensen",
+      "childId": "joergen-hede-joergensen",
+      "role": "far",
+      "unionId": "u-foraeldre-joergen",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-joergen",
+          "locator": "Opslag 27, s. 23, nr. 7"
+        },
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ]
+    },
+    {
+      "id": "pc-ane-kirstine-offersen-joergen-hede-joergensen",
+      "parentId": "ane-kirstine-offersen",
+      "childId": "joergen-hede-joergensen",
+      "role": "mor",
+      "unionId": "u-foraeldre-joergen",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-joergen",
+          "locator": "Opslag 27, s. 23, nr. 7"
+        },
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ]
+    },
+    {
+      "id": "pc-jens-joergen-hede-mathaeus-joergensen-hans-joergensen-1911",
+      "parentId": "jens-joergen-hede-mathaeus-joergensen",
+      "childId": "hans-joergensen-1911",
+      "role": "far",
+      "unionId": "u-foraeldre-joergen",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-hans",
+          "locator": "Opslag 30, s. 26, nr. 7"
+        },
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-ane-kirstine-offersen-hans-joergensen-1911",
+      "parentId": "ane-kirstine-offersen",
+      "childId": "hans-joergensen-1911",
+      "role": "mor",
+      "unionId": "u-foraeldre-joergen",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-hans",
+          "locator": "Opslag 30, s. 26, nr. 7"
+        },
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-niels-peder-nielsen-nanna-nielsen",
+      "parentId": "niels-peder-nielsen",
+      "childId": "nanna-nielsen",
+      "role": "far",
+      "unionId": "u-foraeldre-nanna",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Opslag 122, s. 127, nr. 8"
+        },
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ]
+    },
+    {
+      "id": "pc-marie-kirstine-bojsen-nanna-nielsen",
+      "parentId": "marie-kirstine-bojsen",
+      "childId": "nanna-nielsen",
+      "role": "mor",
+      "unionId": "u-foraeldre-nanna",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Opslag 122, s. 127, nr. 8"
+        },
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ]
+    },
+    {
+      "id": "pc-christian-madsen-nielsen-dagmar",
+      "parentId": "christian-madsen-nielsen",
+      "childId": "dagmar-elisabeth-nielsen",
+      "role": "far",
+      "unionId": "u-dagmar-foraeldre",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-dagmar",
+          "locator": "As Sogn, fødte piger 1913, s. 42, opslag 46, nr. 3"
+        },
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-louise-hansen-dagmar",
+      "parentId": "louise-hansen",
+      "childId": "dagmar-elisabeth-nielsen",
+      "role": "mor",
+      "unionId": "u-dagmar-foraeldre",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-dagmar",
+          "locator": "As Sogn, fødte piger 1913, s. 42, opslag 46, nr. 3"
+        },
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-kirke",
+      "title": "Kirkebøger – Kom godt i gang!",
+      "kind": "vejledning",
+      "url": "https://www.rigsarkivet.dk/vejledning/kirkeboger-borgerlige-vielser-m-m/kirkeboeger-kom-godt-i-gang/",
+      "repository": "Rigsarkivet",
+      "note": "Afsnittene 1961- og Det må du se. Uskannede bind kræver bestilling, og der kan søges om adgang.",
+      "status": "bekræftet"
+    },
+    {
+      "id": "src-ft",
+      "title": "Folketælling 1940, Købstæder",
+      "kind": "arkivoversigt",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/rif/select/7/18878629",
+      "repository": "Rigsarkivet",
+      "note": "Ingen husstand identificeret eller original læst.",
+      "status": "bekræftet"
+    },
+    {
+      "id": "src-arkiv-1529457",
+      "title": "A1367 · Bojsen-Nielsen Slægten",
+      "kind": "arkivregistrering",
+      "repository": "Byarkivet – Horsens",
+      "note": "Arkivskaber Niels Jørgen Hede Jørgensen. Kun katalogpost læst.",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/vis/1529457"
+    },
+    {
+      "id": "src-arkiv-71054",
+      "title": "B1790 · Bryllupsbillede",
+      "kind": "arkivregistrering",
+      "repository": "Lokalhistorisk Arkiv for Korsør og Omegn",
+      "note": "Niels Jørgen Hede Jørgensen. Ukendt fotograf. Rettigheder uafklarede.",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/vis/71054"
+    },
+    {
+      "id": "src-minde-296608",
+      "title": "Niels Jørgen Hede Jørgensen",
+      "kind": "dødsannonce",
+      "repository": "Afdøde.dk",
+      "note": "Samme fulde navn og fødselsdato som i Åle Kirkebog.",
+      "status": "sandsynlig",
+      "url": "https://afdoede.dk/minde/296608/niels-joergen-hede-joergensen"
+    },
+    {
+      "id": "src-aale-1935",
+      "title": "Åle Sogn, kontraministerialbog 1933–1950, fødte drenge 1935",
+      "kind": "kirkebog",
+      "repository": "Rigsarkivet",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128444#173171,29100040",
+      "note": "Originalbillede læst. Opslag 11, s. 8, fødte drenge 1935 nr. 7. Forældrenes fødselsdatoer er sekundære oplysninger.",
+      "status": "kirkebog"
+    },
+    {
+      "id": "src-aale-1939",
+      "title": "Åle Sogn, kontraministerialbog 1933–1950, fødte drenge 1939",
+      "kind": "kirkebog",
+      "repository": "Rigsarkivet",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128444#173171,29100050",
+      "note": "Originalbillede læst. Opslag 21, s. 18, fødte drenge 1939 nr. 1. Forældrenes fødselsdatoer er sekundære oplysninger.",
+      "status": "kirkebog"
+    },
+    {
+      "id": "src-skole-1956",
+      "title": "Horsens Statsskole 1956",
+      "kind": "skoleberetning",
+      "repository": "Danskernes Historie Online",
+      "url": "https://skolehistorie.dk/711440.pdf#page=11",
+      "note": "Original side læst. Niels Jørg. Hede Jørgensen, 5.3.39, overlærer, Åle. Stillingen er ikke elevens.",
+      "status": "bekræftet"
+    },
+    {
+      "id": "src-medie-niels",
+      "title": "Mediestream, Niels Jørgen Hede Jørgensen",
+      "kind": "søgning",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/search/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "25 træffere, 24 unikke sidereferencer. Vejle Amts Folkeblad 10.11.1977 s. 17 optræder to gange.",
+      "status": "bekræftet"
+    },
+    {
+      "id": "src-avis-b14a8e64-6830-4417-8142-9264b0363bec",
+      "title": "Horsens Folkeblad, 1949-11-09, s. 4",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:b14a8e64-6830-4417-8142-9264b0363bec/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-97209bf6-ddf5-4d89-86a6-87113f6e1cdc",
+      "title": "Horsens Folkeblad, 1952-10-03, s. 15",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:97209bf6-ddf5-4d89-86a6-87113f6e1cdc/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-00ff4e6b-e5c6-426e-b1aa-c7571e600b5a",
+      "title": "Horsens Folkeblad, 1953-12-22, s. 6",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:00ff4e6b-e5c6-426e-b1aa-c7571e600b5a/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-8eee375c-3cb3-4876-b512-8533fa2a2210",
+      "title": "Vejle Amts Folkeblad, 1953-12-22, s. 9",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:8eee375c-3cb3-4876-b512-8533fa2a2210/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-4b5aff12-acb0-4f88-a1b2-1ef921291edc",
+      "title": "Horsens Social-Demokrat, 1958-06-21, s. 6",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:4b5aff12-acb0-4f88-a1b2-1ef921291edc/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-04e2e373-cf16-4820-92a9-fc55369c36b3",
+      "title": "Horsens Folkeblad, 1963-06-10, s. 11",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:04e2e373-cf16-4820-92a9-fc55369c36b3/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-7ab703ea-c9f0-48e3-8c87-379e90185dda",
+      "title": "Jyllands-Posten, 1963-06-12, s. 13",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:7ab703ea-c9f0-48e3-8c87-379e90185dda/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-950a6b14-9f9e-4559-84ef-1ff87ba634a4",
+      "title": "Sjællands Tidende Syd, 1963-07-05, s. 12",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:950a6b14-9f9e-4559-84ef-1ff87ba634a4/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-4e5afa3a-c4b7-42ea-b336-322c5543deb1",
+      "title": "Horsens Folkeblad, 1970-10-26, s. 11",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:4e5afa3a-c4b7-42ea-b336-322c5543deb1/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-9ec4a8b7-a4c6-42e3-9e21-2c29cc2f1a06",
+      "title": "Vejle Amts Folkeblad, 1977-11-10, s. 17",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:9ec4a8b7-a4c6-42e3-9e21-2c29cc2f1a06/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-65a24534-923b-4cde-8fb6-8d165f0e9d99",
+      "title": "Holbæk Amts Venstreblad, 1979-10-24, s. 6",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:65a24534-923b-4cde-8fb6-8d165f0e9d99/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-4d4906b0-7c74-474f-8ade-77491fc8300a",
+      "title": "Berlingske Tidende, 1980-01-31, s. 42",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:4d4906b0-7c74-474f-8ade-77491fc8300a/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-14a43285-668b-4c4f-a821-c2a7fc2c7674",
+      "title": "Sjællands Tidende Syd, 1980-12-23, s. 1",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:14a43285-668b-4c4f-a821-c2a7fc2c7674/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-ff34c4ee-3607-4990-a381-6172ecec6013",
+      "title": "Sjællands Tidende Syd, 1980-12-23, s. 6",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:ff34c4ee-3607-4990-a381-6172ecec6013/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-193f8f70-b3d1-4358-afb7-078b32d77fc8",
+      "title": "Sjællands Tidende (Slagelse), 1983-01-15, s. 15",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:193f8f70-b3d1-4358-afb7-078b32d77fc8/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-2947d189-30b0-4394-891e-542f3fa24fae",
+      "title": "Holbæk Amts Venstreblad, 1983-02-01, s. 5",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:2947d189-30b0-4394-891e-542f3fa24fae/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-353c1879-8bd0-4d94-ad93-c588698bb58c",
+      "title": "Holbæk Amts Venstreblad, 1984-09-22, s. 7",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:353c1879-8bd0-4d94-ad93-c588698bb58c/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-dd9bd99b-d136-48cc-9639-4c72f2c96f32",
+      "title": "Holbæk Amts Venstreblad, 1984-11-03, s. 24",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:dd9bd99b-d136-48cc-9639-4c72f2c96f32/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-58d1786b-8c0a-4437-a613-59a11b02c89e",
+      "title": "Sjællands Tidende (Slagelse), 1986-04-07, s. 14",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:58d1786b-8c0a-4437-a613-59a11b02c89e/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-bb98895e-ca72-4826-846b-b4c403267962",
+      "title": "Sjællands Tidende (Slagelse), 1992-11-14, s. 29",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:bb98895e-ca72-4826-846b-b4c403267962/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-abc940a9-505d-4324-9552-7eccfb4ad88e",
+      "title": "Sjællands Tidende (Slagelse), 2002-08-24, s. 20",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:abc940a9-505d-4324-9552-7eccfb4ad88e/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-10b3aa00-2beb-45b3-9d75-02c5b405bf76",
+      "title": "Sjællands Tidende (Slagelse), 2002-08-29, s. 23",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:10b3aa00-2beb-45b3-9d75-02c5b405bf76/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-e0b27e6f-441e-4e95-ac8a-50bc98a949f6",
+      "title": "Sjællands Tidende (Slagelse), 2002-08-30, s. 9",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:e0b27e6f-441e-4e95-ac8a-50bc98a949f6/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-avis-4b1cb679-52fa-4003-b164-0ed3522b8c22",
+      "title": "Dagbladet (Køge), 2005-08-22, s. 13",
+      "kind": "avisindeks",
+      "repository": "Det Kgl. Bibliotek",
+      "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:4b1cb679-52fa-4003-b164-0ed3522b8c22/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
+      "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
+      "status": "uafklaret"
+    },
+    {
+      "id": "src-oerridslev-vielse",
+      "title": "Ørridslev Sogn, viede 1934",
+      "kind": "kirkebog",
+      "repository": "Rigsarkivet",
+      "status": "kirkebog",
+      "note": "Opslag 20, s. 16, nr. 8. Originalbillede læst.",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313471,27794741"
+    },
+    {
+      "id": "src-as-joergen",
+      "title": "As Sogn, fødte drenge",
+      "kind": "kirkebog",
+      "repository": "Rigsarkivet",
+      "status": "kirkebog",
+      "note": "Opslag 27, s. 23, nr. 7. Originalbillede læst.",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864531"
+    },
+    {
+      "id": "src-oerridslev-nanna",
+      "title": "Ørridslev Sogn, fødte piger",
+      "kind": "kirkebog",
+      "repository": "Rigsarkivet",
+      "status": "kirkebog",
+      "note": "Opslag 122, s. 127, nr. 8. Originalbillede læst.",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#173810,29242366"
+    },
+    {
+      "id": "src-as-hans",
+      "title": "As Sogn, fødte drenge 1911",
+      "kind": "kirkebog",
+      "repository": "Rigsarkivet",
+      "status": "kirkebog",
+      "note": "Opslag 30, s. 26, nr. 7. Originalbillede læst.",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17121480#159781,26864534"
+    },
+    {
+      "id": "src-hans-trae",
+      "title": "Hans Jørgensen, privat slægtstræ",
+      "kind": "privat slægtstræ",
+      "repository": "Stroemming.dk",
+      "status": "sandsynlig",
+      "note": "Person I4162. Dødsår kun oplyst i privat træ",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I4162.html"
+    },
+    {
+      "id": "src-stroemming-4163",
+      "title": "Jens Jørgen Hede Mathæus Jørgensen · familieoversigt",
+      "kind": "privat slægtstræ",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I4163.html",
+      "repository": "Stroemming.dk",
+      "status": "sandsynlig",
+      "note": "I4163. Samme private træ som I4162. Ingen uafhængig bekræftelse af forældrene."
+    },
+    {
+      "id": "src-stroemming-4165",
+      "title": "Hans Jørgensen · familieoversigt",
+      "kind": "privat slægtstræ",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I4165.html",
+      "repository": "Stroemming.dk",
+      "status": "sandsynlig",
+      "note": "I4165. Samme private træ som I4162. Ingen uafhængig bekræftelse af forældrene."
+    },
+    {
+      "id": "src-as-vielse-hans",
+      "title": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As,%20Bjerre,%20Vejle%20KMB%201913-1937%20FKVD%20-%20P.%20170,%20opsl.%20162,%20anno%201935,%20nr.%207.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Udsnit af håndskrevet original læst."
+    },
+    {
+      "id": "src-as-dagmar",
+      "title": "As Sogn, fødte piger 1913, s. 42, opslag 46, nr. 3",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As,%20Bjerre,%20Vejle%20KMB%201913-1937%20FKVD%20-%20P.%2042,%20opsl.%2046,%20anno%201913,%20nr.%203.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Udsnit af håndskrevet original læst."
+    },
+    {
+      "id": "src-dagmar-trae",
+      "title": "Dagmar Elisabeth Nielsen, I4155",
+      "kind": "privat slægtstræ",
+      "status": "sandsynlig",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/da/Details/Details-I4155.html",
+      "repository": "Stroemming.dk",
+      "note": "Dødsdato er ikke efterprøvet."
+    },
+    {
+      "id": "src-as-vielse-christian-louise",
+      "title": "As Sogn, viede 1901, s. 173, opslag 120, nr. 7",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As,%20Bjerre,%20Vejle%20KMB%201892-1912%20FKVD%20-%20P.%20173,%20opsl.%20120,%20anno%201901,%20nr.%207.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Udsnit af håndskrevet original læst."
+    }
+  ],
+  "portraits": [],
+  "openQuestions": [
+    {
+      "id": "q-arkiv",
+      "question": "Vedrører A1367, B1790 og dødsannoncen fra 2022 samme person?",
+      "context": "Dødsannoncen har samme fødselsdato som kirkebogen. Navnet alene forbinder ikke arkivposterne med morbroren.",
+      "personIds": [
+        "niels-joergen-hede-joergensen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-arkiv-1529457"
+        },
+        {
+          "sourceId": "src-arkiv-71054"
+        },
+        {
+          "sourceId": "src-minde-296608"
+        },
+        {
+          "sourceId": "src-aale-1939",
+          "locator": "Opslag 21, s. 18, fødte drenge 1939 nr. 1"
+        }
+      ],
+      "status": "uafklaret"
+    },
+    {
+      "id": "q-oldeforaeldre",
+      "question": "Hvor og hvornår blev de to oldeforældrepar viet?",
+      "context": "Kirkholm i As Sogn og Tvingstrup i Ørridslev Sogn er dokumenterede spor. Vielsesstederne er uafklarede.",
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen",
+        "ane-kirstine-offersen",
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-as-joergen",
+          "locator": "Opslag 27, s. 23, nr. 7"
+        },
+        {
+          "sourceId": "src-as-hans",
+          "locator": "Opslag 30, s. 26, nr. 7"
+        },
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Opslag 122, s. 127, nr. 8"
+        },
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        }
+      ],
+      "status": "uafklaret"
+    }
+  ],
+  "researchLeads": [
+    {
+      "id": "lead-medie-niels",
+      "title": "Aviser 1949–2005",
+      "body": [
+        "Mediestream gav 25 træffere på Niels Jørgens fulde navn fordelt på 24 forskellige sider. Kun metadata var tilgængelige. Aviserne fra 22. december 1953 kan indeholde samme tekst."
+      ],
+      "kind": "kildespor",
+      "personIds": [
+        "niels-joergen-hede-joergensen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-medie-niels"
+        },
+        {
+          "sourceId": "src-avis-b14a8e64-6830-4417-8142-9264b0363bec",
+          "locator": "s. 4"
+        },
+        {
+          "sourceId": "src-avis-97209bf6-ddf5-4d89-86a6-87113f6e1cdc",
+          "locator": "s. 15"
+        },
+        {
+          "sourceId": "src-avis-00ff4e6b-e5c6-426e-b1aa-c7571e600b5a",
+          "locator": "s. 6"
+        },
+        {
+          "sourceId": "src-avis-8eee375c-3cb3-4876-b512-8533fa2a2210",
+          "locator": "s. 9"
+        },
+        {
+          "sourceId": "src-avis-4b5aff12-acb0-4f88-a1b2-1ef921291edc",
+          "locator": "s. 6"
+        },
+        {
+          "sourceId": "src-avis-04e2e373-cf16-4820-92a9-fc55369c36b3",
+          "locator": "s. 11"
+        },
+        {
+          "sourceId": "src-avis-7ab703ea-c9f0-48e3-8c87-379e90185dda",
+          "locator": "s. 13"
+        },
+        {
+          "sourceId": "src-avis-950a6b14-9f9e-4559-84ef-1ff87ba634a4",
+          "locator": "s. 12"
+        },
+        {
+          "sourceId": "src-avis-4e5afa3a-c4b7-42ea-b336-322c5543deb1",
+          "locator": "s. 11"
+        },
+        {
+          "sourceId": "src-avis-9ec4a8b7-a4c6-42e3-9e21-2c29cc2f1a06",
+          "locator": "s. 17"
+        },
+        {
+          "sourceId": "src-avis-65a24534-923b-4cde-8fb6-8d165f0e9d99",
+          "locator": "s. 6"
+        },
+        {
+          "sourceId": "src-avis-4d4906b0-7c74-474f-8ade-77491fc8300a",
+          "locator": "s. 42"
+        },
+        {
+          "sourceId": "src-avis-14a43285-668b-4c4f-a821-c2a7fc2c7674",
+          "locator": "s. 1"
+        },
+        {
+          "sourceId": "src-avis-ff34c4ee-3607-4990-a381-6172ecec6013",
+          "locator": "s. 6"
+        },
+        {
+          "sourceId": "src-avis-193f8f70-b3d1-4358-afb7-078b32d77fc8",
+          "locator": "s. 15"
+        },
+        {
+          "sourceId": "src-avis-2947d189-30b0-4394-891e-542f3fa24fae",
+          "locator": "s. 5"
+        },
+        {
+          "sourceId": "src-avis-353c1879-8bd0-4d94-ad93-c588698bb58c",
+          "locator": "s. 7"
+        },
+        {
+          "sourceId": "src-avis-dd9bd99b-d136-48cc-9639-4c72f2c96f32",
+          "locator": "s. 24"
+        },
+        {
+          "sourceId": "src-avis-58d1786b-8c0a-4437-a613-59a11b02c89e",
+          "locator": "s. 14"
+        },
+        {
+          "sourceId": "src-avis-bb98895e-ca72-4826-846b-b4c403267962",
+          "locator": "s. 29"
+        },
+        {
+          "sourceId": "src-avis-abc940a9-505d-4324-9552-7eccfb4ad88e",
+          "locator": "s. 20"
+        },
+        {
+          "sourceId": "src-avis-10b3aa00-2beb-45b3-9d75-02c5b405bf76",
+          "locator": "s. 23"
+        },
+        {
+          "sourceId": "src-avis-e0b27e6f-441e-4e95-ac8a-50bc98a949f6",
+          "locator": "s. 9"
+        },
+        {
+          "sourceId": "src-avis-4b1cb679-52fa-4003-b164-0ed3522b8c22",
+          "locator": "s. 13"
+        }
+      ],
+      "status": "uafklaret"
+    },
+    {
+      "id": "lead-generation",
+      "title": "Forbindelsen til ældre generationer",
+      "kind": "adgang og afgrænsning",
+      "body": [
+        "Vielsen i Ørridslev og fødselsindførslerne i As og Ørridslev bekræfter de fire oldeforældre. Åle 1940 er ikke verificeret."
+      ],
+      "status": "uafklaret",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-vielse",
+          "locator": "Opslag 20, s. 16, nr. 8"
+        },
+        {
+          "sourceId": "src-as-joergen",
+          "locator": "Opslag 27, s. 23, nr. 7"
+        },
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Opslag 122, s. 127, nr. 8"
+        }
+      ],
+      "personIds": [
+        "joergen-hede-joergensen",
+        "nanna-nielsen",
+        "jens-joergen-hede-mathaeus-joergensen",
+        "ane-kirstine-offersen",
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ]
+    },
+    {
+      "id": "lead-jens-foraeldre",
+      "title": "Mulige forældre til Jens Jørgen Hede Mathæus Jørgensen",
+      "body": [
+        "Et privat træ angiver Hans Jørgensen (ca. 1842) og Nielsine Jørgensen (ca. 1847). Søg efter sønnens fødselsindførsel omkring 1874. Den ældre Hans må holdes adskilt fra Hans Jørgensen født i 1911."
+      ],
+      "kind": "kildespor",
+      "personIds": [
+        "jens-joergen-hede-mathaeus-joergensen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-stroemming-4163",
+          "locator": "I4163, familieoversigt"
+        },
+        {
+          "sourceId": "src-stroemming-4165",
+          "locator": "I4165, familieoversigt"
+        }
+      ],
+      "status": "uafklaret"
+    },
+    {
+      "id": "lead-hans-vielse",
+      "title": "Hans og Dagmar i As",
+      "body": [
+        "Hans Jørgensen og Dagmar Elisabeth Nielsen blev viet i As Kirke den 22. november 1935. Dagmars fødselsindførsel og vielsen angiver Christian Madsen Nielsen og Louise Hansen som hendes forældre."
+      ],
+      "kind": "kildespor",
+      "personIds": [
+        "hans-joergensen-1911",
+        "dagmar-elisabeth-nielsen",
+        "christian-madsen-nielsen",
+        "louise-hansen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-as-vielse-hans",
+          "locator": "As Sogn, viede 1935, s. 170, opslag 162, nr. 7"
+        },
+        {
+          "sourceId": "src-as-dagmar",
+          "locator": "As Sogn, fødte piger 1913, s. 42, opslag 46, nr. 3"
+        }
+      ],
+      "status": "kirkebog"
+    },
+    {
+      "id": "lead-bojsen-alder",
+      "title": "Tvingstrup og Ørridslev",
+      "body": [
+        "Søg efter Niels Peder Nielsen og Marie Kirstine Bojsen omkring 1881–1882. Begge angives som 31-årige i Nannas fødselsindførsel. Årstallene er søgeintervaller."
+      ],
+      "kind": "kildespor",
+      "personIds": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Opslag 122, s. 127, nr. 8"
+        }
+      ],
+      "status": "uafklaret"
+    }
+  ],
+  "corrections": [],
+  "rejectedConfusions": [],
+  "identityHypotheses": []
+}

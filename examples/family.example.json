@@ -1,0 +1,1146 @@
+{
+  "meta": {
+    "familyName": "Juhl Hede",
+    "siteTitle": "Familien Juhl Hedes arkiv",
+    "subtitle": "Afventer familiens egne data",
+    "language": "da",
+    "rootPersonId": "egon-eksempel",
+    "caveat": "Eksempeldata – alle personer er opdigtede og har intet med familien Juhl Hede at gøre."
+  },
+  "people": [
+    {
+      "id": "egon-eksempel",
+      "name": "Egon Eksempel",
+      "fullName": "Egon Eksempel",
+      "sex": "M",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": [
+        {
+          "value": "Typograf",
+          "status": "vejviser",
+          "citations": [
+            {
+              "sourceId": "kilde-vejviser"
+            }
+          ]
+        }
+      ],
+      "epithet": "typografen"
+    },
+    {
+      "id": "gerda-paahit",
+      "name": "Gerda Påhit",
+      "fullName": "Gerda Påhit",
+      "sex": "F",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": [
+        {
+          "value": "Syerske",
+          "status": "vejviser",
+          "citations": [
+            {
+              "sourceId": "kilde-vejviser"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "folmer-eksempel",
+      "name": "Folmer Eksempel",
+      "fullName": "Folmer Eksempel",
+      "sex": "M",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": [
+        {
+          "value": "Smed",
+          "status": "vejviser",
+          "citations": [
+            {
+              "sourceId": "kilde-vejviser"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agda-opdigt",
+      "name": "Agda Opdigt",
+      "fullName": "Agda Opdigt",
+      "sex": "F",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [
+        "Agdas forældre er ikke fundet i de opdigtede kilder."
+      ],
+      "occupations": []
+    },
+    {
+      "id": "tage-paahit",
+      "name": "Tage Påhit",
+      "fullName": "Tage Påhit",
+      "sex": "M",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": []
+    },
+    {
+      "id": "rigmor-fiktiv",
+      "name": "Rigmor Fiktiv",
+      "fullName": "Rigmor Fiktiv",
+      "sex": "F",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": []
+    },
+    {
+      "id": "didrik-eksempel",
+      "name": "Didrik Eksempel",
+      "fullName": "Didrik Eksempel",
+      "sex": "M",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": [
+        {
+          "value": "Husmand",
+          "status": "vejviser",
+          "citations": [
+            {
+              "sourceId": "kilde-vejviser"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sidsel-taenkt",
+      "name": "Sidsel Tænkt",
+      "fullName": "Sidsel Tænkt",
+      "sex": "F",
+      "living": "no",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": []
+    },
+    {
+      "id": "mette-taenkt",
+      "name": "Mette Tænkt",
+      "fullName": "Mette Tænkt",
+      "sex": "F",
+      "living": "no",
+      "sideBranch": true,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": []
+    },
+    {
+      "id": "osvald-eksempel",
+      "name": "Osvald Eksempel",
+      "fullName": "Osvald Eksempel",
+      "sex": "M",
+      "living": "no",
+      "sideBranch": true,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": []
+    },
+    {
+      "id": "valborg-eksempel",
+      "name": "Valborg Eksempel",
+      "fullName": "Valborg Eksempel",
+      "sex": "F",
+      "living": "no",
+      "sideBranch": true,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": []
+    },
+    {
+      "id": "nulev-eksempel",
+      "name": "Nulev Eksempel",
+      "fullName": "Nulev Eksempel",
+      "sex": "U",
+      "living": "yes",
+      "sideBranch": false,
+      "variants": [],
+      "residences": [],
+      "uncertainties": [],
+      "occupations": []
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-egon-eksempel-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "egon-eksempel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1908,
+        "month": 5,
+        "day": 4
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-egon-eksempel-doed",
+      "type": "død",
+      "personIds": [
+        "egon-eksempel"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1981
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-gerda-paahit-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "gerda-paahit"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1911,
+        "month": 9,
+        "day": 17
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-gerda-paahit-doed",
+      "type": "død",
+      "personIds": [
+        "gerda-paahit"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1990
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-folmer-eksempel-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "folmer-eksempel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1879,
+        "month": 2,
+        "day": 11
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-folmer-eksempel-doed",
+      "type": "død",
+      "personIds": [
+        "folmer-eksempel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1950,
+        "month": 3,
+        "day": 8
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-agda-opdigt-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "agda-opdigt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1882
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-agda-opdigt-doed",
+      "type": "død",
+      "personIds": [
+        "agda-opdigt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1961
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-tage-paahit-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "tage-paahit"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1880
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-tage-paahit-doed",
+      "type": "død",
+      "personIds": [
+        "tage-paahit"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1949
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-rigmor-fiktiv-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "rigmor-fiktiv"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1884
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-rigmor-fiktiv-doed",
+      "type": "død",
+      "personIds": [
+        "rigmor-fiktiv"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1967
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-didrik-eksempel-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "didrik-eksempel"
+      ],
+      "date": {
+        "precision": "about",
+        "year": 1845,
+        "derivation": "opdigtet alder"
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-didrik-eksempel-doed",
+      "type": "død",
+      "personIds": [
+        "didrik-eksempel"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1910
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-sidsel-taenkt-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "sidsel-taenkt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1850
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-sidsel-taenkt-doed",
+      "type": "død",
+      "personIds": [
+        "sidsel-taenkt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1884
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-mette-taenkt-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "mette-taenkt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1855
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-mette-taenkt-doed",
+      "type": "død",
+      "personIds": [
+        "mette-taenkt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1931
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-osvald-eksempel-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "osvald-eksempel"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1890
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-osvald-eksempel-doed",
+      "type": "død",
+      "personIds": [
+        "osvald-eksempel"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1955
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-valborg-eksempel-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "valborg-eksempel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1882,
+        "month": 1,
+        "day": 6
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-valborg-eksempel-doed",
+      "type": "død",
+      "personIds": [
+        "valborg-eksempel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1882,
+        "month": 3,
+        "day": 2
+      },
+      "place": "Eksempelby",
+      "title": "Død",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-nulev-eksempel-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "nulev-eksempel"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1975
+      },
+      "place": "Eksempelby",
+      "title": "Født i Eksempelby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-egon-eksempel-gerda-paahit-vielse",
+      "type": "vielse",
+      "personIds": [
+        "egon-eksempel",
+        "gerda-paahit"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1935,
+        "month": 6,
+        "day": 22
+      },
+      "place": "Eksempelby Kirke",
+      "title": "Vielse i Eksempelby Kirke",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-folmer-eksempel-agda-opdigt-vielse",
+      "type": "vielse",
+      "personIds": [
+        "folmer-eksempel",
+        "agda-opdigt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1905
+      },
+      "place": "Eksempelby Kirke",
+      "title": "Vielse i Eksempelby Kirke",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-tage-paahit-rigmor-fiktiv-vielse",
+      "type": "vielse",
+      "personIds": [
+        "tage-paahit",
+        "rigmor-fiktiv"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1908
+      },
+      "place": "Eksempelby Kirke",
+      "title": "Vielse i Eksempelby Kirke",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-didrik-eksempel-sidsel-taenkt-vielse",
+      "type": "vielse",
+      "personIds": [
+        "didrik-eksempel",
+        "sidsel-taenkt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1876
+      },
+      "place": "Eksempelby Kirke",
+      "title": "Vielse i Eksempelby Kirke",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-didrik-eksempel-mette-taenkt-vielse",
+      "type": "vielse",
+      "personIds": [
+        "didrik-eksempel",
+        "mette-taenkt"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1887
+      },
+      "place": "Eksempelby Kirke",
+      "title": "Vielse i Eksempelby Kirke",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-egon-typograf",
+      "type": "erhverv",
+      "personIds": [
+        "egon-eksempel"
+      ],
+      "date": {
+        "precision": "between",
+        "year": 1930,
+        "toYear": 1940
+      },
+      "place": "Eksempelby",
+      "title": "Typograf i Eksempelby",
+      "status": "vejviser",
+      "citations": [
+        {
+          "sourceId": "kilde-vejviser"
+        }
+      ],
+      "familyTimeline": true
+    }
+  ],
+  "unions": [
+    {
+      "id": "u-egon-eksempel-gerda-paahit",
+      "partners": [
+        "egon-eksempel",
+        "gerda-paahit"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "marriageEventId": "ev-egon-eksempel-gerda-paahit-vielse"
+    },
+    {
+      "id": "u-folmer-eksempel-agda-opdigt",
+      "partners": [
+        "folmer-eksempel",
+        "agda-opdigt"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "marriageEventId": "ev-folmer-eksempel-agda-opdigt-vielse"
+    },
+    {
+      "id": "u-tage-paahit-rigmor-fiktiv",
+      "partners": [
+        "tage-paahit",
+        "rigmor-fiktiv"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "marriageEventId": "ev-tage-paahit-rigmor-fiktiv-vielse"
+    },
+    {
+      "id": "u-didrik-eksempel-sidsel-taenkt",
+      "partners": [
+        "didrik-eksempel",
+        "sidsel-taenkt"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "order": 1,
+      "orderFor": "didrik-eksempel",
+      "marriageEventId": "ev-didrik-eksempel-sidsel-taenkt-vielse"
+    },
+    {
+      "id": "u-didrik-eksempel-mette-taenkt",
+      "partners": [
+        "didrik-eksempel",
+        "mette-taenkt"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ],
+      "order": 2,
+      "orderFor": "didrik-eksempel",
+      "marriageEventId": "ev-didrik-eksempel-mette-taenkt-vielse"
+    }
+  ],
+  "parentChild": [
+    {
+      "id": "pc-egon-eksempel-nulev-eksempel",
+      "parentId": "egon-eksempel",
+      "childId": "nulev-eksempel",
+      "role": "far",
+      "unionId": "u-egon-eksempel-gerda-paahit",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-gerda-paahit-nulev-eksempel",
+      "parentId": "gerda-paahit",
+      "childId": "nulev-eksempel",
+      "role": "mor",
+      "unionId": "u-egon-eksempel-gerda-paahit",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-folmer-eksempel-egon-eksempel",
+      "parentId": "folmer-eksempel",
+      "childId": "egon-eksempel",
+      "role": "far",
+      "unionId": "u-folmer-eksempel-agda-opdigt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-agda-opdigt-egon-eksempel",
+      "parentId": "agda-opdigt",
+      "childId": "egon-eksempel",
+      "role": "mor",
+      "unionId": "u-folmer-eksempel-agda-opdigt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-tage-paahit-gerda-paahit",
+      "parentId": "tage-paahit",
+      "childId": "gerda-paahit",
+      "role": "far",
+      "unionId": "u-tage-paahit-rigmor-fiktiv",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-rigmor-fiktiv-gerda-paahit",
+      "parentId": "rigmor-fiktiv",
+      "childId": "gerda-paahit",
+      "role": "mor",
+      "unionId": "u-tage-paahit-rigmor-fiktiv",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-didrik-eksempel-folmer-eksempel",
+      "parentId": "didrik-eksempel",
+      "childId": "folmer-eksempel",
+      "role": "far",
+      "unionId": "u-didrik-eksempel-sidsel-taenkt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-sidsel-taenkt-folmer-eksempel",
+      "parentId": "sidsel-taenkt",
+      "childId": "folmer-eksempel",
+      "role": "mor",
+      "unionId": "u-didrik-eksempel-sidsel-taenkt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-didrik-eksempel-valborg-eksempel",
+      "parentId": "didrik-eksempel",
+      "childId": "valborg-eksempel",
+      "role": "far",
+      "unionId": "u-didrik-eksempel-sidsel-taenkt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-sidsel-taenkt-valborg-eksempel",
+      "parentId": "sidsel-taenkt",
+      "childId": "valborg-eksempel",
+      "role": "mor",
+      "unionId": "u-didrik-eksempel-sidsel-taenkt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-didrik-eksempel-osvald-eksempel",
+      "parentId": "didrik-eksempel",
+      "childId": "osvald-eksempel",
+      "role": "far",
+      "unionId": "u-didrik-eksempel-mette-taenkt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    },
+    {
+      "id": "pc-mette-taenkt-osvald-eksempel",
+      "parentId": "mette-taenkt",
+      "childId": "osvald-eksempel",
+      "role": "mor",
+      "unionId": "u-didrik-eksempel-mette-taenkt",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "kilde-kirkebog",
+      "title": "Eksempelby Kirkebog (opdigtet)",
+      "kind": "kirkebog"
+    },
+    {
+      "id": "kilde-vejviser",
+      "title": "Eksempelby Vejviser (opdigtet)",
+      "kind": "vejviser"
+    }
+  ],
+  "portraits": [],
+  "identityHypotheses": [],
+  "openQuestions": [
+    {
+      "id": "q1",
+      "question": "Hvem var Agda Opdigts forældre?",
+      "context": "Et opdigtet spørgsmål, der viser, hvordan siden ser ud.",
+      "personIds": [
+        "agda-opdigt"
+      ],
+      "citations": []
+    }
+  ],
+  "researchLeads": [
+    {
+      "id": "lead-agda",
+      "kind": "negativt fund",
+      "title": "Agdas fødsel er ikke fundet i nabosognet",
+      "body": [
+        "Et opdigtet eksempel på et negativt fund."
+      ],
+      "personIds": [
+        "agda-opdigt"
+      ],
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    }
+  ],
+  "corrections": [
+    {
+      "id": "cor-folmer",
+      "personId": "folmer-eksempel",
+      "wrong": "11. februar 1878",
+      "right": "11. februar 1879",
+      "basis": "Et opdigtet eksempel på en rettet aflæsning.",
+      "citations": [
+        {
+          "sourceId": "kilde-kirkebog",
+          "locator": "opdigtet"
+        }
+      ]
+    }
+  ],
+  "rejectedConfusions": []
+}
