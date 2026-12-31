@@ -23,12 +23,13 @@ export const getPerson = (id: string): Person => {
 };
 
 /** Udgangspersonen og eventuelle ægtefæller, fx "Anna og Peter". */
-export const rootLabel = (): string => {
-  if (getPerson(ROOT_ID).anonymous) return 'Udgangspersonen';
-  const first = (id: string) => getPerson(id).name.split(' ')[0];
-  const spouses = unionsOf(ROOT_ID).map((u) => partnerIn(u, ROOT_ID));
-  return [ROOT_ID, ...spouses].map(first).join(' og ');
+const coupleLabel = (id: string): string => {
+  const first = (x: string) => getPerson(x).name.split(' ')[0];
+  return [id, ...unionsOf(id).map((u) => partnerIn(u, id))].map(first).join(' og ');
 };
+
+export const rootLabel = (): string => (getPerson(ROOT_ID).anonymous ? 'Udgangspersonen' : coupleLabel(ROOT_ID));
+
 
 export const portraitFor = (p: Person) => (p.portraitId ? portraitById.get(p.portraitId) : undefined);
 
@@ -39,6 +40,18 @@ export function weakest(statuses: EvidenceStatus[]): EvidenceStatus {
 
 export const parentLinks = (childId: string): ParentChild[] =>
   parentChild.filter((r) => r.childId === childId).sort((a, b) => (a.role === 'far' ? -1 : 1) - (b.role === 'far' ? -1 : 1));
+
+/** Personen, siden åbner på: udgangspersonen eller, hvis den er skjult, den nærmeste ane med navn. */
+export const START_ID: string = (() => {
+  const queue = [ROOT_ID];
+  for (const id of queue) {
+    if (!getPerson(id).anonymous) return id;
+    queue.push(...parentLinks(id).map((l) => l.parentId));
+  }
+  return ROOT_ID;
+})();
+
+export const startLabel = (): string => (START_ID === ROOT_ID ? rootLabel() : coupleLabel(START_ID));
 
 export const childLinks = (parentId: string): ParentChild[] => parentChild.filter((r) => r.parentId === parentId);
 

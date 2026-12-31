@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { parentChild, unions } from '../data/relationships';
-import { birthKey, DEFAULT_FILTERS, ROOT_ID, visibleSet } from './graph';
+import { birthKey, DEFAULT_FILTERS, getPerson, ROOT_ID, START_ID, visibleSet } from './graph';
 import { computeLayout } from './layout';
 import { computeRows, generationLabel } from './rows';
 
@@ -57,6 +57,10 @@ describe('layout med arkivets data', () => {
       for (const b of layout.nodes) if (a.id < b.id && a.row === b.row) expect(Math.abs(a.x - b.x)).toBeGreaterThanOrEqual(a.w);
     }
     expect(layout.byId.get(ROOT_ID)!.row).toBe(layout.rootRow);
+  });
+
+  it('åbner på en person med navn', () => {
+    expect(getPerson(START_ID).anonymous).toBeFalsy();
   });
 
   it('har hver person i netop én række', () => {

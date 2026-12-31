@@ -11,7 +11,7 @@ import { Research } from './components/Research/Research';
 import { Search } from './components/Search';
 import { StoryPlayer } from './components/StoryPlayer/StoryPlayer';
 import { FamilyTimeline } from './components/Timeline/Timeline';
-import { DEFAULT_FILTERS, ROOT_ID, type Filters } from './lib/graph';
+import { DEFAULT_FILTERS, START_ID, type Filters } from './lib/graph';
 
 type View = 'overblik' | 'familie' | 'tidslinje' | 'forskning';
 interface Route {
@@ -60,10 +60,10 @@ function readTheme(): Theme {
 
 export default function App() {
   const mobile = useMobile();
-  const [route, setRoute] = useState<Route>(() => parseHash() ?? { view: isMobile() ? 'familie' : 'overblik', id: ROOT_ID });
+  const [route, setRoute] = useState<Route>(() => parseHash() ?? { view: isMobile() ? 'familie' : 'overblik', id: START_ID });
   const [selectedId, setSelectedId] = useState<string>(() => {
     const r = parseHash();
-    return r?.id && personById.has(r.id) ? r.id : ROOT_ID;
+    return r?.id && personById.has(r.id) ? r.id : START_ID;
   });
   const [panelOpen, setPanelOpen] = useState(() => !isMobile());
   const [filters, setFilters] = useState<Filters>(DEFAULT_FILTERS);

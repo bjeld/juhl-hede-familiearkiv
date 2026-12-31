@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef } from 'react';
-import { getPerson, parentLinks, partnerIn, ROOT_ID, rootLabel, unionsOf, visibleSet, type Filters } from '../../lib/graph';
+import { getPerson, parentLinks, partnerIn, START_ID, rootLabel, startLabel, unionsOf, visibleSet, type Filters } from '../../lib/graph';
 import { CARD_H, CARD_W, computeLayout, emptyChildrenText, PAD } from '../../lib/layout';
 import { generationLabel } from '../../lib/rows';
 import { STATUS } from '../../lib/status';
@@ -18,10 +18,10 @@ interface Props {
   onOpenRelation: (ref: RelationRef) => void;
 }
 
-/** Startudsnittet: udgangspersonen, ægtefæller og begges forældre. */
+/** Startudsnittet: personen, siden åbner på, ægtefæller og begges forældre. */
 function startIds(): string[] {
-  const us = unionsOf(ROOT_ID);
-  const core = [ROOT_ID, ...us.map((u) => partnerIn(u, ROOT_ID))];
+  const us = unionsOf(START_ID);
+  const core = [START_ID, ...us.map((u) => partnerIn(u, START_ID))];
   return [...core, ...core.flatMap((id) => parentLinks(id).map((l) => l.parentId)), ...us.map((u) => `placeholder:${u.id}`)];
 }
 
@@ -35,7 +35,7 @@ export function FamilyTree({ filters, selectedId, highlightIds, focusRequest, on
     (animate: boolean) => {
       const c = containerRef.current;
       if (c && c.clientWidth < 600) {
-        const n = layout.byId.get(ROOT_ID)!;
+        const n = layout.byId.get(START_ID)!;
         centerOn(n.x + n.w, n.y + n.h / 2, 0.72, animate);
         return;
       }
@@ -55,7 +55,7 @@ export function FamilyTree({ filters, selectedId, highlightIds, focusRequest, on
     if (initialised.current) return;
     initialised.current = true;
     // Et direkte link til en person (#/overblik/<id>) centrerer på personen
-    const linked = selectedId && selectedId !== ROOT_ID ? layout.byId.get(selectedId) : undefined;
+    const linked = selectedId && selectedId !== START_ID ? layout.byId.get(selectedId) : undefined;
     if (linked) centerOn(linked.x + linked.w / 2, linked.y + linked.h / 2, 0.8, false);
     else startView(false);
     // Kun ved første visning
@@ -67,7 +67,7 @@ export function FamilyTree({ filters, selectedId, highlightIds, focusRequest, on
   useEffect(() => {
     if (prevLayout.current === layout) return;
     prevLayout.current = layout;
-    const n = (selectedId && layout.byId.get(selectedId)) || layout.byId.get(ROOT_ID);
+    const n = (selectedId && layout.byId.get(selectedId)) || layout.byId.get(START_ID);
     if (n) centerOn(n.x + n.w / 2, n.y + n.h / 2);
   }, [layout, selectedId, centerOn]);
 
@@ -129,7 +129,7 @@ export function FamilyTree({ filters, selectedId, highlightIds, focusRequest, on
         <span className="zoom-level" aria-live="polite">{Math.round(t.k * 100)} %</span>
         <button type="button" className="icon-btn" onClick={() => zoomAt(1.25, undefined, undefined, true)} aria-label="Zoom ind">+</button>
         <button type="button" className="btn btn--ghost" onClick={fitAll}>Tilpas træet til skærmen</button>
-        <button type="button" className="btn btn--ghost hide-sm" onClick={() => startView(true)}>{rootLabel()}</button>
+        <button type="button" className="btn btn--ghost hide-sm" onClick={() => startView(true)}>{startLabel()}</button>
       </div>
       <div
         ref={containerRef}
