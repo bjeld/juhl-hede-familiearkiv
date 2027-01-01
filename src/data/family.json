@@ -124,7 +124,8 @@
       "living": "no",
       "sideBranch": false,
       "uncertainties": [
-        "Død ikke bekræftet i originalkilde."
+        "Død ikke bekræftet i originalkilde.",
+        "Tredje fornavn og overstreget efternavn kræver kontrol i en parallel indførsel."
       ],
       "occupations": [
         {
@@ -142,8 +143,19 @@
           ]
         }
       ],
+      "variants": [
+        {
+          "value": "Ane Kirstine Hansine Offersen",
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-klakring-1884-3",
+              "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+            }
+          ]
+        }
+      ],
       "sex": "F",
-      "variants": [],
       "residences": [],
       "group": "familie",
       "fullName": "Ane Kirstine Offersen"
@@ -297,7 +309,8 @@
       "sideBranch": false,
       "uncertainties": [
         "Fødselsindførsel mangler.",
-        "Dødsindførsel mangler."
+        "Dødsindførsel mangler.",
+        "Faderens navn i 1884 læses foreløbigt som Rasmus Hansen. I 1909 står Rasmus Offersen. Årsagen er ukendt. Sammenhold hovedministerialbogen med Anes konfirmation og forældrenes vielse, før navneformerne knyttes til samme person."
       ],
       "occupations": [
         {
@@ -481,7 +494,7 @@
       "living": "no",
       "sideBranch": true,
       "uncertainties": [
-        "Egne livsdatoer og vielse skal undersøges."
+        "Præcis fødselsdato uafklaret. Dåbsudsnittet fra 1809 kræver kontrol."
       ],
       "sex": "M",
       "variants": [],
@@ -496,7 +509,7 @@
       "living": "no",
       "sideBranch": true,
       "uncertainties": [
-        "Egne livsdatoer og vielse skal undersøges."
+        "Egne fødsels- og dødsindførsler skal findes."
       ],
       "sex": "F",
       "variants": [],
@@ -564,6 +577,38 @@
       "residences": [],
       "group": "familie",
       "fullName": "Maren Pedersdatter"
+    },
+    {
+      "id": "jens-hansen-overby",
+      "name": "Jens Hansen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Fødselsdato uafklaret.",
+        "Dødsindførsel mangler."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Jens Hansen"
+    },
+    {
+      "id": "karen-marie-nielsdatter-overby",
+      "name": "Karen Marie Nielsdatter",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Fødselsdato uafklaret.",
+        "Alderen ved dødsfaldet bør kontrolleres mod dåben."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Karen Marie Nielsdatter"
     }
   ],
   "events": [
@@ -892,6 +937,10 @@
       "title": "Ane Kirstine Offersen fødes",
       "place": "Klakring",
       "citations": [
+        {
+          "sourceId": "src-klakring-1884-3",
+          "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+        },
         {
           "sourceId": "src-klakring-1909-9",
           "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
@@ -1656,6 +1705,169 @@
       ],
       "familyTimeline": false,
       "place": "Bramdrup Kirke"
+    },
+    {
+      "id": "ev-ane-offersen-daab",
+      "type": "dåb",
+      "personIds": [
+        "ane-kirstine-offersen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1884,
+        "month": 5,
+        "day": 4
+      },
+      "title": "Ane døbes i Klakring Kirke",
+      "place": "Klakring Kirke",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1884-3",
+          "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-hans-ane-marie-as",
+      "type": "vielse",
+      "personIds": [
+        "hans-jensen-overby",
+        "ane-marie-thomasdatter-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1836,
+        "month": 12,
+        "day": 9
+      },
+      "title": "Hans Jensen og Ane Marie Thomasdatter bliver gift",
+      "place": "As Kirke",
+      "citations": [
+        {
+          "sourceId": "src-as-1836-7",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 138, opsl.ny 1, anno 1836, nr. 7"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-hans-jensen-as-doed",
+      "type": "død",
+      "personIds": [
+        "hans-jensen-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1892,
+        "month": 10,
+        "day": 17
+      },
+      "title": "Hans Jensen dør",
+      "place": "Overby Mark, As",
+      "citations": [
+        {
+          "sourceId": "src-as-hans-1892",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 189, opsl. 135, anno 1892, nr. 12"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-hans-jensen-as-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "hans-jensen-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1892,
+        "month": 10,
+        "day": 25
+      },
+      "title": "Hans Jensen begraves",
+      "place": "As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-hans-1892",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 189, opsl. 135, anno 1892, nr. 12"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-jens-karen-as",
+      "type": "vielse",
+      "personIds": [
+        "jens-hansen-overby",
+        "karen-marie-nielsdatter-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1808,
+        "month": 9,
+        "day": 24
+      },
+      "title": "Jens Hansen og Karen Marie Nielsdatter bliver gift",
+      "place": "As Kirke",
+      "citations": [
+        {
+          "sourceId": "src-as-1808-september",
+          "locator": "KB As, Bjerre, Vejle EMB 1783-1814 FVD - P. 46 b, opsl. 33, anno 1808"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-karen-marie-as-doed",
+      "type": "død",
+      "personIds": [
+        "karen-marie-nielsdatter-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1850,
+        "month": 10,
+        "day": 26
+      },
+      "title": "Karen Marie dør",
+      "place": "As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-karen-1850",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 214, opsl.ny 7, anno 1850, nr. 6"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-karen-marie-as-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "karen-marie-nielsdatter-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1850,
+        "month": 11,
+        "day": 3
+      },
+      "title": "Karen Marie begraves",
+      "place": "As Sogn",
+      "citations": [
+        {
+          "sourceId": "src-as-karen-1850",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 214, opsl.ny 7, anno 1850, nr. 6"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
     }
   ],
   "unions": [
@@ -1937,7 +2149,7 @@
         "hans-jensen-overby",
         "ane-marie-thomasdatter-overby"
       ],
-      "kind": "forældrepar",
+      "kind": "ægteskab",
       "citations": [
         {
           "sourceId": "src-as-holger-1837",
@@ -1946,9 +2158,14 @@
         {
           "sourceId": "src-as-holger-1916",
           "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 176, opsl. 168, anno 1916, nr. 2"
+        },
+        {
+          "sourceId": "src-as-1836-7",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 138, opsl.ny 1, anno 1836, nr. 7"
         }
       ],
-      "status": "kirkebog"
+      "status": "kirkebog",
+      "marriageEventId": "ev-hans-ane-marie-as"
     },
     {
       "id": "u-foraeldre-johanne",
@@ -1987,6 +2204,26 @@
         }
       ],
       "status": "kirkebog"
+    },
+    {
+      "id": "u-jens-karen-overby",
+      "partners": [
+        "jens-hansen-overby",
+        "karen-marie-nielsdatter-overby"
+      ],
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-1808-september",
+          "locator": "KB As, Bjerre, Vejle EMB 1783-1814 FVD - P. 46 b, opsl. 33, anno 1808"
+        },
+        {
+          "sourceId": "src-as-karen-1850",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 214, opsl.ny 7, anno 1850, nr. 6"
+        }
+      ],
+      "kind": "ægteskab",
+      "marriageEventId": "ev-jens-karen-as"
     }
   ],
   "parentChild": [
@@ -2301,6 +2538,10 @@
         {
           "sourceId": "src-as-1909-nb",
           "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        },
+        {
+          "sourceId": "src-klakring-1884-3",
+          "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
         }
       ]
     },
@@ -2533,6 +2774,34 @@
         {
           "sourceId": "src-hoejen-1901-7",
           "locator": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-jens-hansen-overby-hans-jensen",
+      "parentId": "jens-hansen-overby",
+      "childId": "hans-jensen-overby",
+      "role": "far",
+      "unionId": "u-jens-karen-overby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-hans-1892",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 189, opsl. 135, anno 1892, nr. 12"
+        }
+      ]
+    },
+    {
+      "id": "pc-karen-marie-nielsdatter-overby-hans-jensen",
+      "parentId": "karen-marie-nielsdatter-overby",
+      "childId": "hans-jensen-overby",
+      "role": "mor",
+      "unionId": "u-jens-karen-overby",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-hans-1892",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 189, opsl. 135, anno 1892, nr. 12"
         }
       ]
     }
@@ -3419,6 +3688,78 @@
       "url": "https://arkivalieronline.rigsarkivet.dk/da/rif/select/7/16925563",
       "repository": "Rigsarkivet",
       "note": "Henvisning til videre kontrol. Ingen person tilknyttet alene ud fra kataloget."
+    },
+    {
+      "id": "src-klakring-1884-3",
+      "title": "Klakring, fødte piger 1884, opslag 102, nr. 3",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17124508#165495,27798251",
+      "repository": "Rigsarkivet",
+      "note": "Original læst i Rigsarkivets billedviser. Navnefeltet er rettet. Faderens efternavn skal kontrolleres mod hovedministerialbogen."
+    },
+    {
+      "id": "src-klakring-1882-83",
+      "title": "Klakring, viede 1882–83, opslag 162",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17124508#165495,27798311",
+      "repository": "Rigsarkivet",
+      "note": "Dele af opslaget læst. Ikke alle rækker kunne ses tydeligt."
+    },
+    {
+      "id": "src-as-hans-1809",
+      "title": "KB As, Bjerre, Vejle EMB 1783-1814 FVD - Opsl. 68",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20EMB%201783-1814%20FVD%20-%20Opsl.%2068.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Originalt kirkebogsudsnit læst. Opslag efter filnavnet."
+    },
+    {
+      "id": "src-as-hans-1892",
+      "title": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 189, opsl. 135, anno 1892, nr. 12",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20KMB%201892-1912%20FKVD%20-%20P.%20189%2C%20opsl.%20135%2C%20anno%201892%2C%20nr.%2012.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Originalt kirkebogsudsnit læst. Opslag efter filnavnet."
+    },
+    {
+      "id": "src-as-1836-7",
+      "title": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 138, opsl.ny 1, anno 1836, nr. 7",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20KMB%201836-1854%20FKVDJTA%20-%20P.%20138%2C%20opsl.ny%201%2C%20anno%201836%2C%20nr.%207.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Originalt kirkebogsudsnit læst. Opslag efter filnavnet."
+    },
+    {
+      "id": "src-as-karen-1784",
+      "title": "KB As, Bjerre, Vejle EMB 1783-1814 FVD - P. 17 b, opsl. 4, anno 1784",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20EMB%201783-1814%20FVD%20-%20P.%2017%20b%2C%20opsl.%204%2C%20anno%201784.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Originalt kirkebogsudsnit læst. Opslag efter filnavnet."
+    },
+    {
+      "id": "src-as-karen-1850",
+      "title": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 214, opsl.ny 7, anno 1850, nr. 6",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20KMB%201836-1854%20FKVDJTA%20-%20P.%20214%2C%20opsl.ny%207%2C%20anno%201850%2C%20nr.%206.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Originalt kirkebogsudsnit læst. Opslag efter filnavnet."
+    },
+    {
+      "id": "src-as-1808-september",
+      "title": "KB As, Bjerre, Vejle EMB 1783-1814 FVD - P. 46 b, opsl. 33, anno 1808",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20EMB%201783-1814%20FVD%20-%20P.%2046%20b%2C%20opsl.%2033%2C%20anno%201808.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Originalt kirkebogsudsnit læst. Opslag efter filnavnet."
     }
   ],
   "portraits": [],
@@ -3482,6 +3823,30 @@
         }
       ],
       "status": "uafklaret"
+    },
+    {
+      "id": "q-klakring-hansen-offersen",
+      "question": "Hvorfor afviger faderens efternavn i 1884 og 1909?",
+      "context": "Faderens navn i 1884 læses foreløbigt som Rasmus Hansen. I 1909 står Rasmus Offersen. Årsagen er ukendt. Sammenhold hovedministerialbogen med Anes konfirmation og forældrenes vielse, før navneformerne knyttes til samme person.",
+      "personIds": [
+        "ane-kirstine-offersen",
+        "rasmus-offersen-klakring"
+      ],
+      "status": "uafklaret",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1884-3",
+          "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
     }
   ],
   "researchLeads": [
@@ -3980,6 +4345,78 @@
       ],
       "status": "uafklaret",
       "kind": "kildespor"
+    },
+    {
+      "id": "lead-foto-politistat",
+      "kind": "kildespor",
+      "personIds": [
+        "christian-madsen-nielsen"
+      ],
+      "status": "uafklaret",
+      "title": "Muligt trykt portræt af Christian",
+      "body": [
+        "Undersøg Dansk Politistat, 1934, bind 2, side 648, afsnittet om sognefogder. PDF kunne ikke åbnes. Det er uvist, om opslaget indeholder et portræt."
+      ],
+      "citations": [
+        {
+          "sourceId": "src-minjyske-ottosminde",
+          "locator": "Litteratur, første titel, link til bind 2"
+        }
+      ]
+    },
+    {
+      "id": "lead-klakring-1883",
+      "title": "Rasmus og Inger Maries vielse",
+      "personIds": [
+        "rasmus-offersen-klakring",
+        "inger-marie-hansen-klakring"
+      ],
+      "body": [
+        "Opslag 162 dækker dele af 1882 og 1883. Kun dele af siden kunne læses, og der blev ikke fundet et sikkert match i de læste rækker. Fortsæt med hele opslag 162 og de foregående sider."
+      ],
+      "kind": "kildespor",
+      "status": "uafklaret",
+      "citations": [
+        {
+          "sourceId": "src-klakring-1882-83",
+          "locator": "Klakring, viede 1882–83, opslag 162"
+        },
+        {
+          "sourceId": "src-klakring-1884-3",
+          "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+        }
+      ]
+    },
+    {
+      "id": "lead-as-1784-1809",
+      "title": "Dåbsopslag i As",
+      "personIds": [
+        "hans-jensen-overby",
+        "karen-marie-nielsdatter-overby"
+      ],
+      "body": [
+        "De mulige dåbsindførsler i 1809 og 1784 er vanskelige at tyde i udsnit. Kontroller de fulde sider og forældrenes navne før registrering af datoer."
+      ],
+      "kind": "kildespor",
+      "status": "uafklaret",
+      "citations": [
+        {
+          "sourceId": "src-as-hans-1809",
+          "locator": "KB As, Bjerre, Vejle EMB 1783-1814 FVD - Opsl. 68"
+        },
+        {
+          "sourceId": "src-as-karen-1784",
+          "locator": "KB As, Bjerre, Vejle EMB 1783-1814 FVD - P. 17 b, opsl. 4, anno 1784"
+        },
+        {
+          "sourceId": "src-as-hans-1892",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 189, opsl. 135, anno 1892, nr. 12"
+        },
+        {
+          "sourceId": "src-as-karen-1850",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 214, opsl.ny 7, anno 1850, nr. 6"
+        }
+      ]
     }
   ],
   "corrections": [],

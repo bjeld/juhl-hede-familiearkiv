@@ -27,6 +27,12 @@ const LISTS = [
 ] as const;
 const REQUIRED = ['people', 'events', 'unions', 'parentChild', 'sources'];
 
+/** De personfelter, siden bruger. Alt andet kan være internt, fx henvisninger til billeder uden brugsret. */
+const PERSON_FIELDS: (keyof Person)[] = [
+  'id', 'name', 'fullName', 'nameNote', 'variants', 'sex', 'living', 'anonymous', 'group', 'sideBranch', 'epithet',
+  'occupations', 'residences', 'portraitId', 'uncertainties', 'corrections', 'summary',
+];
+
 /** Så længe efter fødslen regnes en person uden dødsfald som muligvis nulevende. */
 const LIVING_YEARS = 110;
 export const ANONYMOUS_NAME = 'Nulevende';
@@ -204,7 +210,7 @@ export function omitLiving(input: FamilyData, thisYear: number): LivingResult {
   // Ukendte felter kan indeholde hvad som helst og tages derfor aldrig med.
   const ignored = Object.keys(d).filter((k) => k !== 'meta' && !(LISTS as readonly string[]).includes(k));
   for (const k of ignored) delete (d as unknown as Record<string, unknown>)[k];
-  for (const p of d.people) for (const k of ['citations', 'status']) delete (p as unknown as Record<string, unknown>)[k];
+  for (const p of d.people) for (const k of Object.keys(p)) if (!(PERSON_FIELDS as string[]).includes(k)) delete (p as unknown as Record<string, unknown>)[k];
   const redacted = redact(d, names);
   const after = cited(d);
   d.sources = d.sources.filter((s) => after.has(s.id) || !before.has(s.id));

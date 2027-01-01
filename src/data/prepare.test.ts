@@ -73,11 +73,13 @@ describe('import', () => {
     d.sources.push({ id: 'kilde-familie', title: 'Nulev og de andre', kind: 'familieoplysning' }, { id: 'kilde-nulev-2', title: 'Kirkebog', kind: 'kirkebog' });
     d.events[0].citations.push({ sourceId: 'kilde-familie' }, { sourceId: 'kilde-nulev-2', locator: 'Nulevs oplysning, Nulev' });
     d.openQuestions.push({ id: 'q-navn', question: 'Er det Nulev på billedet?', context: 'Uvist.', personIds: [], citations: [] });
+    Object.assign(d.people[0], { imageReferenceIds: ['img-hemmelig'] });
     Object.assign(d, { siblings: [{ personIds: ['nulev-eksempel'] }] });
     const { data, errors, ignored } = prepared(d);
     expect(errors).toEqual([]);
     expect(ignored).toEqual(['siblings']);
     expect(JSON.stringify(data)).not.toMatch(/nulev(?!ende)/i);
+    expect(JSON.stringify(data)).not.toContain('img-hemmelig');
     expect(data.openQuestions.some((q) => q.id === 'q-navn')).toBe(false);
     expect(data.sources[0].note).toBe('Læst i original. Side 4.');
     expect(data.events[0].citations).toHaveLength(1);
