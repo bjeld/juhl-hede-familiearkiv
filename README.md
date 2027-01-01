@@ -91,7 +91,7 @@ Se et komplet eksempel i [`examples/family.example.json`](examples/family.exampl
 | --- | --- |
 | `status` | `kirkebog`, `kommunalt`, `folketaelling`, `fagbiografi`, `vejviser`, `trykt`, `arkivkatalog`, `familieoplysning`, `sandsynlig`, `uafklaret`, `afvist` |
 | `date.precision` | `exact`, `year`, `about`, `before`, `between` (med `toYear`), `unknown` |
-| `events.type` | `fødsel`, `dåb`, `navneændring`, `vielse`, `død`, `begravelse`, `uddannelse`, `erhverv`, `bopæl`, `flytning`, `registrering`, `fotografi`, `omtale` |
+| `events.type` | `fødsel`, `dåb`, `konfirmation`, `navneændring`, `vielse`, `død`, `begravelse`, `uddannelse`, `erhverv`, `bopæl`, `flytning`, `registrering`, `fotografi`, `omtale` |
 | `unions.kind` | `ægteskab`, `forældrepar`, `partner/ægtefælle` |
 | `sources.kind` | `kirkebog`, `kommunalt register`, `fagbiografi`, `årbog`, `vejviser`, `trykt slægtshistorie`, `arkivregistrering`, `lokalhistorie`, `privat slægtstræ`, `folketælling`, `militært register`, `billede`, `faglitteratur`, `navneopslag`, `privat familiearkiv`, `avisindeks`, `dødsannonce`, `mindeside`, `skoleberetning`, `fotoregistrering`, `familieoplysning`, `brugeroplysning`, `navneliste`, `katalog`, `arkivoversigt`, `arkivsøgning`, `søgning`, `vejledning` |
 | `researchLeads.kind` | `arkivspor`, `registerspor`, `negativt fund`, `adgangsproblem`, `misvisende fund`, `trukket tilbage`, `kildespor`, `søgespor`, `avisindeks`, `adgang og afgrænsning`, `afklaret` |

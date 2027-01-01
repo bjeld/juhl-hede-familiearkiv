@@ -8,7 +8,7 @@ import { CitationList } from '../common/Citations';
 import { StatusBadge } from '../common/StatusBadge';
 
 const TYPE_LABEL: Record<LifeEvent['type'], string> = {
-  fødsel: 'Fødsel', dåb: 'Dåb', navneændring: 'Navn', vielse: 'Vielse', død: 'Død', begravelse: 'Begravelse',
+  fødsel: 'Fødsel', dåb: 'Dåb', konfirmation: 'Konfirmation', navneændring: 'Navn', vielse: 'Vielse', død: 'Død', begravelse: 'Begravelse',
   uddannelse: 'Uddannelse', erhverv: 'Erhverv', bopæl: 'Bopæl', flytning: 'Flytning', registrering: 'Registrering',
   fotografi: 'Fotografi', omtale: 'Omtale',
 };

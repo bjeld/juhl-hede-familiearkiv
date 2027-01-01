@@ -8,7 +8,7 @@ import type { Citation, FamilyData, HistDate, LeadKind, LifeEvent, Person, Sourc
 const ENUMS = {
   status: ['kirkebog', 'kommunalt', 'folketaelling', 'fagbiografi', 'vejviser', 'trykt', 'arkivkatalog', 'familieoplysning', 'sandsynlig', 'uafklaret', 'afvist'],
   precision: ['exact', 'year', 'about', 'before', 'between', 'unknown'],
-  event: ['fødsel', 'dåb', 'navneændring', 'vielse', 'død', 'begravelse', 'uddannelse', 'erhverv', 'bopæl', 'flytning', 'registrering', 'fotografi', 'omtale'],
+  event: ['fødsel', 'dåb', 'konfirmation', 'navneændring', 'vielse', 'død', 'begravelse', 'uddannelse', 'erhverv', 'bopæl', 'flytning', 'registrering', 'fotografi', 'omtale'],
   union: ['ægteskab', 'forældrepar', 'partner/ægtefælle'],
   role: ['far', 'mor'],
   sex: ['M', 'F', 'U'],
@@ -47,11 +47,17 @@ const STATUS_ALIAS: Record<string, string> = {
 };
 
 /** Andre skrivemåder for kildetyper. */
-const KIND_ALIAS: Record<string, SourceKind> = { folketaelling: 'folketælling', brugsvejledning: 'vejledning', 'privat slægtsside': 'privat slægtstræ' };
+const KIND_ALIAS: Record<string, SourceKind> = {
+  folketaelling: 'folketælling', brugsvejledning: 'vejledning', 'privat slægtsside': 'privat slægtstræ',
+  erindringer: 'lokalhistorie', gårdhistorie: 'lokalhistorie', skifteuddrag: 'lokalhistorie', biografi: 'fagbiografi',
+  valgstatistik: 'faglitteratur', arkivregister: 'arkivregistrering', billedspor: 'billede',
+};
 
 /** Andre skrivemåder for begivenheder og spor. Titlen fortæller stadig præcist, hvad det drejer sig om. */
-const EVENT_ALIAS: Record<string, LifeEvent['type']> = { 'dåbens publikation': 'registrering' };
-const LEAD_ALIAS: Record<string, LeadKind> = { billedspor: 'kildespor' };
+const EVENT_ALIAS: Record<string, LifeEvent['type']> = {
+  'dåbens publikation': 'registrering', fæste: 'registrering', testamente: 'registrering', valg: 'erhverv',
+};
+const LEAD_ALIAS: Record<string, LeadKind> = { billedspor: 'kildespor', originalkontrol: 'kildespor' };
 
 const alias = (x: object) => {
   const s = x as { status?: string };

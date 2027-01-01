@@ -125,7 +125,7 @@
       "sideBranch": false,
       "uncertainties": [
         "Død ikke bekræftet i originalkilde.",
-        "Tredje fornavn og overstreget efternavn kræver kontrol i en parallel indførsel."
+        "Tidspunkt og grundlag for skiftet fra Hansen til Offersen kendes ikke."
       ],
       "occupations": [
         {
@@ -153,6 +153,16 @@
               "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
             }
           ]
+        },
+        {
+          "value": "Ane Kirstine Hansine Hansen",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-klakring-konf-1898-7",
+              "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
+            }
+          ]
         }
       ],
       "sex": "F",
@@ -166,11 +176,39 @@
       "living": "no",
       "sideBranch": false,
       "uncertainties": [
-        "Død ikke bekræftet i originalkilde."
+        "Død ikke bekræftet i originalkilde.",
+        "Konfirmationsstedet læses foreløbigt som Kattrup Kirke, se opslag 16 og 17.",
+        "Dåben er angivet i Ørridslev i april 1882. Dagen skal kontrolleres."
+      ],
+      "variants": [
+        {
+          "value": "Niels Peter Nielsen",
+          "citations": [
+            {
+              "sourceId": "src-oerridslev-1904-14",
+              "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+            },
+            {
+              "sourceId": "src-oerridslev-konf-niels",
+              "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+            }
+          ],
+          "status": "kirkebog"
+        }
+      ],
+      "occupations": [
+        {
+          "value": "Gårdejer (1904)",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-oerridslev-1904-14",
+              "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+            }
+          ]
+        }
       ],
       "sex": "M",
-      "variants": [],
-      "occupations": [],
       "residences": [],
       "group": "familie",
       "fullName": "Niels Peder Nielsen"
@@ -310,7 +348,7 @@
       "uncertainties": [
         "Fødselsindførsel mangler.",
         "Dødsindførsel mangler.",
-        "Faderens navn i 1884 læses foreløbigt som Rasmus Hansen. I 1909 står Rasmus Offersen. Årsagen er ukendt. Sammenhold hovedministerialbogen med Anes konfirmation og forældrenes vielse, før navneformerne knyttes til samme person."
+        "Ved konfirmationen 17. april 1898 står Ane Kirstine Hansine Hansen som datter af gårdmand Rasmus Hansen og Inger Marie Hansen i Klakring. Fødslen 1. marts og dåben 4. maj 1884 stemmer med fødselsindførslen. Konfirmationen bekræfter Hansine og brugen af Hansen. Ved vielsen i 1909 står der Offersen for både far og datter. En eventuel navnebevilling er endnu ikke fundet."
       ],
       "occupations": [
         {
@@ -328,8 +366,31 @@
           ]
         }
       ],
+      "variants": [
+        {
+          "value": "Rasmus Hansen",
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-klakring-konf-1898-7",
+              "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
+            },
+            {
+              "sourceId": "src-klakring-1884-3",
+              "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+            },
+            {
+              "sourceId": "src-klakring-1909-9",
+              "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+            },
+            {
+              "sourceId": "src-as-1909-nb",
+              "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+            }
+          ]
+        }
+      ],
       "sex": "M",
-      "variants": [],
       "residences": [],
       "group": "familie",
       "fullName": "Rasmus Offersen"
@@ -609,6 +670,560 @@
       "residences": [],
       "group": "familie",
       "fullName": "Karen Marie Nielsdatter"
+    },
+    {
+      "id": "far-nielsen-tvingstrup",
+      "name": "Søren Nielsen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Fødsel og død mangler selvstændig dokumentation."
+      ],
+      "occupations": [
+        {
+          "value": "Gårdejer (1904)",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-oerridslev-1904-14",
+              "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+            }
+          ]
+        }
+      ],
+      "sex": "M",
+      "variants": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Søren Nielsen"
+    },
+    {
+      "id": "mor-nielsen-tvingstrup",
+      "name": "Frandsine Kirstine Jensen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "To lokalhistoriske kilder angiver Frandsine Kirstine Jensen. Det kan forklare både Kirstine Jensen i 1896 og den foreløbige læsning Frantsine i 1904. Gårdhistorien bruger også Jensdatter. Den præcise dåbsform er åben.",
+        "Livsdatoer mangler kontrol i originaler."
+      ],
+      "variants": [
+        {
+          "value": "Kirstine Jensen",
+          "citations": [
+            {
+              "sourceId": "src-oerridslev-konf-niels",
+              "locator": "S. 16, nr. 10"
+            }
+          ],
+          "status": "sandsynlig"
+        },
+        {
+          "value": "Frandsine Kirstine Jensdatter",
+          "citations": [
+            {
+              "sourceId": "src-dyrkaer-2016",
+              "locator": "Dyrkærgård, trykt s. 50"
+            }
+          ],
+          "status": "sandsynlig"
+        }
+      ],
+      "sex": "F",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Frandsine Kirstine Jensen"
+    },
+    {
+      "id": "far-bojsen-tvingstrup",
+      "name": "Frans Marius Bojsen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Stavningen Frans eller Frands skal kontrolleres. Identiteten med Frands Marius Boisen i A1366 er uafklaret.",
+        "Fødsel og død mangler."
+      ],
+      "occupations": [
+        {
+          "value": "Købmand (1904)",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-oerridslev-1904-14",
+              "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "value": "Marius Bojsen",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-oerridslev-1904-14",
+              "locator": "Ørridslev, viede 1904, s. 47, nr. 14"
+            }
+          ]
+        }
+      ],
+      "sex": "M",
+      "residences": [],
+      "group": "familie",
+      "fullName": "Frans Marius Bojsen"
+    },
+    {
+      "id": "mor-bojsen-tvingstrup",
+      "name": "Karen Andersen",
+      "living": "no",
+      "sideBranch": false,
+      "uncertainties": [
+        "Fødsel og død mangler. Sammenfald med Karen Bojsen i A1368 er uafklaret."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Karen Andersen"
+    },
+    {
+      "id": "jens-thomasen-tvingstrup",
+      "name": "Jens Thomasen",
+      "sideBranch": false,
+      "living": "no",
+      "uncertainties": [
+        "Dødsdatoen mangler kontrol i originalen."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Jens Thomasen"
+    },
+    {
+      "id": "maren-kirstine-nielsdatter-tvingstrup",
+      "name": "Maren Kirstine Nielsdatter",
+      "sideBranch": false,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "variants": [
+        {
+          "value": "Maren Kjerstine Nielsdatter",
+          "citations": [
+            {
+              "sourceId": "src-dyrkaer-2016",
+              "locator": "Dyrkærgård, trykt s. 44"
+            }
+          ],
+          "status": "sandsynlig"
+        }
+      ],
+      "sex": "F",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Maren Kirstine Nielsdatter"
+    },
+    {
+      "id": "frands-soerensen-jensgaard",
+      "name": "Frands Sørensen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Frands Sørensen"
+    },
+    {
+      "id": "carl-nielsen-dyrkaer",
+      "name": "Carl Nielsen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "variants": [
+        {
+          "value": "Karl Nielsen",
+          "citations": [
+            {
+              "sourceId": "src-dyrkaer-2016",
+              "locator": "Dyrkærgård, trykt s. 51, skødets underskrifter"
+            },
+            {
+              "sourceId": "src-arrevad-1973",
+              "locator": "S. 46 og navneregister under Nielsen"
+            }
+          ],
+          "status": "sandsynlig"
+        }
+      ],
+      "sex": "U",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Carl Nielsen"
+    },
+    {
+      "id": "ingrid-soerine-rasmussen-voel",
+      "name": "Ingrid Sørine Rasmussen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Ingrid Sørine Rasmussen"
+    },
+    {
+      "id": "maren-kirstine-nielsen-gylling",
+      "name": "Maren Kirstine Nielsen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Koblingen til Kirstine i erindringerne er sandsynlig. Maren nævnes også særskilt."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Maren Kirstine Nielsen"
+    },
+    {
+      "id": "morten-peter-rasmussen-gylling",
+      "name": "Morten Peter Rasmussen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog.",
+        "Sognerådets første år er angivet som både 1920 og 1921."
+      ],
+      "occupations": [
+        {
+          "value": "Gårdejer på Gylling Overgård",
+          "citations": [
+            {
+              "sourceId": "src-fog-1938",
+              "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+            },
+            {
+              "sourceId": "src-gylling-rasmussen",
+              "locator": "Morten Peters forældre, gård og virke i sognerådet"
+            }
+          ],
+          "status": "sandsynlig"
+        },
+        {
+          "value": "Folketingsmedlem for Det Radikale Venstre fra 1929",
+          "citations": [
+            {
+              "sourceId": "src-valg-1929-gylling",
+              "locator": "Folketingsvalget 24. april 1929, s. 113, afsnit 3 D, IX, sidste række"
+            },
+            {
+              "sourceId": "src-fog-1938",
+              "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+            }
+          ],
+          "status": "sandsynlig"
+        }
+      ],
+      "sex": "U",
+      "variants": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Morten Peter Rasmussen"
+    },
+    {
+      "id": "thomas-rasmussen-gylling",
+      "name": "Thomas Rasmussen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Thomas Rasmussen"
+    },
+    {
+      "id": "kirstine-cecilie-mortensen-gylling",
+      "name": "Kirstine Cecilie Mortensen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Kirstine Cecilie Mortensen"
+    },
+    {
+      "id": "soeren-hansen-jensgaard",
+      "name": "Søren Hansen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Søren Hansen"
+    },
+    {
+      "id": "kirsten-jensdatter-jensgaard",
+      "name": "Kirsten Jensdatter",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog.",
+        "Første mands skifte nævner en datter Lene Kirstine. Hendes mors identitet ønskes kontrolleret ved dåb."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Kirsten Jensdatter"
+    },
+    {
+      "id": "hans-soerensen-jensgaard",
+      "name": "Hans Sørensen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Hans Sørensen"
+    },
+    {
+      "id": "frands-joergensen-jensgaard",
+      "name": "Frands Jørgensen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog.",
+        "3. juni 1811 står som dødsdato i gårdhistorien og som dato på skifteuddraget. Dødsdatoen skal kontrolleres."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Frands Jørgensen"
+    },
+    {
+      "id": "thomas-hansen-tvingstrup",
+      "name": "Thomas Hansen",
+      "sideBranch": false,
+      "living": "no",
+      "uncertainties": [
+        "Vielsen skal kontrolleres i originalen."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Thomas Hansen"
+    },
+    {
+      "id": "maria-kirstine-madsdatter-tvingstrup",
+      "name": "Maria Kirstine Madsdatter",
+      "sideBranch": false,
+      "living": "no",
+      "uncertainties": [
+        "Vielsen skal kontrolleres i originalen."
+      ],
+      "variants": [
+        {
+          "value": "Marie Kirstine Madsdatter",
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-karlsminde-gedved",
+              "locator": "Karlsminde, s. 4, note 10"
+            }
+          ]
+        },
+        {
+          "value": "Maria Kjerstine Madsdatter",
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-karlsminde-gedved",
+              "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+            }
+          ]
+        },
+        {
+          "value": "Maria Kristine Madsdatter",
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-karlsminde-gedved",
+              "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+            }
+          ]
+        }
+      ],
+      "sex": "F",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Maria Kirstine Madsdatter"
+    },
+    {
+      "id": "mariane-jensdatter-tvingstrup",
+      "name": "Mariane Jensdatter",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Mariane Jensdatter"
+    },
+    {
+      "id": "hans-barn-thomas-hansen-tvingstrup",
+      "name": "Hans Thomasen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "variants": [
+        {
+          "value": "Hans Thoasen",
+          "citations": [
+            {
+              "sourceId": "src-karlsminde-gedved",
+              "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+            }
+          ],
+          "status": "sandsynlig"
+        }
+      ],
+      "sex": "U",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Hans Thomasen"
+    },
+    {
+      "id": "mariane-barn-thomas-hansen-tvingstrup",
+      "name": "Mariane Thomasdatter",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Mariane Thomasdatter"
+    },
+    {
+      "id": "bodil-barn-thomas-hansen-tvingstrup",
+      "name": "Bodil Kjerstine Thomasdatter",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "variants": [
+        {
+          "value": "Bodil Kirstine Thomasdatter",
+          "citations": [
+            {
+              "sourceId": "src-karlsminde-gedved",
+              "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+            }
+          ],
+          "status": "sandsynlig"
+        }
+      ],
+      "sex": "U",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Bodil Kjerstine Thomasdatter"
+    },
+    {
+      "id": "mads-barn-thomas-hansen-tvingstrup",
+      "name": "Mads Thomasen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog."
+      ],
+      "variants": [
+        {
+          "value": "Mads Thomaasen",
+          "citations": [
+            {
+              "sourceId": "src-karlsminde-gedved",
+              "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+            }
+          ],
+          "status": "sandsynlig"
+        }
+      ],
+      "sex": "U",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Mads Thomasen"
+    },
+    {
+      "id": "rasmus-barn-thomas-hansen-tvingstrup",
+      "name": "Rasmus Thomasen",
+      "sideBranch": true,
+      "living": "no",
+      "uncertainties": [
+        "Mangler kontrol i original kirkebog.",
+        "S. 6 angiver død 11. december og begravelse 10. december 1862. Begge datoer er uafklarede."
+      ],
+      "sex": "U",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Rasmus Thomasen"
     }
   ],
   "events": [
@@ -708,6 +1323,10 @@
         {
           "sourceId": "src-oerridslev-vielse",
           "locator": "Opslag 20, s. 16, nr. 8"
+        },
+        {
+          "sourceId": "src-aale-bodil",
+          "locator": "Opslag 75, s. 72, nr. 3"
         }
       ],
       "familyTimeline": true,
@@ -948,6 +1567,10 @@
         {
           "sourceId": "src-as-1909-nb",
           "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        },
+        {
+          "sourceId": "src-klakring-konf-1898-7",
+          "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
         }
       ],
       "status": "kirkebog",
@@ -1724,6 +2347,10 @@
         {
           "sourceId": "src-klakring-1884-3",
           "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+        },
+        {
+          "sourceId": "src-klakring-konf-1898-7",
+          "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
         }
       ],
       "status": "kirkebog",
@@ -1868,6 +2495,975 @@
       ],
       "status": "kirkebog",
       "familyTimeline": false
+    },
+    {
+      "id": "ev-ane-konfirmation",
+      "type": "konfirmation",
+      "personIds": [
+        "ane-kirstine-offersen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1898,
+        "month": 4,
+        "day": 17
+      },
+      "title": "Ane Kirstine Hansine Hansen konfirmeres",
+      "place": "Klakring Sogn",
+      "citations": [
+        {
+          "sourceId": "src-klakring-konf-1898-7",
+          "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": true
+    },
+    {
+      "id": "ev-oerridslev-1904-14",
+      "type": "vielse",
+      "personIds": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1904,
+        "month": 9,
+        "day": 24
+      },
+      "title": "Niels Peter Nielsen og Marie Kirstine Bojsen blev viet",
+      "place": "Ørridslev Kirke",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": true,
+      "description": "Begge fra Tvingstrup. Forlovere var gårdejer Søren Nielsen og købmand Marius Bojsen fra Tvingstrup."
+    },
+    {
+      "id": "ev-niels-peder-nielsen-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "niels-peder-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1882,
+        "month": 2,
+        "day": 27
+      },
+      "title": "Niels Peter Nielsen blev født i Tvingstrup",
+      "place": "Tvingstrup, Ørridslev Sogn",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, s. 47, nr. 14"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false,
+      "description": "Dato og sted stemmer i konfirmations- og vielsesindførslerne. Selve fødselsindførslen mangler."
+    },
+    {
+      "id": "ev-marie-kirstine-bojsen-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "marie-kirstine-bojsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1882,
+        "month": 4,
+        "day": 12
+      },
+      "title": "Marie Kirstine Bojsen blev født i Tvingstrup",
+      "place": "Tvingstrup, Ørridslev Sogn",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, s. 47, nr. 14"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false,
+      "description": "Dato og sted stemmer i konfirmations- og vielsesindførslerne. Selve fødselsindførslen mangler."
+    },
+    {
+      "id": "ev-niels-peter-konf",
+      "type": "konfirmation",
+      "personIds": [
+        "niels-peder-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1896,
+        "month": 4,
+        "day": 12
+      },
+      "title": "Niels Peter Nielsen blev konfirmeret",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+        },
+        {
+          "sourceId": "src-oerridslev-konf-hold",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 16, s. 15, nr. 1–5"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-marie-bojsen-konf",
+      "type": "konfirmation",
+      "personIds": [
+        "marie-kirstine-bojsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1896,
+        "month": 10,
+        "day": 11
+      },
+      "title": "Marie Kirstine Bojsen blev konfirmeret",
+      "place": "Ørridslev Kirke",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-marie-bojsen-daab",
+      "type": "dåb",
+      "personIds": [
+        "marie-kirstine-bojsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1882,
+        "month": 5,
+        "day": 21
+      },
+      "title": "Marie Kirstine Bojsens dåb ifølge konfirmationsbogen",
+      "place": "Ørridslev Kirke",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-u-jens-maren-jensgaard-vielse",
+      "type": "vielse",
+      "personIds": [
+        "jens-thomasen-tvingstrup",
+        "maren-kirstine-nielsdatter-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1852,
+        "month": 10,
+        "day": 15
+      },
+      "title": "Vielse · Jens Thomasen og Maren Kirstine Nielsdatter",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-u-nielsen-tvingstrup-vielse",
+      "type": "vielse",
+      "personIds": [
+        "far-nielsen-tvingstrup",
+        "mor-nielsen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1876,
+        "month": 10,
+        "day": 11
+      },
+      "title": "Vielse · Søren Nielsen og Frandsine Kirstine Jensen",
+      "place": "Ørridslev Kirke",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-u-carl-ingrid-vielse",
+      "type": "vielse",
+      "personIds": [
+        "carl-nielsen-dyrkaer",
+        "ingrid-soerine-rasmussen-voel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1924,
+        "month": 2,
+        "day": 7
+      },
+      "title": "Vielse · Carl Nielsen og Ingrid Sørine Rasmussen",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 51"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-u-morten-maren-gylling-vielse",
+      "type": "vielse",
+      "personIds": [
+        "morten-peter-rasmussen-gylling",
+        "maren-kirstine-nielsen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1913,
+        "month": 11,
+        "day": 22
+      },
+      "title": "Vielse · Morten Peter Rasmussen og Maren Kirstine Nielsen",
+      "place": "Ørridslev Kirke",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Vielsen 22. november 1913"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-jens-thomasen-tvingstrup-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "jens-thomasen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1817,
+        "month": 11,
+        "day": 22
+      },
+      "title": "Fødsel · Jens Thomasen",
+      "place": "Tvingstrup",
+      "citations": [
+        {
+          "sourceId": "src-orridslev-jens-1817",
+          "locator": "Ørridslev 1814–1834, opslag 14, s. 12, drenge nr. 6 i 1817"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44 og 49"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ],
+      "status": "kirkebog",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-jens-thomasen-tvingstrup-doed",
+      "type": "død",
+      "personIds": [
+        "jens-thomasen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1862,
+        "month": 8,
+        "day": 16
+      },
+      "title": "Død · Jens Thomasen",
+      "place": "Tvingstrup",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44 og 49"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-mor-nielsen-tvingstrup-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "mor-nielsen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1854,
+        "month": 10,
+        "day": 11
+      },
+      "title": "Fødsel · Frandsine Kirstine Jensen",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 48 og 50"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-mor-nielsen-tvingstrup-doed",
+      "type": "død",
+      "personIds": [
+        "mor-nielsen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1936,
+        "month": 7,
+        "day": 27
+      },
+      "title": "Død · Frandsine Kirstine Jensen",
+      "place": "Tvingstrup",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 48 og 50"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-far-nielsen-tvingstrup-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "far-nielsen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1847,
+        "month": 5,
+        "day": 14
+      },
+      "title": "Fødsel · Søren Nielsen",
+      "place": "Ørridslev",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-far-nielsen-tvingstrup-doed",
+      "type": "død",
+      "personIds": [
+        "far-nielsen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1926,
+        "month": 7,
+        "day": 31
+      },
+      "title": "Død · Søren Nielsen",
+      "place": "Tvingstrup",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-carl-nielsen-dyrkaer-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "carl-nielsen-dyrkaer"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1885,
+        "month": 1,
+        "day": 8
+      },
+      "title": "Fødsel · Carl Nielsen",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50–51"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-carl-nielsen-dyrkaer-doed",
+      "type": "død",
+      "personIds": [
+        "carl-nielsen-dyrkaer"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1974,
+        "month": 8,
+        "day": 11
+      },
+      "title": "Død · Carl Nielsen",
+      "place": "Tvingstrup",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50–51"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-ingrid-soerine-rasmussen-voel-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "ingrid-soerine-rasmussen-voel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1894,
+        "month": 3,
+        "day": 6
+      },
+      "title": "Fødsel · Ingrid Sørine Rasmussen",
+      "place": "Voel",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 51"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-ingrid-soerine-rasmussen-voel-doed",
+      "type": "død",
+      "personIds": [
+        "ingrid-soerine-rasmussen-voel"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1973,
+        "month": 12,
+        "day": 18
+      },
+      "title": "Død · Ingrid Sørine Rasmussen",
+      "place": "Hovedgård Plejehjem",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 51"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-maren-kirstine-nielsen-gylling-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "maren-kirstine-nielsen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1887,
+        "month": 5,
+        "day": 28
+      },
+      "title": "Fødsel · Maren Kirstine Nielsen",
+      "place": "Tvingstrup",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-maren-kirstine-nielsen-gylling-doed",
+      "type": "død",
+      "personIds": [
+        "maren-kirstine-nielsen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1984,
+        "month": 2,
+        "day": 4
+      },
+      "title": "Død · Maren Kirstine Nielsen",
+      "place": "Gylling",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-morten-peter-rasmussen-gylling-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "morten-peter-rasmussen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1882,
+        "month": 10,
+        "day": 8
+      },
+      "title": "Fødsel · Morten Peter Rasmussen",
+      "place": "Gylling Overgård",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        },
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-morten-peter-rasmussen-gylling-doed",
+      "type": "død",
+      "personIds": [
+        "morten-peter-rasmussen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1960,
+        "month": 10,
+        "day": 2
+      },
+      "title": "Død · Morten Peter Rasmussen",
+      "place": "Gylling",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-mor-nielsen-tvingstrup-daab",
+      "type": "dåb",
+      "personIds": [
+        "mor-nielsen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1854,
+        "month": 12,
+        "day": 10
+      },
+      "title": "Dåb · Frandsine Kirstine Jensen",
+      "place": "Ørridslev Kirke",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 48"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-carl-nielsen-dyrkaer-daab",
+      "type": "dåb",
+      "personIds": [
+        "carl-nielsen-dyrkaer"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1885,
+        "month": 3,
+        "day": 8
+      },
+      "title": "Dåb · Carl Nielsen",
+      "place": "Ørridslev Kirke",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-maren-kirstine-nielsen-gylling-begravet",
+      "type": "begravelse",
+      "personIds": [
+        "maren-kirstine-nielsen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1984,
+        "month": 2,
+        "day": 8
+      },
+      "title": "Begravelse · Maren Kirstine Nielsen",
+      "place": "Gylling Kirkegård",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Afsluttende afsnit om dødsfald og begravelser"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-morten-peter-rasmussen-gylling-begravet",
+      "type": "begravelse",
+      "personIds": [
+        "morten-peter-rasmussen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1960,
+        "month": 10,
+        "day": 6
+      },
+      "title": "Begravelse · Morten Peter Rasmussen",
+      "place": "Gylling Kirkegård",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Afsluttende afsnit om dødsfald og begravelser"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-gylling-valg-1929",
+      "type": "erhverv",
+      "personIds": [
+        "morten-peter-rasmussen-gylling"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1929,
+        "month": 4,
+        "day": 24
+      },
+      "title": "Morten P. Rasmussen blev valgt til Folketinget",
+      "place": "Ringkøbing Amtskreds",
+      "citations": [
+        {
+          "sourceId": "src-valg-1929-gylling",
+          "locator": "Folketingsvalget 24. april 1929, s. 113, afsnit 3 D, IX, sidste række"
+        },
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false,
+      "description": "Valgtabellen viser opstillingskreds 4 og stemmetallet 1.955."
+    },
+    {
+      "id": "ev-soeren-hansen-jensgaard-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "soeren-hansen-jensgaard"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1787,
+        "month": 5,
+        "day": 11
+      },
+      "title": "Fødsel · Søren Hansen",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-frands-jensgaard-1812",
+      "type": "fødsel",
+      "personIds": [
+        "frands-soerensen-jensgaard"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1812
+      },
+      "title": "Frands Sørensen blev født",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39 og 44"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-hans-jensgaard-1814",
+      "type": "fødsel",
+      "personIds": [
+        "hans-soerensen-jensgaard"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1814
+      },
+      "title": "Hans Sørensen blev født",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-frands-jensgaard-1852",
+      "type": "død",
+      "personIds": [
+        "frands-soerensen-jensgaard"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1852
+      },
+      "title": "Frands Sørensen døde",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-frands-maren-1845",
+      "type": "vielse",
+      "personIds": [
+        "frands-soerensen-jensgaard",
+        "maren-kirstine-nielsdatter-tvingstrup"
+      ],
+      "date": {
+        "precision": "year",
+        "year": 1845
+      },
+      "title": "Frands Sørensen og Maren Kirstine Nielsdatter blev gift",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-jensgaard-faeste-1843",
+      "type": "registrering",
+      "personIds": [
+        "frands-soerensen-jensgaard",
+        "soeren-hansen-jensgaard"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1843,
+        "month": 4,
+        "day": 28
+      },
+      "title": "Retten godkendte overdragelsen af fæstet fra far til søn",
+      "place": "Stensballegård Birk",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39, 42–43"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false,
+      "description": "Fæstebrevet er dateret 25. april. Godkendelsen er dateret 28. april."
+    },
+    {
+      "id": "ev-jensgaard-testamente-1851",
+      "type": "registrering",
+      "personIds": [
+        "frands-soerensen-jensgaard",
+        "maren-kirstine-nielsdatter-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1851,
+        "month": 10,
+        "day": 24
+      },
+      "title": "Gensidigt testamente i Tvingstrup",
+      "place": "Tvingstrup",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false,
+      "description": "Ægteparret oplyste, at de ikke havde livsarvinger. Ved nyt ægteskab skulle længstlevende betale 200 rigsdaler i sølv til førstafdødes arvinger."
+    },
+    {
+      "id": "ev-thomas-hansen-1816",
+      "type": "vielse",
+      "personIds": [
+        "thomas-hansen-tvingstrup",
+        "maria-kirstine-madsdatter-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1816,
+        "month": 11,
+        "day": 1
+      },
+      "title": "Thomas Hansen og Maria Kirstine Madsdatter",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 4, note 10"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-thomas-hansen-1814",
+      "type": "vielse",
+      "personIds": [
+        "thomas-hansen-tvingstrup",
+        "mariane-jensdatter-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1814,
+        "month": 10,
+        "day": 14
+      },
+      "title": "Thomas Hansen og Mariane Jensdatter",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 3"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-mariane-jensdatter-tvingstrup-doed",
+      "type": "død",
+      "personIds": [
+        "mariane-jensdatter-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1816,
+        "month": 4,
+        "day": 1
+      },
+      "title": "Død · Mariane Jensdatter",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 3"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-rasmus-barn-thomas-hansen-tvingstrup-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "rasmus-barn-thomas-hansen-tvingstrup"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1832,
+        "month": 7,
+        "day": 3
+      },
+      "title": "Fødsel · Rasmus Thomasen",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 6"
+        }
+      ],
+      "status": "sandsynlig",
+      "familyTimeline": false
     }
   ],
   "unions": [
@@ -1892,6 +3488,10 @@
         {
           "sourceId": "src-aale-1935",
           "locator": "Opslag 11, s. 8, fødte drenge 1935 nr. 7"
+        },
+        {
+          "sourceId": "src-aale-bodil",
+          "locator": "Opslag 75, s. 72, nr. 3"
         }
       ]
     },
@@ -1943,8 +3543,13 @@
         {
           "sourceId": "src-oerridslev-vielse",
           "locator": "Opslag 20, s. 16, nr. 8"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
         }
-      ]
+      ],
+      "marriageEventId": "ev-oerridslev-1904-14"
     },
     {
       "id": "u-hans-dagmar",
@@ -2224,6 +3829,198 @@
       ],
       "kind": "ægteskab",
       "marriageEventId": "ev-jens-karen-as"
+    },
+    {
+      "id": "u-nielsen-tvingstrup",
+      "partners": [
+        "far-nielsen-tvingstrup",
+        "mor-nielsen-tvingstrup"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ],
+      "marriageEventId": "ev-u-nielsen-tvingstrup-vielse"
+    },
+    {
+      "id": "u-bojsen-tvingstrup",
+      "partners": [
+        "far-bojsen-tvingstrup",
+        "mor-bojsen-tvingstrup"
+      ],
+      "kind": "ægteskab",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        }
+      ]
+    },
+    {
+      "id": "u-frands-maren",
+      "partners": [
+        "frands-soerensen-jensgaard",
+        "maren-kirstine-nielsdatter-tvingstrup"
+      ],
+      "kind": "ægteskab",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        }
+      ],
+      "marriageEventId": "ev-frands-maren-1845"
+    },
+    {
+      "id": "u-jens-maren-jensgaard",
+      "partners": [
+        "jens-thomasen-tvingstrup",
+        "maren-kirstine-nielsdatter-tvingstrup"
+      ],
+      "kind": "ægteskab",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        }
+      ],
+      "marriageEventId": "ev-u-jens-maren-jensgaard-vielse"
+    },
+    {
+      "id": "u-carl-ingrid",
+      "partners": [
+        "carl-nielsen-dyrkaer",
+        "ingrid-soerine-rasmussen-voel"
+      ],
+      "kind": "ægteskab",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 51"
+        }
+      ],
+      "marriageEventId": "ev-u-carl-ingrid-vielse"
+    },
+    {
+      "id": "u-morten-maren-gylling",
+      "partners": [
+        "morten-peter-rasmussen-gylling",
+        "maren-kirstine-nielsen-gylling"
+      ],
+      "kind": "ægteskab",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Vielsen 22. november 1913"
+        }
+      ],
+      "marriageEventId": "ev-u-morten-maren-gylling-vielse"
+    },
+    {
+      "id": "u-thomas-kirstine-gylling",
+      "partners": [
+        "thomas-rasmussen-gylling",
+        "kirstine-cecilie-mortensen-gylling"
+      ],
+      "kind": "ægteskab",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Morten Peters forældre"
+        },
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+        }
+      ]
+    },
+    {
+      "id": "u-soeren-kirsten-jensgaard",
+      "partners": [
+        "soeren-hansen-jensgaard",
+        "kirsten-jensdatter-jensgaard"
+      ],
+      "kind": "ægteskab",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 41, aftægtsaftale"
+        }
+      ]
+    },
+    {
+      "id": "u-frands-joergensen-kirsten",
+      "partners": [
+        "frands-joergensen-jensgaard",
+        "kirsten-jensdatter-jensgaard"
+      ],
+      "kind": "ægteskab",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1532, 3. juni 1811, fol. 200"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39"
+        }
+      ]
+    },
+    {
+      "id": "u-thomas-hansen-1816",
+      "partners": [
+        "thomas-hansen-tvingstrup",
+        "maria-kirstine-madsdatter-tvingstrup"
+      ],
+      "kind": "ægteskab",
+      "marriageEventId": "ev-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 4, note 10"
+        }
+      ]
+    },
+    {
+      "id": "u-thomas-hansen-1814",
+      "partners": [
+        "thomas-hansen-tvingstrup",
+        "mariane-jensdatter-tvingstrup"
+      ],
+      "kind": "ægteskab",
+      "marriageEventId": "ev-thomas-hansen-1814",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 3"
+        }
+      ]
     }
   ],
   "parentChild": [
@@ -2521,7 +4318,8 @@
           "sourceId": "src-as-1909-nb",
           "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
         }
-      ]
+      ],
+      "note": "Vielsen identificerer faderen som Rasmus Offersen. Konfirmationen bruger Hansen. Identiteten på tværs af efternavnene er sandsynlig."
     },
     {
       "id": "pc-rasmus-inger-mor",
@@ -2542,6 +4340,10 @@
         {
           "sourceId": "src-klakring-1884-3",
           "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+        },
+        {
+          "sourceId": "src-klakring-konf-1898-7",
+          "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
         }
       ]
     },
@@ -2804,6 +4606,462 @@
           "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 189, opsl. 135, anno 1892, nr. 12"
         }
       ]
+    },
+    {
+      "id": "pc-far-nielsen-tvingstrup-niels-peder-nielsen",
+      "parentId": "far-nielsen-tvingstrup",
+      "childId": "niels-peder-nielsen",
+      "role": "far",
+      "unionId": "u-nielsen-tvingstrup",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        }
+      ]
+    },
+    {
+      "id": "pc-mor-nielsen-tvingstrup-niels-peder-nielsen",
+      "parentId": "mor-nielsen-tvingstrup",
+      "childId": "niels-peder-nielsen",
+      "role": "mor",
+      "unionId": "u-nielsen-tvingstrup",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        }
+      ]
+    },
+    {
+      "id": "pc-far-bojsen-tvingstrup-marie-kirstine-bojsen",
+      "parentId": "far-bojsen-tvingstrup",
+      "childId": "marie-kirstine-bojsen",
+      "role": "far",
+      "unionId": "u-bojsen-tvingstrup",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        }
+      ]
+    },
+    {
+      "id": "pc-mor-bojsen-tvingstrup-marie-kirstine-bojsen",
+      "parentId": "mor-bojsen-tvingstrup",
+      "childId": "marie-kirstine-bojsen",
+      "role": "mor",
+      "unionId": "u-bojsen-tvingstrup",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        }
+      ]
+    },
+    {
+      "id": "pc-jens-thomasen-tvingstrup-mor-nielsen-tvingstrup",
+      "parentId": "jens-thomasen-tvingstrup",
+      "childId": "mor-nielsen-tvingstrup",
+      "role": "far",
+      "unionId": "u-jens-maren-jensgaard",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 48"
+        }
+      ]
+    },
+    {
+      "id": "pc-maren-kirstine-nielsdatter-tvingstrup-mor-nielsen-tvingstrup",
+      "parentId": "maren-kirstine-nielsdatter-tvingstrup",
+      "childId": "mor-nielsen-tvingstrup",
+      "role": "mor",
+      "unionId": "u-jens-maren-jensgaard",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 48"
+        }
+      ]
+    },
+    {
+      "id": "pc-thomas-rasmussen-gylling-morten-peter-rasmussen-gylling",
+      "parentId": "thomas-rasmussen-gylling",
+      "childId": "morten-peter-rasmussen-gylling",
+      "role": "far",
+      "unionId": "u-thomas-kirstine-gylling",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Morten Peters forældre"
+        },
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+        }
+      ]
+    },
+    {
+      "id": "pc-kirstine-cecilie-mortensen-gylling-morten-peter-rasmussen-gylling",
+      "parentId": "kirstine-cecilie-mortensen-gylling",
+      "childId": "morten-peter-rasmussen-gylling",
+      "role": "mor",
+      "unionId": "u-thomas-kirstine-gylling",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Morten Peters forældre"
+        },
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+        }
+      ]
+    },
+    {
+      "id": "pc-far-nielsen-tvingstrup-carl-nielsen-dyrkaer",
+      "parentId": "far-nielsen-tvingstrup",
+      "childId": "carl-nielsen-dyrkaer",
+      "role": "far",
+      "unionId": "u-nielsen-tvingstrup",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ]
+    },
+    {
+      "id": "pc-mor-nielsen-tvingstrup-carl-nielsen-dyrkaer",
+      "parentId": "mor-nielsen-tvingstrup",
+      "childId": "carl-nielsen-dyrkaer",
+      "role": "mor",
+      "unionId": "u-nielsen-tvingstrup",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ]
+    },
+    {
+      "id": "pc-far-nielsen-tvingstrup-maren-kirstine-nielsen-gylling",
+      "parentId": "far-nielsen-tvingstrup",
+      "childId": "maren-kirstine-nielsen-gylling",
+      "role": "far",
+      "unionId": "u-nielsen-tvingstrup",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        }
+      ]
+    },
+    {
+      "id": "pc-mor-nielsen-tvingstrup-maren-kirstine-nielsen-gylling",
+      "parentId": "mor-nielsen-tvingstrup",
+      "childId": "maren-kirstine-nielsen-gylling",
+      "role": "mor",
+      "unionId": "u-nielsen-tvingstrup",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        }
+      ]
+    },
+    {
+      "id": "pc-soeren-hansen-jensgaard-frands-soerensen-jensgaard",
+      "parentId": "soeren-hansen-jensgaard",
+      "childId": "frands-soerensen-jensgaard",
+      "role": "far",
+      "unionId": "u-soeren-kirsten-jensgaard",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39, 41–43"
+        }
+      ]
+    },
+    {
+      "id": "pc-kirsten-jensdatter-jensgaard-frands-soerensen-jensgaard",
+      "parentId": "kirsten-jensdatter-jensgaard",
+      "childId": "frands-soerensen-jensgaard",
+      "role": "mor",
+      "unionId": "u-soeren-kirsten-jensgaard",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39, 41–43"
+        }
+      ]
+    },
+    {
+      "id": "pc-soeren-hansen-jensgaard-hans-soerensen-jensgaard",
+      "parentId": "soeren-hansen-jensgaard",
+      "childId": "hans-soerensen-jensgaard",
+      "role": "far",
+      "unionId": "u-soeren-kirsten-jensgaard",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39"
+        }
+      ]
+    },
+    {
+      "id": "pc-kirsten-jensdatter-jensgaard-hans-soerensen-jensgaard",
+      "parentId": "kirsten-jensdatter-jensgaard",
+      "childId": "hans-soerensen-jensgaard",
+      "role": "mor",
+      "unionId": "u-soeren-kirsten-jensgaard",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39"
+        }
+      ]
+    },
+    {
+      "id": "pc-thomas-hansen-tvingstrup-jens-thomasen-tvingstrup",
+      "parentId": "thomas-hansen-tvingstrup",
+      "childId": "jens-thomasen-tvingstrup",
+      "role": "far",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-orridslev-jens-1817",
+          "locator": "Ørridslev 1814–1834, opslag 14, s. 12, drenge nr. 6 i 1817"
+        }
+      ]
+    },
+    {
+      "id": "pc-maria-kirstine-madsdatter-tvingstrup-jens-thomasen-tvingstrup",
+      "parentId": "maria-kirstine-madsdatter-tvingstrup",
+      "childId": "jens-thomasen-tvingstrup",
+      "role": "mor",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-orridslev-jens-1817",
+          "locator": "Ørridslev 1814–1834, opslag 14, s. 12, drenge nr. 6 i 1817"
+        }
+      ]
+    },
+    {
+      "id": "pc-thomas-hansen-tvingstrup-hans-barn-thomas-hansen-tvingstrup",
+      "parentId": "thomas-hansen-tvingstrup",
+      "childId": "hans-barn-thomas-hansen-tvingstrup",
+      "role": "far",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-maria-kirstine-madsdatter-tvingstrup-hans-barn-thomas-hansen-tvingstrup",
+      "parentId": "maria-kirstine-madsdatter-tvingstrup",
+      "childId": "hans-barn-thomas-hansen-tvingstrup",
+      "role": "mor",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-thomas-hansen-tvingstrup-mariane-barn-thomas-hansen-tvingstrup",
+      "parentId": "thomas-hansen-tvingstrup",
+      "childId": "mariane-barn-thomas-hansen-tvingstrup",
+      "role": "far",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-maria-kirstine-madsdatter-tvingstrup-mariane-barn-thomas-hansen-tvingstrup",
+      "parentId": "maria-kirstine-madsdatter-tvingstrup",
+      "childId": "mariane-barn-thomas-hansen-tvingstrup",
+      "role": "mor",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-thomas-hansen-tvingstrup-bodil-barn-thomas-hansen-tvingstrup",
+      "parentId": "thomas-hansen-tvingstrup",
+      "childId": "bodil-barn-thomas-hansen-tvingstrup",
+      "role": "far",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-maria-kirstine-madsdatter-tvingstrup-bodil-barn-thomas-hansen-tvingstrup",
+      "parentId": "maria-kirstine-madsdatter-tvingstrup",
+      "childId": "bodil-barn-thomas-hansen-tvingstrup",
+      "role": "mor",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-thomas-hansen-tvingstrup-mads-barn-thomas-hansen-tvingstrup",
+      "parentId": "thomas-hansen-tvingstrup",
+      "childId": "mads-barn-thomas-hansen-tvingstrup",
+      "role": "far",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-maria-kirstine-madsdatter-tvingstrup-mads-barn-thomas-hansen-tvingstrup",
+      "parentId": "maria-kirstine-madsdatter-tvingstrup",
+      "childId": "mads-barn-thomas-hansen-tvingstrup",
+      "role": "mor",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-thomas-hansen-tvingstrup-rasmus-barn-thomas-hansen-tvingstrup",
+      "parentId": "thomas-hansen-tvingstrup",
+      "childId": "rasmus-barn-thomas-hansen-tvingstrup",
+      "role": "far",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "pc-maria-kirstine-madsdatter-tvingstrup-rasmus-barn-thomas-hansen-tvingstrup",
+      "parentId": "maria-kirstine-madsdatter-tvingstrup",
+      "childId": "rasmus-barn-thomas-hansen-tvingstrup",
+      "role": "mor",
+      "unionId": "u-thomas-hansen-1816",
+      "status": "sandsynlig",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
     }
   ],
   "sources": [
@@ -2830,7 +5088,7 @@
       "title": "A1367 · Bojsen-Nielsen Slægten",
       "kind": "arkivregistrering",
       "repository": "Byarkivet – Horsens",
-      "note": "Arkivskaber Niels Jørgen Hede Jørgensen. Kun katalogpost læst.",
+      "note": "Arkivskaber Niels Jørgen Hede Jørgensen. Kun katalogpost læst. Alle syv registraturpunkter er efterset. Selve slægtsfortegnelsen er ikke digitalt gengivet i opslaget.",
       "status": "uafklaret",
       "url": "https://arkiv.dk/vis/1529457"
     },
@@ -2839,7 +5097,7 @@
       "title": "B1790 · Bryllupsbillede",
       "kind": "arkivregistrering",
       "repository": "Lokalhistorisk Arkiv for Korsør og Omegn",
-      "note": "Niels Jørgen Hede Jørgensen. Ukendt fotograf. Rettigheder uafklarede.",
+      "note": "Niels Jørgen Hede Jørgensen. Ukendt fotograf. Rettigheder uafklarede. Kataloget daterer billedet til 1960–1969. Bruden er ikke navngivet.",
       "status": "uafklaret",
       "url": "https://arkiv.dk/vis/71054"
     },
@@ -3103,6 +5361,15 @@
       "url": "https://www2.statsbiblioteket.dk/mediestream/avis/record/doms_aviser_page:uuid:4b1cb679-52fa-4003-b164-0ed3522b8c22/query/%22Niels%20J%C3%B8rgen%20Hede%20J%C3%B8rgensen%22",
       "note": "Begrænset adgang. Kun metadata læst. Identiteten er ikke fastslået.",
       "status": "uafklaret"
+    },
+    {
+      "id": "src-aale-bodil",
+      "title": "Åle Sogn, fødte piger",
+      "kind": "kirkebog",
+      "repository": "Rigsarkivet",
+      "status": "kirkebog",
+      "note": "Opslag 75, s. 72, nr. 3. Originalbillede læst.",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128444#173171,29100104"
     },
     {
       "id": "src-oerridslev-vielse",
@@ -3760,6 +6027,420 @@
       "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20EMB%201783-1814%20FVD%20-%20P.%2046%20b%2C%20opsl.%2033%2C%20anno%201808.jpg",
       "repository": "Stroemming.dk",
       "note": "Originalt kirkebogsudsnit læst. Opslag efter filnavnet."
+    },
+    {
+      "id": "src-gedved-a1702",
+      "title": "A1702, nr. 7, Marie Bojsens udstyrsliste",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/1239262",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Udfoldet registratur læst. Oplysninger fra kataloget er spor. De underliggende dokumenter er ikke læst."
+    },
+    {
+      "id": "src-gedved-b728",
+      "title": "B728, bemærkning og delnumre 1–3",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/7217629",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Udfoldet registratur læst. Oplysninger fra kataloget er spor. De underliggende dokumenter er ikke læst."
+    },
+    {
+      "id": "src-gedved-b611",
+      "title": "B611, beskrivelse og bemærkning",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/1529153",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Udfoldet registratur læst. Oplysninger fra kataloget er spor. De underliggende dokumenter er ikke læst."
+    },
+    {
+      "id": "src-gedved-a834",
+      "title": "A834, nr. 2 og 5",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/1238248",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Udfoldet registratur læst. Oplysninger fra kataloget er spor. De underliggende dokumenter er ikke læst."
+    },
+    {
+      "id": "src-horsens-a1366",
+      "title": "A1366, nr. 2, 3, 11 og 15",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/1529434",
+      "repository": "Byarkivet – Horsens",
+      "note": "Udfoldet registratur læst. Oplysninger fra kataloget er spor. De underliggende dokumenter er ikke læst."
+    },
+    {
+      "id": "src-horsens-a1368",
+      "title": "A1368, nr. 1–3 og 6–7",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/1529503",
+      "repository": "Byarkivet – Horsens",
+      "note": "Udfoldet registratur læst. Oplysninger fra kataloget er spor. De underliggende dokumenter er ikke læst."
+    },
+    {
+      "id": "src-oerridslev-v-1892-50",
+      "title": "Ørridslev, viede, opslag 50, s. 49",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794041",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-51",
+      "title": "Ørridslev, viede, opslag 51, s. 50",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794042",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-52",
+      "title": "Ørridslev, viede, opslag 52, s. 51",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794043",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-53",
+      "title": "Ørridslev, viede, opslag 53, s. 52",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794044",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-54",
+      "title": "Ørridslev, viede, opslag 54, s. 53",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794045",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-55",
+      "title": "Ørridslev, viede, opslag 55, s. 54",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794046",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Tom formular."
+    },
+    {
+      "id": "src-oerridslev-v-1892-56",
+      "title": "Ørridslev, viede, opslag 56, s. 55",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794047",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-57",
+      "title": "Ørridslev, viede, opslag 57, s. 56",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794048",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-58",
+      "title": "Ørridslev, viede, opslag 58, s. 57",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794049",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-oerridslev-v-1892-59",
+      "title": "Ørridslev, viede, opslag 59, s. 58",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794050",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Tom formular."
+    },
+    {
+      "id": "src-oerridslev-v-1892-60",
+      "title": "Ørridslev, viede, opslag 60, s. 59",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794051",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Brudeparrenes navne gennemgået uden sikkert match."
+    },
+    {
+      "id": "src-klakring-konf-1898-7",
+      "title": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17124508#165497,27798576",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst i forstørrelse. Datoen ved nr. 2 gentages med ditto ved nr. 7. Navn, fødselsdato, dåbsdato og forældre er læst i nr. 7."
+    },
+    {
+      "id": "src-juelsminde-b5016",
+      "title": "Juelsminde Lokalarkiv B5016 · beskrivelse og bemærkning",
+      "kind": "arkivregistrering",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/vis/4664167",
+      "repository": "Juelsminde Lokalarkiv",
+      "note": "Katalogpost læst. Identitet i stamtræet og brugsret uafklaret. Ingen billedfil gemt."
+    },
+    {
+      "id": "src-juelsminde-b5017",
+      "title": "Juelsminde Lokalarkiv B5017 · Jens Offersen",
+      "kind": "arkivregistrering",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/vis/4664207",
+      "repository": "Juelsminde Lokalarkiv",
+      "note": "Katalogpost læst. Identitet i stamtræet og brugsret uafklaret. Ingen billedfil gemt."
+    },
+    {
+      "id": "src-juelsminde-b5018",
+      "title": "Juelsminde Lokalarkiv B5018 · Hans og Marie Offersen og Hans Hansen",
+      "kind": "arkivregistrering",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/vis/4664227",
+      "repository": "Juelsminde Lokalarkiv",
+      "note": "Katalogpost læst. Identitet i stamtræet og brugsret uafklaret. Ingen billedfil gemt."
+    },
+    {
+      "id": "src-juelsminde-b1276",
+      "title": "Juelsminde Lokalarkiv B1276 · Dilettant i Klakring",
+      "kind": "arkivregistrering",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/vis/6081245",
+      "repository": "Juelsminde Lokalarkiv",
+      "note": "Katalogpost læst. Identitet i stamtræet og brugsret uafklaret. Ingen billedfil gemt."
+    },
+    {
+      "id": "src-m1012-klakring",
+      "title": "M1012, Eleonora Jensens erindringer, katalog",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/7396856",
+      "repository": "Glud-Rårup-Skjold-Hjarnø Lokalarkiv",
+      "note": "Katalog og medfølgende tekst undersøgt."
+    },
+    {
+      "id": "src-m1012-tekst",
+      "title": "M1012, PDF s. 2 og 5",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/pdfviewer/viewpdf?originalId=7a23e29bee4e429f8baef5be061a847e",
+      "repository": "Glud-Rårup-Skjold-Hjarnø Lokalarkiv",
+      "note": "Tekstlag i PDF læst. Ingen original kirkebog."
+    },
+    {
+      "id": "src-oerridslev-1904-14",
+      "title": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313466,27794039",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst ved flere forstørrelser. Anden række mellem nr. 13 og 15. Forældrenes navne er kun delvist gengivet, hvor skriften er vanskelig. Datoerne for fødslerne skal efterprøves i fødselsregistret."
+    },
+    {
+      "id": "src-oerridslev-konf-niels",
+      "title": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313468,27794186",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Niels Peter Nielsen. Forældrefeltet læst ved forstørrelse. Dåbsdagen er vanskelig at tyde."
+    },
+    {
+      "id": "src-oerridslev-konf-marie",
+      "title": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313468,27794264",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Nederste række. Dato og kirke følger nr. 1 umiddelbart ovenfor. Forårets nr. 12 har andre forældre."
+    },
+    {
+      "id": "src-oerridslev-konf-hold",
+      "title": "Ørridslev, konfirmerede drenge 1896, opslag 16, s. 15, nr. 1–5",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#313468,27794185",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Forårsholdet begynder her og fortsætter på s. 16."
+    },
+    {
+      "id": "src-oerridslev-1881-slut",
+      "title": "Ørridslev, fødte drenge 1881, opslag 103, nr. 18",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#173807,29241935",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Sidste udfyldte række er fra december 1881."
+    },
+    {
+      "id": "src-oerridslev-1860-piger",
+      "title": "Ørridslev, fødte piger 1860, opslag 105",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#173807,29241937",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst. Her er årgangen 1860 begyndt i pigeafsnittet."
+    },
+    {
+      "id": "src-gedved-b726",
+      "title": "B726, Springkildegård før udflytningen",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/1531667",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Billedkort læst. Fotograf ukendt. Ingen verificeret ret til gengivelse."
+    },
+    {
+      "id": "src-gedved-b1135",
+      "title": "B1135, Dyrkærgård og Springkildegårds gamle stuehus",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/5706673",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Billedkort læst. Fotograf ukendt. Ingen verificeret ret til gengivelse."
+    },
+    {
+      "id": "src-ask-1929",
+      "title": "As-Klakring Sogneråd 1929–33, s. 32, nr. 1 og 6",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://juelsminde-lokalarkiv.dk/wp-content/uploads/2024/01/ASK-Sogneraad.pdf#page=29",
+      "repository": "Juelsminde Lokalarkiv",
+      "note": "PDF-side 29 læst. Lokalhistorisk oversigt over valgperiode 29."
+    },
+    {
+      "id": "src-dyrkaer-2016",
+      "title": "Østjysk Hjemstavn 2016, Dyrkærgård i Tvingstrup, s. 36–54",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://slaegtsbibliotek.dk/929594.pdf#page=54",
+      "repository": "Danskernes Historie Online",
+      "note": "Digital tekst og billedtekster læst. Trykte sidetal bruges. Dokumenterne kendes kun i gengivelse. Årbogens kolofon henviser som udgangspunkt til artiklernes forfattere for billeder."
+    },
+    {
+      "id": "src-arrevad-1973",
+      "title": "Kirstine Schaarup Arrevad, Barndom i Tvingstrup, Østjysk Hjemstavn 1973, s. 43–46 og navneregister",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://slaegtsbibliotek.dk/934644.pdf#page=137",
+      "repository": "Danskernes Historie Online",
+      "note": "Erindringer og register læst i digital tekst. Linket går til registeret. Brug de trykte sider for selve beretningen. Registeret er afledt af teksten."
+    },
+    {
+      "id": "src-gylling-rasmussen",
+      "title": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://www.fjordpastoratet.dk/kirkerne/gylling-kirke/bevaringsvaerdige-gravsten/morten-p-rasmussens-sten",
+      "repository": "Fjordpastoratet",
+      "note": "Biografisk tekst under gravstensbilledet. Ingen original kirkebog læst her."
+    },
+    {
+      "id": "src-fog-1938",
+      "title": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178",
+      "kind": "fagbiografi",
+      "status": "sandsynlig",
+      "url": "https://slaegtsbibliotek.dk/931405.pdf#page=179",
+      "repository": "Danskernes Historie Online",
+      "note": "Digital tekst læst, herunder den biografiske notits. Billedsiden er ikke visuelt verificeret. Fotografi og brugsret uafklaret."
+    },
+    {
+      "id": "src-valg-1929-gylling",
+      "title": "Folketingsvalget 24. april 1929, s. 113, afsnit 3 D, IX, sidste række",
+      "kind": "faglitteratur",
+      "status": "sandsynlig",
+      "url": "https://www.dst.dk/Site/Dst/Udgivelser/GetPubFile.aspx?id=20221&sid=valg1929#page=113",
+      "repository": "Danmarks Statistik",
+      "note": "Digital tabel læst. Stemmetal er tabellens betegnelse. Ingen særskilt opgørelse af personlige stemmer anvendt."
+    },
+    {
+      "id": "src-gylling-b1573",
+      "title": "Gylling B1573, Eventyr på fodrejsen, bemærkning om anden række",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/2636028",
+      "repository": "Lokalhistorisk Arkiv for Gylling og Omegn",
+      "note": "Billedkort læst. Fotograf ukendt. Ingen dokumenteret ret til gengivelse."
+    },
+    {
+      "id": "src-gylling-b1946",
+      "title": "Gylling B1946, beskrivelse og bemærkning",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/vis/5675989",
+      "repository": "Lokalhistorisk Arkiv for Gylling og Omegn",
+      "note": "Billedkort læst. Fotograf ukendt. Ingen dokumenteret ret til gengivelse."
+    },
+    {
+      "id": "src-brejl-voer-nim",
+      "title": "Voer og Nim herreder, skifteuddrag, løbenr. 1495–1639",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://www.brejl.dk/voernim.html",
+      "repository": "Brejl",
+      "note": "Skifteuddrag på brejl.dk. Ingen originalprotokol læst. Datoer for skifte må ikke uden videre bruges som dødsdatoer."
+    },
+    {
+      "id": "src-jeppesen-tvingstrup",
+      "title": "Thøger Jeppesen, Det gamle Tvingstrup, afsnit om matr. 16–17 og trepartsgården",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/pdfviewer/viewpdf?originalId=f5e16de3656447c9ab0149e697a4c597",
+      "repository": "Gedved Egnsarkiv, M19",
+      "note": "Teksten læst i den digitaliserede artikel. Kortet er en senere rekonstruktion med forbehold."
+    },
+    {
+      "id": "src-karlsminde-register",
+      "title": "Gedved Egnsarkiv, Karlsminde, billedregistreringerne 1939–1965 og 1989",
+      "kind": "arkivregistrering",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/soeg?ValgteArkiverIds=252&searchString=Tvingstrup%2C+%22Karlsminde%22",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Søgeresultat med henvisning til A371. Individuelle billedkort og rettigheder ikke verificeret."
+    },
+    {
+      "id": "src-orridslev-jens-1817",
+      "title": "Ørridslev 1814–1834, opslag 14, s. 12, drenge nr. 6 i 1817",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/billedviser?epid=17128660#173805,29241283",
+      "repository": "Rigsarkivet",
+      "note": "Originalbillede læst i forstørrelse. Jens Thomasen, 22. november, Thomas Hansen og Maria Kirstine Madsdatter i Tvingstrup. Moderens mellemnavn er delt over to linjer."
+    },
+    {
+      "id": "src-karlsminde-gedved",
+      "title": "Karlsminde i Tvingstrup, gårdhistorie",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://arkiv.dk/pdfviewer/viewpdf?originalId=fb3329db48094e53805a821f99715fd7",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Sekundær fremstilling med afskrifter. FT 1834 og 1845 er ikke læst i original."
+    },
+    {
+      "id": "src-ingemann-foto-gedved",
+      "title": "Tvingstrup, bilaget ingemann-foto",
+      "kind": "billede",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/pdfviewer/viewpdf?originalId=649cabc63a6e4d24ab92cb8e24d72f1e",
+      "repository": "Gedved Egnsarkiv",
+      "note": "Kun henvisning. Ingen sikker identifikation eller tilladelse."
     }
   ],
   "portraits": [],
@@ -3790,50 +6471,47 @@
     },
     {
       "id": "q-oldeforaeldre",
-      "question": "Hvor og hvornår blev Niels Peder Nielsen og Marie Kirstine Bojsen viet?",
-      "context": "Jens og Anes vielse er fundet i Klakring. Tvingstrup er fortsat et spor for det andet par.",
+      "question": "Hvad er det fulde navn på Niels Peters mor ved hans dåb?",
+      "context": "To lokalhistoriske kilder angiver Frandsine Kirstine Jensen. Det kan forklare både Kirstine Jensen i 1896 og den foreløbige læsning Frantsine i 1904. Gårdhistorien bruger også Jensdatter. Den præcise dåbsform er åben.",
       "personIds": [
         "niels-peder-nielsen",
-        "marie-kirstine-bojsen"
+        "mor-nielsen-tvingstrup"
       ],
       "citations": [
         {
-          "sourceId": "src-as-joergen",
-          "locator": "Opslag 27, s. 23, nr. 7"
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
         },
         {
-          "sourceId": "src-as-hans",
-          "locator": "Opslag 30, s. 26, nr. 7"
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, s. 47, nr. 14"
         },
         {
-          "sourceId": "src-oerridslev-nanna",
-          "locator": "Opslag 122, s. 127, nr. 8"
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
         },
         {
-          "sourceId": "src-oerridslev-vielse",
-          "locator": "Opslag 20, s. 16, nr. 8"
-        },
-        {
-          "sourceId": "src-klakring-1909-9",
-          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
-        },
-        {
-          "sourceId": "src-as-1909-nb",
-          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
         }
       ],
       "status": "uafklaret"
     },
     {
       "id": "q-klakring-hansen-offersen",
-      "question": "Hvorfor afviger faderens efternavn i 1884 og 1909?",
-      "context": "Faderens navn i 1884 læses foreløbigt som Rasmus Hansen. I 1909 står Rasmus Offersen. Årsagen er ukendt. Sammenhold hovedministerialbogen med Anes konfirmation og forældrenes vielse, før navneformerne knyttes til samme person.",
+      "question": "Hvilken kilde forklarer overgangen fra Hansen i 1898 til Offersen i 1909?",
+      "context": "Ved konfirmationen 17. april 1898 står Ane Kirstine Hansine Hansen som datter af gårdmand Rasmus Hansen og Inger Marie Hansen i Klakring. Fødslen 1. marts og dåben 4. maj 1884 stemmer med fødselsindførslen. Konfirmationen bekræfter Hansine og brugen af Hansen. Ved vielsen i 1909 står der Offersen for både far og datter. En eventuel navnebevilling er endnu ikke fundet.",
       "personIds": [
         "ane-kirstine-offersen",
-        "rasmus-offersen-klakring"
+        "rasmus-offersen-klakring",
+        "inger-marie-hansen-klakring"
       ],
       "status": "uafklaret",
       "citations": [
+        {
+          "sourceId": "src-klakring-konf-1898-7",
+          "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
+        },
         {
           "sourceId": "src-klakring-1884-3",
           "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
@@ -4065,7 +6743,7 @@
       "id": "lead-bojsen-alder",
       "title": "Tvingstrup og Ørridslev",
       "body": [
-        "Søg efter Niels Peder Nielsen og Marie Kirstine Bojsen omkring 1881–1882. Begge angives som 31-årige i Nannas fødselsindførsel. Årstallene er søgeintervaller."
+        "Konfirmationerne bekræfter fødselsdatoerne fra vielsen. I bindet mærket 1860–1891 viser opslag 103 december 1881 og opslag 105 piger fra 1860. Ingen dåb fra 1882 blev fundet i det undersøgte udsnit. Undersøg hovedministerialbogen og eventuelle særskilte bind."
       ],
       "kind": "kildespor",
       "personIds": [
@@ -4073,6 +6751,26 @@
         "marie-kirstine-bojsen"
       ],
       "citations": [
+        {
+          "sourceId": "src-oerridslev-1881-slut",
+          "locator": "Ørridslev, fødte drenge 1881, opslag 103, nr. 18"
+        },
+        {
+          "sourceId": "src-oerridslev-1860-piger",
+          "locator": "Ørridslev, fødte piger 1860, opslag 105"
+        },
+        {
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+        },
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        },
         {
           "sourceId": "src-oerridslev-nanna",
           "locator": "Opslag 122, s. 127, nr. 8"
@@ -4415,6 +7113,788 @@
         {
           "sourceId": "src-as-karen-1850",
           "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 214, opsl.ny 7, anno 1850, nr. 6"
+        }
+      ]
+    },
+    {
+      "id": "lead-springkilde-bryllup",
+      "title": "Vielsen i Ørridslev 24. september 1904",
+      "personIds": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "body": [
+        "Ørridslev Kirkebog bekræfter datoen fra udstyrslisten i A1702. Niels Peter Nielsen og Marie Kirstine Bojsen fra Tvingstrup blev viet i Ørridslev Kirke 24. september 1904. Ved Nannas fødsel staves faderens andet navn Peder. Begge ægtefællers navne, bopæl og aldre ved datterens fødsel støtter identifikationen."
+      ],
+      "status": "kirkebog",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        },
+        {
+          "sourceId": "src-gedved-a1702",
+          "locator": "A1702, nr. 7, Marie Bojsens udstyrsliste"
+        },
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Ørridslev, opslag 122, s. 127, nr. 8"
+        }
+      ]
+    },
+    {
+      "id": "lead-springkilde-b728",
+      "title": "Tre søskendebilleder fra Tvingstrup",
+      "personIds": [],
+      "body": [
+        "Gedved Egnsarkiv har tre skannede søskendebilleder fra Springkildegård. B728-1 nævner Asta, Gunnar, Nanna og Søren. B728-2 nævner Nanna, Asta og Gunnar. B728-3 nævner Asta og Gunnar. Navnene står i katalogets rækkefølge. Der er ingen sikker positionsnøgle. De to første billeder kan vise familiens Nanna. Forældrene skal efterprøves ved de tre øvriges dåb. Fotografen er ukendt, og rettighederne er uafklarede."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-gedved-b728",
+          "locator": "B728, bemærkning og delnumre 1–3"
+        },
+        {
+          "sourceId": "src-oerridslev-nanna",
+          "locator": "Ørridslev, opslag 122, s. 127, nr. 8"
+        },
+        {
+          "sourceId": "src-gedved-a1702",
+          "locator": "A1702, nr. 7, Marie Bojsens udstyrsliste"
+        }
+      ]
+    },
+    {
+      "id": "lead-springkilde-b611",
+      "title": "Høstbillede og gårdhistorie",
+      "personIds": [],
+      "body": [
+        "På høstfotoet fra omkring 1922 navngiver Gedved Egnsarkiv Asta Nielsen fra Springkildegård, gift Kjær, og Eva Wennerberg. B611 mangler en positionsnøgle. Navnet Kjær er et spor til en vielse, der kan identificere Astas forældre. Brugsretten er uafklaret. Fotografen er ukendt. Arkivet angiver en aflevering i december 2012. A834 nr. 5 er et sanghæfte fra gårdens jubilæum i 1975. Ejerbeskrivelsen i nr. 2 gælder kun 1600- og 1700-tallet. Ingen billedfiler er gemt."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-gedved-b611",
+          "locator": "B611, beskrivelse og bemærkning"
+        },
+        {
+          "sourceId": "src-gedved-a834",
+          "locator": "A834, nr. 2 og 5"
+        }
+      ]
+    },
+    {
+      "id": "lead-horsens-bojsen-materiale",
+      "title": "Slægtsfortegnelse og lærerfamilie",
+      "personIds": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "body": [
+        "A1367 beskriver Marius Bojsen fra Tvingstrup og registrerer Niels Jørgen Hede Jørgensen som arkivskaber. Nr. 1 er en udateret slægtsfortegnelse på 62 sider. Nr. 3 er en biografi om Mads Christensen Bojsen. A1366 nr. 11 omtaler en kirkebogsudskrift for Frands Marius Boisen i 1845 med forældrene Mads Christensen Boisen og Bodil Frantsen. Nr. 3 er en slægtstavle på seks sider. A1702 nr. 1 og 4 angiver Marius Bojsen Mortensen som forfatter. Der er ikke dokumentation for at sammenlægge de forskellige Marius-navne eller knytte lærerfamilien til Marie."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-arkiv-1529457",
+          "locator": "A1367, arkivskaber, beskrivelse og nr. 1–7"
+        },
+        {
+          "sourceId": "src-horsens-a1366",
+          "locator": "A1366, nr. 2, 3, 11 og 15"
+        },
+        {
+          "sourceId": "src-gedved-a1702",
+          "locator": "A1702, nr. 1 og 4"
+        }
+      ]
+    },
+    {
+      "id": "lead-horsens-karen-bojsen",
+      "title": "Karen Bojsens begravelse",
+      "personIds": [],
+      "body": [
+        "A1368 nr. 3 registrerer et salmehæfte til Karen Bojsens begravelse 26. april 1934. Undersøg Ørridslevs døde kvinder omkring datoen. Hendes relation til Marius og til Marie er åben. Nr. 6 omtaler et ægtepar, uden at katalogteksten identificerer begge."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-horsens-a1368",
+          "locator": "A1368, nr. 1–3 og 6–7"
+        },
+        {
+          "sourceId": "src-arkiv-1529457",
+          "locator": "A1367, arkivskaber, beskrivelse og nr. 1–7"
+        }
+      ]
+    },
+    {
+      "id": "lead-korsoer-b1790-kontrol",
+      "title": "Bryllupsbilledet i Korsør",
+      "personIds": [],
+      "body": [
+        "B1790 er dateret til 1960’erne. Arkivet navngiver kun brudgommen. Der mangler dato, navngiven brud og anden entydig identifikation. Fotografen er ukendt. Billedet er ikke knyttet til en person."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-arkiv-71054",
+          "locator": "Korsør B1790, beskrivelse, periode og fotograf"
+        },
+        {
+          "sourceId": "src-arkiv-1529457",
+          "locator": "A1367, arkivskaber, beskrivelse og nr. 1–7"
+        }
+      ]
+    },
+    {
+      "id": "lead-oerridslev-1905-1906",
+      "title": "Vielser i 1905 og 1906",
+      "personIds": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen"
+      ],
+      "body": [
+        "Opslag 50–60 i Ørridslevs vielsesbog 1892–1906 gav intet sikkert match. Opslag 55 og 59 er blanke. Valg af opslag 46–48 ændrede adressen, men billedviseren blev stående på opslag 50. De tre opslag er derfor ulæste."
+      ],
+      "status": "uafklaret",
+      "kind": "negativt fund",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-v-1892-50",
+          "locator": "Ørridslev, viede, opslag 50, s. 49"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-51",
+          "locator": "Ørridslev, viede, opslag 51, s. 50"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-52",
+          "locator": "Ørridslev, viede, opslag 52, s. 51"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-53",
+          "locator": "Ørridslev, viede, opslag 53, s. 52"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-54",
+          "locator": "Ørridslev, viede, opslag 54, s. 53"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-55",
+          "locator": "Ørridslev, viede, opslag 55, s. 54"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-56",
+          "locator": "Ørridslev, viede, opslag 56, s. 55"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-57",
+          "locator": "Ørridslev, viede, opslag 57, s. 56"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-58",
+          "locator": "Ørridslev, viede, opslag 58, s. 57"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-59",
+          "locator": "Ørridslev, viede, opslag 59, s. 58"
+        },
+        {
+          "sourceId": "src-oerridslev-v-1892-60",
+          "locator": "Ørridslev, viede, opslag 60, s. 59"
+        }
+      ]
+    },
+    {
+      "id": "lead-ane-konfirmation",
+      "title": "Anes navn som konfirmand",
+      "personIds": [
+        "ane-kirstine-offersen",
+        "inger-marie-hansen-klakring",
+        "rasmus-offersen-klakring"
+      ],
+      "body": [
+        "Ved konfirmationen 17. april 1898 står Ane Kirstine Hansine Hansen som datter af gårdmand Rasmus Hansen og Inger Marie Hansen i Klakring. Fødslen 1. marts og dåben 4. maj 1884 stemmer med fødselsindførslen. Konfirmationen bekræfter Hansine og brugen af Hansen. Ved vielsen i 1909 står der Offersen for både far og datter. En eventuel navnebevilling er endnu ikke fundet."
+      ],
+      "status": "kirkebog",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-klakring-konf-1898-7",
+          "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
+        },
+        {
+          "sourceId": "src-klakring-1884-3",
+          "locator": "Klakring, fødte piger 1884, opslag 102, nr. 3"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring, viede 1909, opslag 176, s. 176, nr. 9"
+        },
+        {
+          "sourceId": "src-as-1909-nb",
+          "locator": "As, viede 1909, opslag 127, s. 180, NB mellem nr. 3 og 4"
+        }
+      ]
+    },
+    {
+      "id": "lead-klakring-inge-marie",
+      "title": "Muligt fotografi af Anes mor",
+      "personIds": [
+        "inger-marie-hansen-klakring",
+        "rasmus-offersen-klakring"
+      ],
+      "body": [
+        "Juelsminde Lokalarkiv placerer Inge Marie Offersen til højre ved siden af Marie Larsen i Færgegårdens have. Arkivet kalder hende Rasmus Offersens hustru. Ægtefællens navn og Klakring taler for et match, men kataloget skriver Inge, mens kirkebøgerne har Inger. Pigenavn, dato og fotograf mangler. Billedet er et sort-hvidt positiv, 13 × 9. Identitet og brugsret er uafklarede."
+      ],
+      "status": "sandsynlig",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-juelsminde-b5016",
+          "locator": "Juelsminde Lokalarkiv B5016 · beskrivelse og bemærkning"
+        },
+        {
+          "sourceId": "src-klakring-konf-1898-7",
+          "locator": "Klakring, konfirmerede piger, opslag 118, s. 142, nr. 7"
+        },
+        {
+          "sourceId": "src-klakring-1909-9",
+          "locator": "Klakring 1909, vielse nr. 9"
+        }
+      ]
+    },
+    {
+      "id": "lead-klakring-andre-offersen",
+      "title": "Andre billeder fra Klakring",
+      "personIds": [],
+      "body": [
+        "Hansen og Bryde har fotograferet Jens Offersen på B5017. B5018 viser Hans og Marie Offersen samt Hans Hansen foran et hus. Begge fotos er udaterede. B1276 nævner Hans Peter Offersen og Sigurd Offersen i hver sin række. Fotografen er ukendt på B5018 og B1276. Ingen af navnene er sikkert knyttet til Anes familie."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-juelsminde-b5017",
+          "locator": "Juelsminde Lokalarkiv B5017 · Jens Offersen"
+        },
+        {
+          "sourceId": "src-juelsminde-b5018",
+          "locator": "Juelsminde Lokalarkiv B5018 · Hans og Marie Offersen og Hans Hansen"
+        },
+        {
+          "sourceId": "src-juelsminde-b1276",
+          "locator": "Juelsminde Lokalarkiv B1276 · Dilettant i Klakring"
+        }
+      ]
+    },
+    {
+      "id": "lead-klakring-m1012",
+      "title": "To Offersen-navne i erindringerne",
+      "personIds": [],
+      "body": [
+        "Eleonora Jensen omtaler P. Offersen fra Klakring som køber af gården i Aastrup Havmark i 1905 på side 2. På side 5 beskriver hun sin tjeneste hos gårdmand Jens Offersen i Klakring fra november 1912 til november 1914. Teksten giver ingen sikker identifikation af manden på B5017 eller forbindelse til Rasmus."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-m1012-klakring",
+          "locator": "M1012, Eleonora Jensens erindringer, katalog"
+        },
+        {
+          "sourceId": "src-m1012-tekst",
+          "locator": "M1012, PDF s. 2 og 5"
+        },
+        {
+          "sourceId": "src-juelsminde-b5017",
+          "locator": "Juelsminde Lokalarkiv B5017 · Jens Offersen"
+        }
+      ]
+    },
+    {
+      "id": "lead-tvingstrup-forlovere",
+      "title": "To fædre som forlovere",
+      "personIds": [
+        "niels-peder-nielsen",
+        "marie-kirstine-bojsen",
+        "far-nielsen-tvingstrup",
+        "mor-nielsen-tvingstrup",
+        "far-bojsen-tvingstrup",
+        "mor-bojsen-tvingstrup"
+      ],
+      "body": [
+        "Begge fædres navne og erhverv går igen hos forloverne. Konfirmationerne støtter identifikationen af gårdmand Søren Nielsen og købmand Frans Marius Bojsen. To lokalhistoriske kilder angiver Frandsine Kirstine Jensen. Det kan forklare både Kirstine Jensen i 1896 og den foreløbige læsning Frantsine i 1904. Gårdhistorien bruger også Jensdatter. Den præcise dåbsform er åben. Karen Andersen er endnu ikke identificeret med Karen Bojsen i A1368."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-oerridslev-konf-niels",
+          "locator": "Ørridslev, konfirmerede drenge 1896, opslag 17, s. 16, nr. 10"
+        },
+        {
+          "sourceId": "src-oerridslev-konf-marie",
+          "locator": "Ørridslev, konfirmerede piger 1896, opslag 95, s. 94, efterår nr. 2"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Ørridslev, viede 1904, opslag 48 af 62, s. 47, nr. 14"
+        },
+        {
+          "sourceId": "src-horsens-a1366",
+          "locator": "A1366 nr. 11"
+        },
+        {
+          "sourceId": "src-horsens-a1368",
+          "locator": "A1368 nr. 3"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        },
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        }
+      ]
+    },
+    {
+      "id": "lead-springkilde-gamle-hus",
+      "title": "Det gamle stuehus",
+      "personIds": [],
+      "body": [
+        "B726 viser gården omkring 1870. På B1135 fra 1900–1910 er det gamle stuehus til højre og Dyrkærgård til venstre. B1135 stammer fra Svend Jørgensens bo. Billederne kan ikke dokumentere, hvor familien boede efter udflytningen i 1875."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-gedved-b726",
+          "locator": "B726, Springkildegård før udflytningen"
+        },
+        {
+          "sourceId": "src-gedved-b1135",
+          "locator": "B1135, Dyrkærgård og Springkildegårds gamle stuehus"
+        }
+      ]
+    },
+    {
+      "id": "lead-harald-klakring",
+      "title": "Matrikel 13a i Klakring",
+      "personIds": [],
+      "body": [
+        "Harald Hansen Offersen står som gårdejer på matrikel 13a i Klakring i valgperioden 1929–33. Christian Madsen Nielsen fra Overby står som formand. Listen oplyser ingen familieforbindelse. Kontroller Haralds forældre uafhængigt af efternavnet."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-ask-1929",
+          "locator": "As-Klakring Sogneråd 1929–33, s. 32, nr. 1 og 6"
+        }
+      ]
+    },
+    {
+      "id": "lead-jensgaard-familie",
+      "title": "Fra Jensgård til Dyrkærgård",
+      "personIds": [
+        "mor-nielsen-tvingstrup",
+        "far-nielsen-tvingstrup",
+        "jens-thomasen-tvingstrup",
+        "maren-kirstine-nielsdatter-tvingstrup",
+        "frands-soerensen-jensgaard",
+        "carl-nielsen-dyrkaer",
+        "ingrid-soerine-rasmussen-voel"
+      ],
+      "body": [
+        "To lokalhistoriske kilder angiver Frandsine Kirstine Jensen. Det kan forklare både Kirstine Jensen i 1896 og den foreløbige læsning Frantsine i 1904. Gårdhistorien bruger også Jensdatter. Den præcise dåbsform er åben. Gårdhistorien angiver Jens Thomasen og Maren Kirstine Nielsdatter som Frandsines forældre. Maren blev efter Frands Sørensens død gift med Jens 15. oktober 1852. Forfatteren henviser til Voer og Nim Herreders skifteprotokol 6. maj 1852, folio 200. Frandsine og Søren blev ifølge samme fremstilling viet 11. oktober 1876 i Ørridslev. Sønnen Carl overtog Jensgård i 1912 og ændrede navnet til Dyrkærgård. Skødet er gengivet med navnet Karl. Carl blev gift med Ingrid Sørine Rasmussen i 1924."
+      ],
+      "status": "sandsynlig",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 48–51"
+        },
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        }
+      ]
+    },
+    {
+      "id": "lead-nielsen-gylling",
+      "title": "Niels Peters mulige søskende",
+      "personIds": [
+        "niels-peder-nielsen",
+        "maren-kirstine-nielsen-gylling",
+        "morten-peter-rasmussen-gylling",
+        "carl-nielsen-dyrkaer"
+      ],
+      "body": [
+        "Kirstine Schaarup Arrevad husker Nils Peter, Karl, Maren og Kirstine i Søren Nielsens familie. Hun forbinder Kirstine med en Rasmussen i Gylling. Fjordpastoratet navngiver Maren Kirstine Nielsen, begge hendes forældre og ægtemanden Morten Peter Rasmussen. Navne, erhverv, by og ægteskab støtter koblingen. Maren i erindringerne holdes åben som mulig selvstændig søster. Gårdhistorien tæller fem børn, heraf tre drenge. Erindringerne nævner fire omkring forfatterens egen alder. Det er ikke nødvendigvis hele børneflokken."
+      ],
+      "status": "sandsynlig",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-arrevad-1973",
+          "locator": "S. 46 og navneregister under Nielsen"
+        },
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Gylling Kirkegård, Morten Peter Rasmussen og Maren Kirstine Nielsen"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        }
+      ]
+    },
+    {
+      "id": "lead-sigrid-bojsen",
+      "title": "Mulig søster til Marie",
+      "personIds": [
+        "marie-kirstine-bojsen"
+      ],
+      "body": [
+        "Arrevad beskriver fire døtre hos familien Bojsen og nævner Sigrid og Marie. Hustruen hed Karen. Faderen omtales som træskomand og senere kreditforeningsrepræsentant. Ved Maries vielse står købmand. Uden faderens fulde navn eller en dåbsindførsel er Sigrid kun et spor."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-arrevad-1973",
+          "locator": "S. 43–44 og navneregister under Bojsen"
+        },
+        {
+          "sourceId": "src-oerridslev-1904-14",
+          "locator": "Nr. 14, brud og forlovere"
+        }
+      ]
+    },
+    {
+      "id": "lead-jensgaard-portraetter",
+      "title": "To familiebilleder i årbogen",
+      "personIds": [
+        "jens-thomasen-tvingstrup",
+        "maren-kirstine-nielsdatter-tvingstrup",
+        "mor-nielsen-tvingstrup",
+        "far-nielsen-tvingstrup"
+      ],
+      "body": [
+        "Billedteksten på s. 48 identificerer Jens, Maren Kirstine og Frandsine kort før Jens døde i 1862. På s. 50 navngives Frandsine og Søren Nielsen sidst i 1890’erne. Tekstudtrækket viser også Carl og Ingrids navne på s. 52. Billedsammensætningen er ikke efterprøvet. Fotograf og tilladelse til gengivelse er uafklarede. PDF-linket peger på opslaget om ægteparret. Brug de trykte sidetal i henvisningerne."
+      ],
+      "status": "sandsynlig",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 48"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 50"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 52"
+        }
+      ]
+    },
+    {
+      "id": "lead-gylling-sogneraad",
+      "title": "Hvornår indtrådte Morten i sognerådet?",
+      "personIds": [
+        "morten-peter-rasmussen-gylling"
+      ],
+      "body": [
+        "Biografien fra 1938 angiver 1920–1929, mens Fjordpastoratet angiver 1921–1929. Fødselsdato, forældrenes navne og Gylling Overgård stemmer overens. Valgstatistikken viser, at gårdejer Morten P. Rasmussen fra Gylling blev valgt i Ringkøbing Amtskreds 24. april 1929 med stemmetallet 1.955. Den afgør ikke begyndelsesåret i sognerådet."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+        },
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Morten Peters forældre, gård og virke i sognerådet"
+        },
+        {
+          "sourceId": "src-valg-1929-gylling",
+          "locator": "Folketingsvalget 24. april 1929, s. 113, afsnit 3 D, IX, sidste række"
+        }
+      ]
+    },
+    {
+      "id": "lead-gylling-teater",
+      "title": "Morten Peter Rasmussen i anden række?",
+      "personIds": [
+        "morten-peter-rasmussen-gylling"
+      ],
+      "body": [
+        "B1573 fra 1912 nævner Morten Peter Rasmussen i anden række efter Cecilie Jensen. Arkivet angiver hverken entydig pladsnummerering, gård eller fødselsdato. Navn og lokalitet gør billedet relevant, men identiteten er åben. Fotografen er ukendt. B1946 har kun det kortere navn Morten Rasmussen som søgeord. Kortet giver ingen sikker placering. Biografien fra 1938 er et muligt sammenligningsgrundlag for skriftlige billedoplysninger. Kun teksten kunne efterprøves."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-gylling-b1573",
+          "locator": "Gylling B1573, Eventyr på fodrejsen, bemærkning om anden række"
+        },
+        {
+          "sourceId": "src-gylling-b1946",
+          "locator": "Gylling B1946, beskrivelse og bemærkning"
+        },
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Gunnar Fog-Petersen, Vor Regering og Rigsdag, 1938, trykt s. 178"
+        }
+      ]
+    },
+    {
+      "id": "lead-oerridslev-1913-adgang",
+      "title": "Ørridslev, fortsættelsen efter maj 1913",
+      "personIds": [
+        "morten-peter-rasmussen-gylling",
+        "maren-kirstine-nielsen-gylling"
+      ],
+      "body": [
+        "Ved opslag 23 og 24 blev billederne ikke indlæst. Bindene 1834–1859 og konfirmationer 1892–1913 gav også indlæsningsfejl. Henvisningen er til sidste tidligere læste opslag. Forsøgene siger intet om, hvorvidt vielsen er indført."
+      ],
+      "status": "uafklaret",
+      "kind": "adgangsproblem",
+      "citations": [
+        {
+          "sourceId": "src-orr-v-22",
+          "locator": "Opslag 22, indgang til fortsat søgning"
+        },
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Vielsen 22. november 1913"
+        }
+      ]
+    },
+    {
+      "id": "lead-jensgaard-skifte-1811",
+      "title": "To mænd med fornavnet Frands",
+      "personIds": [
+        "frands-soerensen-jensgaard",
+        "maren-kirstine-nielsdatter-tvingstrup",
+        "soeren-hansen-jensgaard",
+        "kirsten-jensdatter-jensgaard",
+        "hans-soerensen-jensgaard",
+        "frands-joergensen-jensgaard"
+      ],
+      "body": [
+        "Maren Kirstine Nielsdatters første mand Frands Sørensen var ifølge den gengivne aftægtsaftale søn af Søren Hansen og Kirsten Jensdatter. Gårdhistorien nævner også broderen Hans. Kirstens tidligere mand Frands Jørgensen står i skifteuddrag nr. 1532 med Kirsten som enke. Nr. 1543 kalder Anne Frandsdatter stedbarn af Søren Hansen. Det støtter rækkefølgen af ægteskaberne. Disse fire nye personer hører til en sidegren gennem Marens første ægteskab."
+      ],
+      "status": "sandsynlig",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 39 og 41–44"
+        },
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1532, 3. juni 1811, fol. 200"
+        },
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1543, 6. juli 1814, fol. 225"
+        }
+      ]
+    },
+    {
+      "id": "lead-jensgaard-testamente",
+      "title": "Spor efter en udbetaling i 1852",
+      "personIds": [
+        "frands-soerensen-jensgaard",
+        "maren-kirstine-nielsdatter-tvingstrup",
+        "jens-thomasen-tvingstrup"
+      ],
+      "body": [
+        "I testamentet fra 24. oktober 1851 oplyser parret, at de ingen livsarvinger har. Ved nyt ægteskab skulle der betales 200 rigsdaler i sølv til førstafdødes arvinger. Testamentet blev ifølge afskriften fremlagt 6. maj 1852, folio 200. Undersøg eventuelle kvitteringer før Marens vielse med Jens Thomasen 15. oktober 1852. Dette folio 200 er adskilt fra skiftet i 1811."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        },
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1532, 3. juni 1811, fol. 200"
+        }
+      ]
+    },
+    {
+      "id": "lead-jens-thomasen-1825",
+      "title": "En ældre Jens i Tvingstrup",
+      "personIds": [
+        "jens-thomasen-tvingstrup"
+      ],
+      "body": [
+        "Jens i Thomas Jensens skifte fra 1825 var 20 år og hørte til første ægteskab med Kirsten Nielsdatter. I hendes skifte i 1810 var Jens seks år. Begge aldre udelukker Jens Thomasen født i november 1817. Skiftet efter Marie Kirstine Hansdatter i 1829 nævner heller ingen Jens blandt hendes børn med Thomas Jensen. Ingen af disse par er tilføjet som forældre."
+      ],
+      "status": "sandsynlig",
+      "kind": "negativt fund",
+      "citations": [
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1603, 13. juni 1825, fol. 308, 313, 319 og 340"
+        },
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1526, 22. september 1810, fol. 179"
+        },
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1639, 20. november 1829, fol. 378 og 396"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44 og 49"
+        }
+      ]
+    },
+    {
+      "id": "lead-karlsminde-1817",
+      "title": "Karlsminde er et senere gårdnavn",
+      "personIds": [
+        "jens-thomasen-tvingstrup"
+      ],
+      "body": [
+        "Gårdhistorien knytter Jens Thomasen til Karlsminde. Jeppesen daterer sammenlægningen af hovedparcellerne fra matrikel 16 og 17 til 1866, efter Jens’ død. Undersøg derfor begge gårde i de ældre fæsteprotokoller. Dyrkærgård er nr. 12 og Springkildegård nr. 13. De to senere billedregistreringer af Karlsminde dokumenterer ingen personidentitet. Arkivet henviser til A371."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, trykt s. 44"
+        },
+        {
+          "sourceId": "src-jeppesen-tvingstrup",
+          "locator": "Thøger Jeppesen, Det gamle Tvingstrup, afsnit om matr. 16–17 og trepartsgården"
+        },
+        {
+          "sourceId": "src-karlsminde-register",
+          "locator": "Gedved Egnsarkiv, Karlsminde, billedregistreringerne 1939–1965 og 1989"
+        }
+      ]
+    },
+    {
+      "id": "lead-jens-1817-original",
+      "title": "Jens Thomasens forældre",
+      "personIds": [
+        "jens-thomasen-tvingstrup",
+        "thomas-hansen-tvingstrup",
+        "maria-kirstine-madsdatter-tvingstrup"
+      ],
+      "body": [
+        "Kirkebogen navngiver Thomas Hansen og Maria Kirstine Madsdatter i Tvingstrup som forældre til Jens Thomasen, født 22. november 1817. Navn, sted og præcis dato stemmer med gårdhistorien om Jensgård."
+      ],
+      "status": "kirkebog",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-orridslev-jens-1817",
+          "locator": "Ørridslev 1814–1834, opslag 14, s. 12, drenge nr. 6 i 1817"
+        },
+        {
+          "sourceId": "src-dyrkaer-2016",
+          "locator": "Dyrkærgård, s. 44 og 49"
+        }
+      ]
+    },
+    {
+      "id": "lead-karlsminde-familie",
+      "title": "To ægteskaber og seks børn",
+      "personIds": [
+        "thomas-hansen-tvingstrup",
+        "maria-kirstine-madsdatter-tvingstrup",
+        "mariane-jensdatter-tvingstrup",
+        "jens-thomasen-tvingstrup",
+        "hans-barn-thomas-hansen-tvingstrup",
+        "mariane-barn-thomas-hansen-tvingstrup",
+        "bodil-barn-thomas-hansen-tvingstrup",
+        "mads-barn-thomas-hansen-tvingstrup",
+        "rasmus-barn-thomas-hansen-tvingstrup"
+      ],
+      "body": [
+        "Gårdhistorien angiver, at Thomas giftede sig med Mariane Jensdatter 14. oktober 1814. Hun døde ifølge samme kilde 1. april 1816. Enkemanden og Marie Kirstine blev viet 1. november 1816. To afskrifter viser Jens og fem sandsynlige søskende i samme husstand i 1834 og 1845. Hans, Mariane, Bodil Kjerstine, Mads og Rasmus skal hver især kontrolleres i dåbsbogen."
+      ],
+      "status": "sandsynlig",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 3"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 4, note 10"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1834, C0581, familie 17, løbenr. 116"
+        },
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 5, FT 1845, B3908, familie 2, løbenr. 130"
+        }
+      ]
+    },
+    {
+      "id": "lead-rasmus-matrikel-16a",
+      "title": "Rasmus og matrikel 16a",
+      "personIds": [
+        "thomas-hansen-tvingstrup",
+        "rasmus-barn-thomas-hansen-tvingstrup"
+      ],
+      "body": [
+        "Ifølge gårdhistorien købte Rasmus matrikel 16a af sin far 14. december 1857. Skødet blev læst 22. januar 1858. Kilden angiver død 11. december 1862 og begravelse dagen før. Ingen af datoerne er valgt."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-karlsminde-gedved",
+          "locator": "Karlsminde, s. 6"
+        }
+      ]
+    },
+    {
+      "id": "lead-ingemann-gedved",
+      "title": "Billedbilag fra Tvingstrup",
+      "personIds": [],
+      "body": [
+        "Bilaget kræver kontrol af billedtekst, fotograf og rettigheder. Ingen person er tilknyttet, og ingen billedfil er gemt."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-ingemann-foto-gedved",
+          "locator": "Tvingstrup, bilaget ingemann-foto"
         }
       ]
     }

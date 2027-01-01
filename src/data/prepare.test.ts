@@ -36,6 +36,18 @@ describe('import', () => {
     expect([d.events[0].type, d.sources[0].kind, d.researchLeads[0].kind]).toEqual(['registrering', 'privat slægtstræ', 'kildespor']);
   });
 
+  it('oversætter typerne fra gårdhistorier og skifter og kender konfirmation', () => {
+    const raw = structuredClone(example) as unknown as Record<'events' | 'sources' | 'researchLeads', Record<string, unknown>[]>;
+    raw.events[0].type = 'testamente';
+    raw.events[1].type = 'valg';
+    raw.events[2].type = 'konfirmation';
+    raw.sources[0].kind = 'gårdhistorie';
+    raw.researchLeads[0].kind = 'originalkontrol';
+    const d = normalize(raw);
+    expect(d.events.slice(0, 3).map((e) => e.type)).toEqual(['registrering', 'erhverv', 'konfirmation']);
+    expect([d.sources[0].kind, d.researchLeads[0].kind]).toEqual(['lokalhistorie', 'kildespor']);
+  });
+
   it('regner en person uden living-felt og uden død som muligvis nulevende', () => {
     const d = fresh();
     delete (d.people.find((p) => p.id === 'nulev-eksempel') as Partial<Person>).living;

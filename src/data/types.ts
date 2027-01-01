@@ -97,6 +97,7 @@ export interface Person {
 export type EventType =
   | 'fødsel'
   | 'dåb'
+  | 'konfirmation'
   | 'navneændring'
   | 'vielse'
   | 'død'
