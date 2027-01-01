@@ -899,10 +899,43 @@
       "uncertainties": [
         "Koblingen til Kirstine i erindringerne er sandsynlig. Maren nævnes også særskilt."
       ],
+      "variants": [
+        {
+          "value": "Kirstine Rasmussen",
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-gylling-bind-ii-1977",
+              "locator": "Gylling II, s. 145 og 148, matr. 25"
+            },
+            {
+              "sourceId": "src-gylling-rasmussen",
+              "locator": "Fjordpastoratet, afsnittet om Gylling Overgård 1913–1946"
+            }
+          ]
+        }
+      ],
+      "residences": [
+        {
+          "value": {
+            "place": "Gylling Overgård, matr. 25",
+            "period": "1913–1946"
+          },
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-gylling-bind-ii-1977",
+              "locator": "Gylling II, s. 145 og 148, matr. 25"
+            },
+            {
+              "sourceId": "src-gylling-rasmussen",
+              "locator": "Fjordpastoratet, afsnittet om Gylling Overgård 1913–1946"
+            }
+          ]
+        }
+      ],
       "sex": "U",
-      "variants": [],
       "occupations": [],
-      "residences": [],
       "group": "familie",
       "fullName": "Maren Kirstine Nielsen"
     },
@@ -945,9 +978,27 @@
           "status": "sandsynlig"
         }
       ],
+      "residences": [
+        {
+          "value": {
+            "place": "Gylling Overgård, matr. 25",
+            "period": "1913–1946"
+          },
+          "status": "sandsynlig",
+          "citations": [
+            {
+              "sourceId": "src-gylling-bind-ii-1977",
+              "locator": "Gylling II, s. 145 og 148, matr. 25"
+            },
+            {
+              "sourceId": "src-gylling-rasmussen",
+              "locator": "Fjordpastoratet, afsnittet om Gylling Overgård 1913–1946"
+            }
+          ]
+        }
+      ],
       "sex": "U",
       "variants": [],
-      "residences": [],
       "group": "familie",
       "fullName": "Morten Peter Rasmussen"
     },
@@ -6444,6 +6495,15 @@
       "url": "https://arkiv.dk/pdfviewer/viewpdf?originalId=649cabc63a6e4d24ab92cb8e24d72f1e",
       "repository": "Gedved Egnsarkiv",
       "note": "Kun henvisning. Ingen sikker identifikation eller tilladelse."
+    },
+    {
+      "id": "src-gylling-bind-ii-1977",
+      "title": "Optegnelser om Gylling Sogn og dets beboere gennem tiderne, bind II",
+      "kind": "lokalhistorie",
+      "status": "sandsynlig",
+      "url": "https://slaegtsbibliotek.dk/907506.pdf#page=39",
+      "repository": "Gylling og Omegns Borgerforening, 1977",
+      "note": "Digital tekst læst. Gårdliste og billedtekster, ingen kontrol af de afbildede ansigter."
     }
   ],
   "portraits": [
@@ -7962,6 +8022,81 @@
         {
           "sourceId": "src-ingemann-foto-gedved",
           "locator": "Tvingstrup, bilaget ingemann-foto"
+        }
+      ]
+    },
+    {
+      "id": "lead-gylling-matr-25",
+      "title": "Overgaard i Gylling",
+      "personIds": [
+        "morten-peter-rasmussen-gylling",
+        "maren-kirstine-nielsen-gylling"
+      ],
+      "body": [
+        "I gårdlisten står Morten Peter Rasmussen og Kirstine Rasmussen ved Overgaard, matrikel 25. Næste ejer er anført ved 1946. Gårdnavn, mandens fulde navn og året for ejerskiftet stemmer med Fjordpastoratets oplysninger. Det taler for, at Kirstine er Maren Kirstine Nielsen. Listen oplyser hverken fødenavn eller fødselsdato. Der er ikke belæg for at kalde hende medejer."
+      ],
+      "status": "sandsynlig",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-gylling-bind-ii-1977",
+          "locator": "Gylling II, s. 145 og 148, matr. 25"
+        },
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Fjordpastoratet, afsnittet om Gylling Overgård 1913–1946"
+        }
+      ]
+    },
+    {
+      "id": "lead-gylling-sogneraad-1943",
+      "title": "Gruppebilleder fra Gylling",
+      "personIds": [
+        "morten-peter-rasmussen-gylling"
+      ],
+      "body": [
+        "Valglisten på s. 171 begynder 12. marts 1943. Billedteksterne for 1943–46 og 1946–50 identificerer ikke Morten. Johs. Rasmussen kan ikke kobles til ham ud fra efternavnet. Perioden ligger efter begge angivelser af Mortens virke. Søgning på Overgaard og matriklens historiske gadenavn gav heller intet sikkert personfoto. Billedsiden i Vor Regering og Rigsdag kunne fortsat ikke åbnes som skanning."
+      ],
+      "status": "uafklaret",
+      "kind": "negativt fund",
+      "citations": [
+        {
+          "sourceId": "src-gylling-bind-ii-1977",
+          "locator": "Gylling II, s. 171–175, valg og billedtekster"
+        },
+        {
+          "sourceId": "src-fog-1938",
+          "locator": "Trykt s. 178"
+        },
+        {
+          "sourceId": "src-gylling-rasmussen",
+          "locator": "Fjordpastoratet, afsnittet om Gylling Overgård 1913–1946"
+        },
+        {
+          "sourceId": "src-gylling-bind-ii-1977",
+          "locator": "Gylling II, s. 145 og 148, matr. 25"
+        }
+      ]
+    },
+    {
+      "id": "lead-tvingstrup-1826-formynder",
+      "title": "Thomas Hansen i skiftet efter Jens Jensen",
+      "personIds": [
+        "thomas-hansen-tvingstrup"
+      ],
+      "body": [
+        "Skifteuddraget efter Jens Jensen i Tvingstrup, 28. oktober 1826, anfører Thomas Hansen i samme by som formynder. Ingen angivet slægtskabsbetegnelse knytter ham til børnene. Navn og by alene afgør ikke, om han var Jens Thomasens far. Ingen relation er tilføjet."
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor",
+      "citations": [
+        {
+          "sourceId": "src-brejl-voer-nim",
+          "locator": "Nr. 1622, fol. 343, 347 og 370"
+        },
+        {
+          "sourceId": "src-orridslev-jens-1817",
+          "locator": "Ørridslev 1817 nr. 6"
         }
       ]
     }
