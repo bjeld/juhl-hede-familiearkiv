@@ -280,7 +280,8 @@
       "occupations": [],
       "residences": [],
       "group": "familie",
-      "fullName": "Christian Madsen Nielsen"
+      "fullName": "Christian Madsen Nielsen",
+      "portraitId": "portraet-christian-madsen-nielsen"
     },
     {
       "id": "louise-hansen",
@@ -295,7 +296,8 @@
       "occupations": [],
       "residences": [],
       "group": "familie",
-      "fullName": "Louise Hansen"
+      "fullName": "Louise Hansen",
+      "portraitId": "portraet-louise-hansen"
     },
     {
       "id": "hans-joergensen-kirkholm",
@@ -491,7 +493,8 @@
       "occupations": [],
       "residences": [],
       "group": "familie",
-      "fullName": "Holger Christian Vilhelm Hansen"
+      "fullName": "Holger Christian Vilhelm Hansen",
+      "portraitId": "portraet-holger-hansen-overby"
     },
     {
       "id": "johanne-margrethe-joergensen",
@@ -6443,7 +6446,71 @@
       "note": "Kun henvisning. Ingen sikker identifikation eller tilladelse."
     }
   ],
-  "portraits": [],
+  "portraits": [
+    {
+      "id": "portraet-christian-madsen-nielsen",
+      "personId": "christian-madsen-nielsen",
+      "file": "images/christian-madsen-nielsen.jpg",
+      "width": 725,
+      "height": 1200,
+      "focus": "50% 12%",
+      "caption": "Ungdomsbillede, udateret",
+      "date": {
+        "precision": "unknown"
+      },
+      "photographer": "Lauritz Sørensen, Horsens",
+      "archive": "Min Jyske Slægt",
+      "sourcePageUrl": "https://minjyskeslaegt.dk/index.php?title=Fil:Chr_Nielsen_ung.jpg",
+      "imageUrl": "https://minjyskeslaegt.dk/images/a/a5/Chr_Nielsen_ung.jpg",
+      "credit": "Foto: Lauritz Sørensen, Horsens · Min Jyske Slægt",
+      "identification": "Personen er navngivet på Min Jyske Slægt. Identifikationen er ikke kontrolleret andre steder.",
+      "license": "CC BY-NC-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "rightsNote": "Siden udgiver sit indhold til ikke-kommerciel brug med kildeangivelse og deling på samme vilkår. Billedet er formindsket."
+    },
+    {
+      "id": "portraet-louise-hansen",
+      "personId": "louise-hansen",
+      "file": "images/louise-hansen.jpg",
+      "width": 726,
+      "height": 1200,
+      "focus": "50% 12%",
+      "caption": "Ungdomsbillede, udateret",
+      "date": {
+        "precision": "unknown"
+      },
+      "photographer": "Gertha Grundtmann, Horsens",
+      "archive": "Min Jyske Slægt",
+      "sourcePageUrl": "https://minjyskeslaegt.dk/index.php?title=Fil:Louise_Hansen_ung.jpg",
+      "imageUrl": "https://minjyskeslaegt.dk/images/0/05/Louise_Hansen_ung.jpg",
+      "credit": "Foto: Gertha Grundtmann, Horsens · Min Jyske Slægt",
+      "identification": "Personen er navngivet på Min Jyske Slægt. Identifikationen er ikke kontrolleret andre steder.",
+      "license": "CC BY-NC-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "rightsNote": "Siden udgiver sit indhold til ikke-kommerciel brug med kildeangivelse og deling på samme vilkår. Billedet er formindsket."
+    },
+    {
+      "id": "portraet-holger-hansen-overby",
+      "personId": "holger-hansen-overby",
+      "file": "images/holger-hansen-overby.jpg",
+      "width": 744,
+      "height": 1224,
+      "focus": "50% 12%",
+      "caption": "Portræt, udateret",
+      "date": {
+        "precision": "unknown"
+      },
+      "photographer": "F.V. Schmidt & Søn, Horsens",
+      "archive": "Min Jyske Slægt",
+      "sourcePageUrl": "https://minjyskeslaegt.dk/index.php?title=Fil:Holger_Hansen.jpg",
+      "imageUrl": "https://minjyskeslaegt.dk/images/a/a0/Holger_Hansen.jpg",
+      "credit": "Foto: F.V. Schmidt & Søn, Horsens · Min Jyske Slægt",
+      "identification": "Personen er navngivet på Min Jyske Slægt. Identifikationen er ikke kontrolleret andre steder.",
+      "license": "CC BY-NC-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "rightsNote": "Siden udgiver sit indhold til ikke-kommerciel brug med kildeangivelse og deling på samme vilkår. Billedet er uændret."
+    }
+  ],
   "openQuestions": [
     {
       "id": "q-arkiv",

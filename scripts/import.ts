@@ -6,7 +6,7 @@
  */
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
-import { confirmDeceased, normalize, omitLiving, validate } from '../src/data/prepare.ts';
+import { addPortraits, confirmDeceased, normalize, omitLiving, validate } from '../src/data/prepare.ts';
 
 const args = process.argv.slice(2);
 const check = args.includes('--check');
@@ -26,6 +26,7 @@ try {
   const manifest = join(dirname(resolve(file)), 'manifest.json');
   if (!raw.placeImages && existsSync(manifest)) raw.placeImages = JSON.parse(readFileSync(manifest, 'utf8')).placeImages;
   const incoming = normalize(raw);
+  addPortraits(incoming, JSON.parse(readFileSync(join(root, 'scripts/portraits.json'), 'utf8')));
   const confirmed = confirmDeceased(incoming, JSON.parse(readFileSync(join(root, 'scripts/confirmed-deceased.json'), 'utf8')));
   const { data, removed, anonymised, ignored, redacted, names } = omitLiving(incoming, new Date().getFullYear());
   const { errors, warnings } = validate(data, names);

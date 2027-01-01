@@ -161,6 +161,7 @@ export function PersonPanel({ personId, onClose, onSelectPerson, onShowFamily, o
               <span className="small">{portrait.identification}</span>
               {portrait.caveat && <span className="small"><strong>Bemærk:</strong> {portrait.caveat}</span>}
               {portrait.sourcePageUrl && <a href={portrait.sourcePageUrl} target="_blank" rel="noopener noreferrer">Fotografiets kildeside ↗</a>}
+              {portrait.license && <a href={portrait.licenseUrl} target="_blank" rel="license noopener noreferrer">{portrait.license} ↗</a>}
               <span className="small muted">{portrait.rightsNote}</span>
             </figcaption>
           </figure>

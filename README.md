@@ -28,7 +28,7 @@ npm run dev
 
 4. Kør `npm test` og se siden igennem med `npm run dev`.
 
-Importen skriver `src/data/family.json` og kopierer billederne til `public/images/`. Nyere stedfotos (`placeImages`) kan også ligge i `incoming/manifest.json`; den bruges, når datafilen ikke selv har feltet. Ret altid i den oprindelige fil og importér igen. Er der fejl, bliver intet gemt.
+Importen skriver `src/data/family.json` og kopierer billederne til `public/images/`. Portrætter med afklaret brugsret står i `scripts/portraits.json` og følger med ved hver import. Nyere stedfotos (`placeImages`) kan også ligge i `incoming/manifest.json`; den bruges, når datafilen ikke selv har feltet. Ret altid i den oprindelige fil og importér igen. Er der fejl, bliver intet gemt.
 
 Trælayout, generationsnavne, tidslinje og film beregnes ud fra data. Der skal ikke rettes i koden.
 

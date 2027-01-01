@@ -1,4 +1,4 @@
-import type { Citation, FamilyData, HistDate, LeadKind, LifeEvent, Person, PlaceImage, SourceKind } from './types';
+import type { Citation, FamilyData, HistDate, LeadKind, LifeEvent, Person, PlaceImage, Portrait, SourceKind } from './types';
 
 /**
  * Klargøring og kontrol af familiens data. Bruges af `npm run import` og af testene.
@@ -108,6 +108,16 @@ export function normalize(input: unknown): FamilyData {
   }
   for (const x of [...d.openQuestions, ...d.researchLeads]) x.personIds ??= [];
   return d;
+}
+
+/** Portrætter med afklaret brugsret. De gælder på tværs af datafiler, men erstatter aldrig et portræt i filen. */
+export function addPortraits(d: FamilyData, portraits: Portrait[]) {
+  for (const portrait of portraits) {
+    const p = d.people.find((x) => x.id === portrait.personId);
+    if (!p || p.portraitId || d.portraits.some((x) => x.personId === p.id)) continue;
+    d.portraits.push(portrait);
+    p.portraitId = portrait.id;
+  }
 }
 
 /** Familiens egne bekræftelser af, at en person er død. De gælder, også når filen siger "possibly" – men ikke "yes". */

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import example from '../../examples/family.example.json';
 import { family } from './family';
-import { confirmDeceased, normalize, omitLiving, validate } from './prepare';
+import { addPortraits, confirmDeceased, normalize, omitLiving, validate } from './prepare';
 import type { FamilyData, Person } from './types';
 
 const YEAR = 2026;
@@ -46,6 +46,21 @@ describe('import', () => {
     const d = normalize(raw);
     expect(d.events.slice(0, 3).map((e) => e.type)).toEqual(['registrering', 'erhverv', 'konfirmation']);
     expect([d.sources[0].kind, d.researchLeads[0].kind]).toEqual(['lokalhistorie', 'kildespor']);
+  });
+
+  it('tilføjer faste portrætter, men aldrig af nulevende', () => {
+    const d = fresh();
+    const free = d.people.find((p) => p.living === 'no' && !p.portraitId)!;
+    const portrait = (personId: string) => ({
+      id: `foto-${personId}`, personId, file: 'images/a.jpg', caption: 'Portræt', date: { precision: 'unknown' as const }, archive: 'Arkiv',
+      sourcePageUrl: 'https://example.org', imageUrl: 'https://example.org/a.jpg', credit: 'Fotograf', identification: 'Navngivet', rightsNote: 'Fri',
+    });
+    addPortraits(d, [portrait(free.id), portrait('nulev-eksempel'), portrait('findes-ikke')]);
+    const r = prepared(d);
+    expect(r.errors).toEqual([]);
+    expect(r.data.people.find((p) => p.id === free.id)!.portraitId).toBe(`foto-${free.id}`);
+    expect(r.data.portraits.map((p) => p.id)).not.toContain('foto-nulev-eksempel');
+    expect(r.data.portraits.map((p) => p.id)).not.toContain('foto-findes-ikke');
   });
 
   it('beholder stedfotos ved kendte begivenheder og fjerner resten', () => {

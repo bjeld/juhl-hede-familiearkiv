@@ -223,6 +223,8 @@ export interface Portrait {
   imageUrl: string;
   credit: string;
   identification: string;
+  license?: string;
+  licenseUrl?: string;
   rightsNote: string;
   caveat?: string;
 }
