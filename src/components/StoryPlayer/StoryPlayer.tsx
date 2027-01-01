@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { buildStory, sceneDuration, type StoryScene } from '../../lib/story';
 import { StoryMusic } from '../../lib/storyMusic';
+import { PlaceCredit } from '../common/PlacePhoto';
 import { StatusBadge } from '../common/StatusBadge';
 import './StoryPlayer.css';
 
@@ -121,6 +122,10 @@ export function StoryPlayer({ onClose, onSelectPerson }: Props) {
           <div className="story-photo" aria-hidden="true">
             <img src={scene.portrait.file} alt="" style={{ objectPosition: scene.portrait.focus ?? '50% 30%' }} />
           </div>
+        ) : scene.placeImage ? (
+          <div className="story-photo" aria-hidden="true">
+            <img src={scene.placeImage.file} alt="" />
+          </div>
         ) : (
           scene.backdropYear && (
             <div className="story-year" aria-hidden="true">
@@ -155,6 +160,11 @@ export function StoryPlayer({ onClose, onSelectPerson }: Props) {
             </div>
           )}
           {scene.portrait && <p className="story-credit">{scene.portrait.credit}</p>}
+          {scene.placeImage && (
+            <p className="story-credit">
+              {scene.placeImage.title}, nyere foto af stedet · <PlaceCredit image={scene.placeImage} changes="Beskåret og tonet" />
+            </p>
+          )}
         </div>
       </div>
 

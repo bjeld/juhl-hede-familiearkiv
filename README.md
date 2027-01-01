@@ -28,7 +28,7 @@ npm run dev
 
 4. Kør `npm test` og se siden igennem med `npm run dev`.
 
-Importen skriver `src/data/family.json` og kopierer billederne til `public/images/`. Ret altid i den oprindelige fil og importér igen. Er der fejl, bliver intet gemt.
+Importen skriver `src/data/family.json` og kopierer billederne til `public/images/`. Nyere stedfotos (`placeImages`) kan også ligge i `incoming/manifest.json`; den bruges, når datafilen ikke selv har feltet. Ret altid i den oprindelige fil og importér igen. Er der fejl, bliver intet gemt.
 
 Trælayout, generationsnavne, tidslinje og film beregnes ud fra data. Der skal ikke rettes i koden.
 
@@ -78,6 +78,7 @@ Se et komplet eksempel i [`examples/family.example.json`](examples/family.exampl
   "parentChild": [{ "id": "pc1", "parentId": "a", "childId": "c", "role": "far", "unionId": "u1", "status": "kirkebog", "citations": [{ "sourceId": "k1" }] }],
   "sources": [{ "id": "k1", "title": "Kirkebog, sogn, år", "url": "https://…", "repository": "Rigsarkivet", "kind": "kirkebog" }],
   "portraits": [{ "id": "portraet-1", "personId": "a", "file": "images/a.jpg", "caption": "…", "date": { "precision": "about", "year": 1920 }, "photographer": null, "archive": "…", "archiveRef": "…", "sourcePageUrl": "https://…", "imageUrl": "https://…", "credit": "…", "identification": "Sådan ved vi, hvem det er", "rightsNote": "…" }],
+  "placeImages": [{ "id": "sted-1", "file": "images/kirke.jpg", "title": "Sogn Kirke", "place": "Sogn Kirke", "photoDate": "2006-11-30", "credit": "Fotograf", "sourcePageUrl": "https://…", "license": "CC BY-SA 2.5", "licenseUrl": "https://…", "changes": "Ingen", "note": "…", "eventIds": ["e1"] }],
   "openQuestions":      [{ "id": "q1", "question": "…", "context": "…", "personIds": ["a"], "citations": [] }],
   "researchLeads":      [{ "id": "l1", "kind": "arkivspor", "title": "…", "body": ["…"], "personIds": ["a"], "citations": [] }],
   "corrections":        [{ "id": "c1", "personId": "a", "wrong": "…", "right": "…", "basis": "…", "citations": [] }],
@@ -103,7 +104,7 @@ Se et komplet eksempel i [`examples/family.example.json`](examples/family.exampl
 - Hovedpersonen står først i `personIds`. Ved vielser står parret først.
 - Slå aldrig to personer sammen alene på grund af samme navn.
 - Skriv ingen nuværende adresser, kontaktoplysninger eller andre oplysninger om nulevende.
-- Brug kun identificerede historiske fotografier med kendte vilkår. Ingen AI-genererede portrætter.
+- Portrætter skal være identificerede historiske fotografier med kendte vilkår. Stedfotos må være nyere, men må ikke vise personer og skal have fotograf, kilde og licens. Ingen AI-genererede portrætter.
 
 ## Udgivelse
 

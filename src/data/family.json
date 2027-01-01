@@ -7901,5 +7901,66 @@
   ],
   "corrections": [],
   "rejectedConfusions": [],
+  "placeImages": [
+    {
+      "id": "place-oerridslev-kirke",
+      "file": "images/oerridslev-kirke.jpg",
+      "title": "Ørridslev Kirke",
+      "place": "Ørridslev Kirke",
+      "photoDate": "2006-11-30",
+      "credit": "Hideko Bondesen · www.nordenskirker.dk",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Nordenskirker_Oerridslev(01).jpg",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "changes": "Ingen",
+      "note": "Stedfoto til begivenheder i sognet.",
+      "eventIds": [
+        "ev-u-nielsen-tvingstrup-vielse",
+        "ev-marie-bojsen-konf",
+        "ev-oerridslev-1904-14",
+        "ev-u-morten-maren-gylling-vielse"
+      ],
+      "width": 800,
+      "height": 540
+    },
+    {
+      "id": "place-oerridslev-font",
+      "file": "images/oerridslev-font.jpg",
+      "title": "Døbefonten i Ørridslev Kirke",
+      "place": "Ørridslev Kirke",
+      "photoDate": null,
+      "credit": "Hideko Bondesen · www.nordenskirker.dk",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Oerridslev-Doebefont.JPG",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "changes": "Ingen",
+      "note": "Fotodato ukendt. Uploadet december 2009. Det er uafklaret, om denne font blev brugt ved de nævnte dåb.",
+      "eventIds": [
+        "ev-mor-nielsen-tvingstrup-daab",
+        "ev-marie-bojsen-daab",
+        "ev-carl-nielsen-dyrkaer-daab"
+      ],
+      "width": 800,
+      "height": 596
+    },
+    {
+      "id": "place-aale-kirke",
+      "file": "images/aale-kirke.jpg",
+      "title": "Åle Kirke",
+      "place": "Åle Kirke",
+      "photoDate": "2006-12-29",
+      "credit": "Bococo",
+      "sourcePageUrl": "https://commons.wikimedia.org/wiki/File:Åle_kirke_(Hedensted).JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": "Ingen",
+      "note": "Stedfoto til begivenheder i sognet.",
+      "eventIds": [
+        "ev-niels-daab"
+      ],
+      "width": 1197,
+      "height": 900
+    }
+  ],
   "identityHypotheses": []
 }

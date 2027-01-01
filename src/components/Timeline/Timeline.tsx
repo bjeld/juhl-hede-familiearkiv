@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import { events } from '../../data/events';
 import { meta } from '../../data/family';
+import { placeImageFor } from '../../data/place-images';
 import type { LifeEvent } from '../../data/types';
 import { formatDate, precisionLabel, byDate } from '../../lib/dates';
 import { getPerson } from '../../lib/graph';
 import { CitationList } from '../common/Citations';
+import { PlacePhoto } from '../common/PlacePhoto';
 import { StatusBadge } from '../common/StatusBadge';
 
 const TYPE_LABEL: Record<LifeEvent['type'], string> = {
@@ -22,9 +24,12 @@ interface ListProps {
 
 export function TimelineList({ items, showPersons, currentPersonId, onSelectPerson }: ListProps) {
   if (!items.length) return <p className="muted">Ingen dokumenterede begivenheder registreret.</p>;
+  // Det samme sted vises kun ved den første begivenhed på listen
+  const photos = items.map((e) => placeImageFor(e.id));
   return (
     <ol className="timeline">
-      {items.map((e) => {
+      {items.map((e, n) => {
+        const photo = photos.indexOf(photos[n]) === n ? photos[n] : undefined;
         const others = e.personIds.filter((id) => id !== currentPersonId);
         return (
           <li key={e.id} className={`tl-item tl-status--${e.status}`}>
@@ -40,6 +45,7 @@ export function TimelineList({ items, showPersons, currentPersonId, onSelectPers
               </div>
               {e.place && <div className="tl-place">{e.place}</div>}
               {e.description && <p className="tl-desc">{e.description}</p>}
+              {photo && <PlacePhoto image={photo} />}
               {(showPersons || others.length > 0) && onSelectPerson && (
                 <div className="tl-persons">
                   {(showPersons ? e.personIds : others).map((id) => (

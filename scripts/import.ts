@@ -2,7 +2,7 @@
  * npm run import -- incoming/family.json [--check]
  *
  * Kontrollerer en ny datafil, fjerner nulevende og skriver src/data/family.json.
- * Billeder hentes fra mappen images/ ved siden af filen. --check skriver intet.
+ * Billeder hentes fra mappen images/ ved siden af filen. Stedfotos kan også stå i manifest.json samme sted. --check skriver intet.
  */
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -22,11 +22,14 @@ const say = (title: string, list: string[]) => {
 };
 
 try {
-  const incoming = normalize(JSON.parse(readFileSync(file, 'utf8')));
+  const raw = JSON.parse(readFileSync(file, 'utf8'));
+  const manifest = join(dirname(resolve(file)), 'manifest.json');
+  if (!raw.placeImages && existsSync(manifest)) raw.placeImages = JSON.parse(readFileSync(manifest, 'utf8')).placeImages;
+  const incoming = normalize(raw);
   const confirmed = confirmDeceased(incoming, JSON.parse(readFileSync(join(root, 'scripts/confirmed-deceased.json'), 'utf8')));
   const { data, removed, anonymised, ignored, redacted, names } = omitLiving(incoming, new Date().getFullYear());
   const { errors, warnings } = validate(data, names);
-  const images = data.portraits.map((p) => ({ from: join(dirname(resolve(file)), p.file ?? ''), to: join(root, 'public', p.file ?? '') }));
+  const images = [...data.portraits, ...data.placeImages].map((p) => ({ from: join(dirname(resolve(file)), p.file ?? ''), to: join(root, 'public', p.file ?? '') }));
   for (const i of images) if (!existsSync(i.from) && !existsSync(i.to)) errors.push(`billedet findes ikke: ${i.from}`);
 
   say('Bekræftet døde af familien (scripts/confirmed-deceased.json)', confirmed);
@@ -40,7 +43,7 @@ try {
     console.error('\nIntet er gemt. Ret fejlene, og prøv igen.');
     process.exit(1);
   }
-  console.log(`\n${data.people.length} personer, ${data.events.length} begivenheder, ${data.sources.length} kilder, ${data.portraits.length} portrætter.`);
+  console.log(`\n${data.people.length} personer, ${data.events.length} begivenheder, ${data.sources.length} kilder, ${data.portraits.length} portrætter, ${data.placeImages.length} stedfotos.`);
   if (check) console.log('Kun kontrol – intet er gemt.');
   else {
     mkdirSync(join(root, 'public/images'), { recursive: true });

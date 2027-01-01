@@ -227,6 +227,25 @@ export interface Portrait {
   caveat?: string;
 }
 
+/** Et nyere foto af et sted, hvor noget i familiens historie skete. Ingen personer fra familien er afbildet. */
+export interface PlaceImage {
+  id: string;
+  file: string;
+  width?: number;
+  height?: number;
+  title: string;
+  place: string;
+  /** ÅÅÅÅ-MM-DD, som kilden angiver den. */
+  photoDate?: string | null;
+  credit: string;
+  sourcePageUrl: string;
+  license: string;
+  licenseUrl: string;
+  changes?: string;
+  note?: string;
+  eventIds: string[];
+}
+
 export interface OpenQuestion {
   id: string;
   question: string;
@@ -297,6 +316,7 @@ export interface FamilyData {
   parentChild: ParentChild[];
   sources: Source[];
   portraits: Portrait[];
+  placeImages: PlaceImage[];
   identityHypotheses: IdentityHypothesis[];
   openQuestions: OpenQuestion[];
   researchLeads: ResearchLead[];

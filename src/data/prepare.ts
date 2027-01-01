@@ -1,4 +1,4 @@
-import type { Citation, FamilyData, HistDate, LeadKind, LifeEvent, Person, SourceKind } from './types';
+import type { Citation, FamilyData, HistDate, LeadKind, LifeEvent, Person, PlaceImage, SourceKind } from './types';
 
 /**
  * Klargøring og kontrol af familiens data. Bruges af `npm run import` og af testene.
@@ -22,7 +22,7 @@ const ENUMS = {
 };
 
 const LISTS = [
-  'people', 'events', 'unions', 'parentChild', 'sources', 'portraits',
+  'people', 'events', 'unions', 'parentChild', 'sources', 'portraits', 'placeImages',
   'identityHypotheses', 'openQuestions', 'researchLeads', 'corrections', 'rejectedConfusions',
 ] as const;
 const REQUIRED = ['people', 'events', 'unions', 'parentChild', 'sources'];
@@ -31,6 +31,11 @@ const REQUIRED = ['people', 'events', 'unions', 'parentChild', 'sources'];
 const PERSON_FIELDS: (keyof Person)[] = [
   'id', 'name', 'fullName', 'nameNote', 'variants', 'sex', 'living', 'anonymous', 'group', 'sideBranch', 'epithet',
   'occupations', 'residences', 'portraitId', 'uncertainties', 'corrections', 'summary',
+];
+
+/** Stedfotos: kun det, siden viser. */
+const PLACE_FIELDS: (keyof PlaceImage)[] = [
+  'id', 'file', 'width', 'height', 'title', 'place', 'photoDate', 'credit', 'sourcePageUrl', 'license', 'licenseUrl', 'changes', 'note', 'eventIds',
 ];
 
 /** Så længe efter fødslen regnes en person uden dødsfald som muligvis nulevende. */
@@ -207,6 +212,13 @@ export function omitLiving(input: FamilyData, thisYear: number): LivingResult {
 
   const none = (ids: string[]) => !ids.some((id) => living.has(id));
   d.portraits = d.portraits.filter((p) => none([p.personId]));
+  // Et stedfoto følger begivenhederne. Er de alle udeladt, udelades fotoet også. Ukendte begivenheder fanges af kontrollen.
+  const eventLeft = new Set(d.events.map((e) => e.id));
+  const eventGone = new Set(input.events.map((e) => e.id).filter((id) => !eventLeft.has(id)));
+  d.placeImages = d.placeImages
+    .filter((i) => !(i as { depictedPersonIds?: string[] }).depictedPersonIds?.length)
+    .map((i) => ({ ...i, eventIds: (i.eventIds ?? []).filter((id) => !eventGone.has(id)) }))
+    .filter((i) => i.eventIds.length);
   d.identityHypotheses = d.identityHypotheses.filter((h) => none([h.personA, h.personB]));
   d.openQuestions = d.openQuestions.filter((q) => none(q.personIds));
   d.researchLeads = d.researchLeads.filter((l) => none(l.personIds));
@@ -217,6 +229,7 @@ export function omitLiving(input: FamilyData, thisYear: number): LivingResult {
   const ignored = Object.keys(d).filter((k) => k !== 'meta' && !(LISTS as readonly string[]).includes(k));
   for (const k of ignored) delete (d as unknown as Record<string, unknown>)[k];
   for (const p of d.people) for (const k of Object.keys(p)) if (!(PERSON_FIELDS as string[]).includes(k)) delete (p as unknown as Record<string, unknown>)[k];
+  for (const i of d.placeImages) for (const k of Object.keys(i)) if (!(PLACE_FIELDS as string[]).includes(k)) delete (i as unknown as Record<string, unknown>)[k];
   const redacted = redact(d, names);
   const after = cited(d);
   d.sources = d.sources.filter((s) => after.has(s.id) || !before.has(s.id));
@@ -441,6 +454,15 @@ export function validate(d: FamilyData, forbiddenNames: string[] = []): Report {
     date(w, p.date);
     if (!/^images\/[\w.-]+$/.test(p.file ?? '')) err(w, 'file skal være på formen "images/navn.jpg"');
     for (const k of ['caption', 'credit', 'identification', 'rightsNote'] as const) if (!p[k]) err(w, `${k} mangler`);
+  }
+  const eventIds = new Set(d.events.map((e) => e.id));
+  for (const i of d.placeImages) {
+    const w = `stedfoto ${i.id}`;
+    if (!/^images\/[\w.-]+$/.test(i.file ?? '')) err(w, 'file skal være på formen "images/navn.jpg"');
+    for (const k of ['title', 'place', 'credit', 'license'] as const) if (!i[k]) err(w, `${k} mangler`);
+    for (const k of ['sourcePageUrl', 'licenseUrl'] as const) if (!/^https:\/\//.test(i[k] ?? '')) err(w, `${k} skal begynde med https`);
+    if (i.photoDate && !/^\d{4}-\d{2}-\d{2}$/.test(i.photoDate)) err(w, 'photoDate skal være ÅÅÅÅ-MM-DD');
+    for (const id of i.eventIds) if (!eventIds.has(id)) err(w, `ukendt begivenhed "${id}"`);
   }
   for (const h of d.identityHypotheses) {
     person(`identitet ${h.id}`, h.personA);

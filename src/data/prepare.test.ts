@@ -48,6 +48,23 @@ describe('import', () => {
     expect([d.sources[0].kind, d.researchLeads[0].kind]).toEqual(['lokalhistorie', 'kildespor']);
   });
 
+  it('beholder stedfotos ved kendte begivenheder og fjerner resten', () => {
+    const d = fresh();
+    const hidden = d.events.find((e) => e.personIds.includes('nulev-eksempel'));
+    const shown = d.events.find((e) => !e.personIds.includes('nulev-eksempel'))!;
+    const photo = {
+      id: 'sted', file: 'images/kirke.jpg', title: 'Kirken', place: 'Kirken', credit: 'Fotograf', license: 'CC BY-SA 2.5',
+      sourcePageUrl: 'https://example.org/foto', licenseUrl: 'https://example.org/licens', eventIds: [shown.id, ...(hidden ? [hidden.id] : [])], personIds: ['nulev-eksempel'],
+    };
+    d.placeImages = [photo, { ...photo, id: 'med-person', depictedPersonIds: ['x'] } as typeof photo];
+    const r = prepared(d);
+    expect(r.errors).toEqual([]);
+    expect(r.data.placeImages.map((i) => [i.id, i.eventIds])).toEqual([['sted', [shown.id]]]);
+    expect(r.data.placeImages[0]).not.toHaveProperty('personIds');
+    r.data.placeImages[0].eventIds.push('findes-ikke');
+    expect(validate(r.data, []).errors.join()).toMatch(/ukendt begivenhed/);
+  });
+
   it('regner en person uden living-felt og uden død som muligvis nulevende', () => {
     const d = fresh();
     delete (d.people.find((p) => p.id === 'nulev-eksempel') as Partial<Person>).living;

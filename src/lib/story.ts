@@ -1,9 +1,10 @@
 import { events } from '../data/events';
 import { meta } from '../data/family';
+import { placeImageFor } from '../data/place-images';
 import { people } from '../data/people';
 import { openQuestions } from '../data/research-notes';
 import { sources } from '../data/sources';
-import type { EvidenceStatus, LifeEvent, Person, Portrait } from '../data/types';
+import type { EvidenceStatus, LifeEvent, Person, PlaceImage, Portrait } from '../data/types';
 import { byDate, formatDate, sortKey } from './dates';
 import { childLinks, getPerson, parentLinks, partnerIn, portraitFor, ROOT_ID, rootLabel, unionsOf } from './graph';
 import { generationLabel } from './rows';
@@ -35,6 +36,8 @@ export interface StoryScene {
   /** Den person, som "Se i arkivet" fører til. */
   focusId?: string;
   portrait?: Portrait;
+  /** Nyere foto af stedet, når der ikke er et portræt. */
+  placeImage?: PlaceImage;
   /** Stort, svagt årstal bag teksten. */
   backdropYear?: number;
   eventId?: string;
@@ -222,6 +225,7 @@ function eventScene(e: LifeEvent, line: Map<string, number>): StoryScene {
     personIds: e.personIds,
     focusId: main.id,
     portrait,
+    placeImage: portrait ? undefined : placeImageFor(e.id),
     backdropYear: e.date.year,
     eventId: e.id,
     status: e.status,
