@@ -24,12 +24,12 @@ interface ListProps {
 
 export function TimelineList({ items, showPersons, currentPersonId, onSelectPerson }: ListProps) {
   if (!items.length) return <p className="muted">Ingen dokumenterede begivenheder registreret.</p>;
-  // Det samme sted vises kun ved den første begivenhed på listen
+  // Familiens hovedbegivenheder viser altid stedet. Ellers vises det kun første gang på listen.
   const photos = items.map((e) => placeImageFor(e.id));
   return (
     <ol className="timeline">
       {items.map((e, n) => {
-        const photo = photos.indexOf(photos[n]) === n ? photos[n] : undefined;
+        const photo = e.familyTimeline || photos.indexOf(photos[n]) === n ? photos[n] : undefined;
         const others = e.personIds.filter((id) => id !== currentPersonId);
         return (
           <li key={e.id} className={`tl-item tl-status--${e.status}`}>
