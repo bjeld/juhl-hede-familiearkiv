@@ -1,4 +1,4 @@
-import type { Citation, FamilyData, HistDate, Person, SourceKind } from './types';
+import type { Citation, FamilyData, HistDate, LeadKind, LifeEvent, Person, SourceKind } from './types';
 
 /**
  * Klargøring og kontrol af familiens data. Bruges af `npm run import` og af testene.
@@ -41,7 +41,11 @@ const STATUS_ALIAS: Record<string, string> = {
 };
 
 /** Andre skrivemåder for kildetyper. */
-const KIND_ALIAS: Record<string, SourceKind> = { folketaelling: 'folketælling', brugsvejledning: 'vejledning' };
+const KIND_ALIAS: Record<string, SourceKind> = { folketaelling: 'folketælling', brugsvejledning: 'vejledning', 'privat slægtsside': 'privat slægtstræ' };
+
+/** Andre skrivemåder for begivenheder og spor. Titlen fortæller stadig præcist, hvad det drejer sig om. */
+const EVENT_ALIAS: Record<string, LifeEvent['type']> = { 'dåbens publikation': 'registrering' };
+const LEAD_ALIAS: Record<string, LeadKind> = { billedspor: 'kildespor' };
 
 const alias = (x: object) => {
   const s = x as { status?: string };
@@ -79,6 +83,8 @@ export function normalize(input: unknown): FamilyData {
     }
   }
   for (const s of d.sources) s.kind = KIND_ALIAS[s.kind] ?? s.kind;
+  for (const e of d.events) e.type = EVENT_ALIAS[e.type] ?? e.type;
+  for (const l of d.researchLeads) l.kind = LEAD_ALIAS[l.kind] ?? l.kind;
   for (const r of d.rejectedConfusions) {
     r.people ??= [];
     r.whyRejected ??= [];

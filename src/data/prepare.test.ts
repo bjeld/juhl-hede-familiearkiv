@@ -27,6 +27,15 @@ describe('import', () => {
     expect(data.meta.livingOmitted).toBe(true);
   });
 
+  it('oversætter andre skrivemåder for typer', () => {
+    const raw = structuredClone(example) as unknown as Record<'events' | 'sources' | 'researchLeads', Record<string, unknown>[]>;
+    raw.events[0].type = 'dåbens publikation';
+    raw.sources[0].kind = 'privat slægtsside';
+    raw.researchLeads[0].kind = 'billedspor';
+    const d = normalize(raw);
+    expect([d.events[0].type, d.sources[0].kind, d.researchLeads[0].kind]).toEqual(['registrering', 'privat slægtstræ', 'kildespor']);
+  });
+
   it('regner en person uden living-felt og uden død som muligvis nulevende', () => {
     const d = fresh();
     delete (d.people.find((p) => p.id === 'nulev-eksempel') as Partial<Person>).living;

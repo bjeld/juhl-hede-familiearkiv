@@ -213,11 +213,20 @@
       "name": "Christian Madsen Nielsen",
       "living": "no",
       "sideBranch": true,
-      "uncertainties": [
-        "Død ikke verificeret i originalkilde."
+      "uncertainties": [],
+      "variants": [
+        {
+          "value": "Kristen Madsen Nielsen",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-hoejen-1873-2",
+              "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
+            }
+          ]
+        }
       ],
       "sex": "M",
-      "variants": [],
       "occupations": [],
       "residences": [],
       "group": "familie",
@@ -391,11 +400,20 @@
       "name": "Holger Christian Vilhelm Hansen",
       "living": "no",
       "sideBranch": true,
-      "uncertainties": [
-        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+      "uncertainties": [],
+      "variants": [
+        {
+          "value": "Holger Christian Wilhelm Hansen",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-as-holger-1837",
+              "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 7, opsl. 8, anno 1837, nr. 5"
+            }
+          ]
+        }
       ],
       "sex": "M",
-      "variants": [],
       "occupations": [],
       "residences": [],
       "group": "familie",
@@ -407,7 +425,7 @@
       "living": "no",
       "sideBranch": true,
       "uncertainties": [
-        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+        "Den præcise dåbsdato er uafklaret. 13. august står i kolonnen for dåbens publikation."
       ],
       "sex": "F",
       "variants": [],
@@ -422,7 +440,7 @@
       "living": "no",
       "sideBranch": true,
       "uncertainties": [
-        "Egen fødsel, vielsesdato og død er ikke kontrolleret."
+        "Eltang nr. 20 skal kontrolleres i fuld opløsning inden endelig registrering af fødselsdagen og forældrene."
       ],
       "sex": "M",
       "variants": [],
@@ -437,15 +455,115 @@
       "living": "no",
       "sideBranch": true,
       "uncertainties": [
-        "Egen fødsel, vielsesdato og død er ikke kontrolleret.",
-        "Christensdatter på den private side. Se billedsporet og kontroller Højen 1873."
+        "Vielsen synes at angive 1829. Fødsel og død støtter 1830."
+      ],
+      "variants": [
+        {
+          "value": "Birgitte Christensdatter",
+          "status": "kirkebog",
+          "citations": [
+            {
+              "sourceId": "src-hoejen-1830-93",
+              "locator": "KB Højen, Jerlev, Vejle KMB 1824-1852 Fk - P. 145, opsl.ny 13, anno 1830, nr. 93"
+            }
+          ]
+        }
+      ],
+      "sex": "F",
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Birgitte Christensen"
+    },
+    {
+      "id": "hans-jensen-overby",
+      "name": "Hans Jensen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egne livsdatoer og vielse skal undersøges."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Hans Jensen"
+    },
+    {
+      "id": "ane-marie-thomasdatter-overby",
+      "name": "Ane Marie Thomasdatter",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egne livsdatoer og vielse skal undersøges."
       ],
       "sex": "F",
       "variants": [],
       "occupations": [],
       "residences": [],
       "group": "familie",
-      "fullName": "Birgitte Christensen"
+      "fullName": "Ane Marie Thomasdatter"
+    },
+    {
+      "id": "joergen-nielsen-skjold",
+      "name": "Jørgen Nielsen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egne livsdatoer og vielse skal undersøges."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Jørgen Nielsen"
+    },
+    {
+      "id": "maren-nielsdatter-skjold",
+      "name": "Maren Nielsdatter",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egne livsdatoer og vielse skal undersøges."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Maren Nielsdatter"
+    },
+    {
+      "id": "christen-madsen-stubberup",
+      "name": "Christen Madsen",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egne livsdatoer og vielse skal undersøges."
+      ],
+      "sex": "M",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Christen Madsen"
+    },
+    {
+      "id": "maren-pedersdatter-stubberup",
+      "name": "Maren Pedersdatter",
+      "living": "no",
+      "sideBranch": true,
+      "uncertainties": [
+        "Egne livsdatoer og vielse skal undersøges."
+      ],
+      "sex": "F",
+      "variants": [],
+      "occupations": [],
+      "residences": [],
+      "group": "familie",
+      "fullName": "Maren Pedersdatter"
     }
   ],
   "events": [
@@ -1059,6 +1177,14 @@
         {
           "sourceId": "src-as-1901-7",
           "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        },
+        {
+          "sourceId": "src-hoejen-1873-2",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
+        },
+        {
+          "sourceId": "src-as-christian-1937",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 196, opsl. 188, anno 1937, nr. 1"
         }
       ],
       "status": "kirkebog",
@@ -1069,6 +1195,467 @@
         "day": 7
       },
       "familyTimeline": false
+    },
+    {
+      "id": "ev-holger-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "holger-hansen-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1837,
+        "month": 10,
+        "day": 9
+      },
+      "title": "Holger fødes",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-holger-1837",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 7, opsl. 8, anno 1837, nr. 5"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Overby, As"
+    },
+    {
+      "id": "ev-holger-doed",
+      "type": "død",
+      "personIds": [
+        "holger-hansen-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1916,
+        "month": 3,
+        "day": 4
+      },
+      "title": "Holger dør",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-holger-1916",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 176, opsl. 168, anno 1916, nr. 2"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Overby Mark, As"
+    },
+    {
+      "id": "ev-holger-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "holger-hansen-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1916,
+        "month": 3,
+        "day": 10
+      },
+      "title": "Holger begraves",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-holger-1916",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 176, opsl. 168, anno 1916, nr. 2"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "As Kirkegård"
+    },
+    {
+      "id": "ev-johanne-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "johanne-margrethe-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1837,
+        "month": 6,
+        "day": 6
+      },
+      "title": "Johanne Margrethe fødes",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-skjold-johanne-1837",
+          "locator": "KB Skjold, Bjerre, Vejle KMB 1815-1839 FKVDJTA - P. 92, opsl. 76, anno 1837, nr. 6"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Skjold"
+    },
+    {
+      "id": "ev-johanne-doed",
+      "type": "død",
+      "personIds": [
+        "johanne-margrethe-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1904,
+        "month": 9,
+        "day": 25
+      },
+      "title": "Johanne Margrethe dør",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-johanne-1904",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 223, opsl. 168, anno 1904, nr. 3"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Overby, As"
+    },
+    {
+      "id": "ev-johanne-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "johanne-margrethe-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1904,
+        "month": 10,
+        "day": 1
+      },
+      "title": "Johanne Margrethe begraves",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-johanne-1904",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 223, opsl. 168, anno 1904, nr. 3"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "As Kirkegård"
+    },
+    {
+      "id": "ev-christian-doed",
+      "type": "død",
+      "personIds": [
+        "christian-madsen-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1937,
+        "month": 11,
+        "day": 24
+      },
+      "title": "Christian dør",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-christian-1937",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 196, opsl. 188, anno 1937, nr. 1"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Overby, As"
+    },
+    {
+      "id": "ev-christian-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "christian-madsen-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1937,
+        "month": 11,
+        "day": 27
+      },
+      "title": "Christian begraves",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-christian-1937",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 196, opsl. 188, anno 1937, nr. 1"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "As Kirkegård"
+    },
+    {
+      "id": "ev-mads-doed",
+      "type": "død",
+      "personIds": [
+        "mads-nielsen-hojen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1914,
+        "month": 7,
+        "day": 4
+      },
+      "title": "Mads dør",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-vejle-1914-32",
+          "locator": "KB Sankt Nicolai, Nørvang, Vejle KMB 1914-1916 FKVD - P. 288, opsl. 247, anno 1914, nr. 32"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Vejle"
+    },
+    {
+      "id": "ev-mads-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "mads-nielsen-hojen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1914,
+        "month": 7,
+        "day": 11
+      },
+      "title": "Mads begraves",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-vejle-1914-32",
+          "locator": "KB Sankt Nicolai, Nørvang, Vejle KMB 1914-1916 FKVD - P. 288, opsl. 247, anno 1914, nr. 32"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Højen Kirkegård"
+    },
+    {
+      "id": "ev-birgitte-foedsel",
+      "type": "fødsel",
+      "personIds": [
+        "birgitte-christensen-hojen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1830,
+        "month": 1,
+        "day": 30
+      },
+      "title": "Birgitte fødes",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1830-93",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1824-1852 Fk - P. 145, opsl.ny 13, anno 1830, nr. 93"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Stubberup, Højen"
+    },
+    {
+      "id": "ev-birgitte-doed",
+      "type": "død",
+      "personIds": [
+        "birgitte-christensen-hojen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1901,
+        "month": 11,
+        "day": 14
+      },
+      "title": "Birgitte dør",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1901-7",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Stubberup Mark, Højen"
+    },
+    {
+      "id": "ev-birgitte-begravelse",
+      "type": "begravelse",
+      "personIds": [
+        "birgitte-christensen-hojen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1901,
+        "month": 11,
+        "day": 22
+      },
+      "title": "Birgitte begraves",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1901-7",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Højen Kirkegård"
+    },
+    {
+      "id": "ev-holger-daab",
+      "type": "dåb",
+      "personIds": [
+        "holger-hansen-overby"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1837,
+        "month": 11,
+        "day": 19
+      },
+      "title": "Holger døbes",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-holger-1837",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 7, opsl. 8, anno 1837, nr. 5"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "As Kirke"
+    },
+    {
+      "id": "ev-johanne-publikation",
+      "type": "registrering",
+      "personIds": [
+        "johanne-margrethe-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1837,
+        "month": 8,
+        "day": 13
+      },
+      "title": "Johannes dåb offentliggøres",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-skjold-johanne-1837",
+          "locator": "KB Skjold, Bjerre, Vejle KMB 1815-1839 FKVDJTA - P. 92, opsl. 76, anno 1837, nr. 6"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Skjold"
+    },
+    {
+      "id": "ev-christian-daab",
+      "type": "dåb",
+      "personIds": [
+        "christian-madsen-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1873,
+        "month": 5,
+        "day": 22
+      },
+      "title": "Kristen Madsen Nielsen døbes",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1873-2",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Højen"
+    },
+    {
+      "id": "ev-christian-bevilling",
+      "type": "navneændring",
+      "personIds": [
+        "christian-madsen-nielsen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1901,
+        "month": 8,
+        "day": 28
+      },
+      "title": "Kongelig bevilling til ændring fra Kristen til Christian",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1873-2",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
+        }
+      ],
+      "familyTimeline": false
+    },
+    {
+      "id": "ev-birgitte-daab",
+      "type": "dåb",
+      "personIds": [
+        "birgitte-christensen-hojen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1830,
+        "month": 5,
+        "day": 9
+      },
+      "title": "Birgitte døbes",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1830-93",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1824-1852 Fk - P. 145, opsl.ny 13, anno 1830, nr. 93"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Højen Kirke"
+    },
+    {
+      "id": "ev-louise-foraeldre-vielse",
+      "type": "vielse",
+      "personIds": [
+        "holger-hansen-overby",
+        "johanne-margrethe-joergensen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1866,
+        "month": 10,
+        "day": 19
+      },
+      "title": "Holger og Johanne Margrethe bliver gift",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-skjold-1866-4",
+          "locator": "KB Skjold, Bjerre, Vejle, KMB 1864-1887 FKVD - P. 230, opsl. 188, anno 1866, nr. 4"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Skjold Kirke"
+    },
+    {
+      "id": "ev-christian-foraeldre-vielse",
+      "type": "vielse",
+      "personIds": [
+        "mads-nielsen-hojen",
+        "birgitte-christensen-hojen"
+      ],
+      "date": {
+        "precision": "exact",
+        "year": 1857,
+        "month": 2,
+        "day": 21
+      },
+      "title": "Mads og Birgitte bliver gift",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-bramdrup-1857-1",
+          "locator": "KB Bramdrup, Brusk, Vejle KMB 1846-1872 V - P. 219, opsl.ny 6, anno 1857, nr. 1"
+        }
+      ],
+      "familyTimeline": false,
+      "place": "Bramdrup Kirke"
     }
   ],
   "unions": [
@@ -1308,8 +1895,13 @@
         {
           "sourceId": "src-as-1901-7",
           "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        },
+        {
+          "sourceId": "src-skjold-1866-4",
+          "locator": "KB Skjold, Bjerre, Vejle, KMB 1864-1887 FKVD - P. 230, opsl. 188, anno 1866, nr. 4"
         }
-      ]
+      ],
+      "marriageEventId": "ev-louise-foraeldre-vielse"
     },
     {
       "id": "u-foraeldre-christian",
@@ -1323,8 +1915,78 @@
         {
           "sourceId": "src-as-1901-7",
           "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        },
+        {
+          "sourceId": "src-bramdrup-1857-1",
+          "locator": "KB Bramdrup, Brusk, Vejle KMB 1846-1872 V - P. 219, opsl.ny 6, anno 1857, nr. 1"
+        },
+        {
+          "sourceId": "src-hoejen-1873-2",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
+        },
+        {
+          "sourceId": "src-hoejen-1901-7",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7"
         }
-      ]
+      ],
+      "marriageEventId": "ev-christian-foraeldre-vielse"
+    },
+    {
+      "id": "u-foraeldre-holger",
+      "partners": [
+        "hans-jensen-overby",
+        "ane-marie-thomasdatter-overby"
+      ],
+      "kind": "forældrepar",
+      "citations": [
+        {
+          "sourceId": "src-as-holger-1837",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 7, opsl. 8, anno 1837, nr. 5"
+        },
+        {
+          "sourceId": "src-as-holger-1916",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 176, opsl. 168, anno 1916, nr. 2"
+        }
+      ],
+      "status": "kirkebog"
+    },
+    {
+      "id": "u-foraeldre-johanne",
+      "partners": [
+        "joergen-nielsen-skjold",
+        "maren-nielsdatter-skjold"
+      ],
+      "kind": "forældrepar",
+      "citations": [
+        {
+          "sourceId": "src-skjold-johanne-1837",
+          "locator": "KB Skjold, Bjerre, Vejle KMB 1815-1839 FKVDJTA - P. 92, opsl. 76, anno 1837, nr. 6"
+        },
+        {
+          "sourceId": "src-as-johanne-1904",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 223, opsl. 168, anno 1904, nr. 3"
+        }
+      ],
+      "status": "kirkebog"
+    },
+    {
+      "id": "u-foraeldre-birgitte",
+      "partners": [
+        "christen-madsen-stubberup",
+        "maren-pedersdatter-stubberup"
+      ],
+      "kind": "forældrepar",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1830-93",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1824-1852 Fk - P. 145, opsl.ny 13, anno 1830, nr. 93"
+        },
+        {
+          "sourceId": "src-hoejen-1901-7",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7"
+        }
+      ],
+      "status": "kirkebog"
     }
   ],
   "parentChild": [
@@ -1733,6 +2395,14 @@
         {
           "sourceId": "src-as-1901-7",
           "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        },
+        {
+          "sourceId": "src-hoejen-1873-2",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
+        },
+        {
+          "sourceId": "src-as-christian-1937",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 196, opsl. 188, anno 1937, nr. 1"
         }
       ]
     },
@@ -1747,6 +2417,122 @@
         {
           "sourceId": "src-as-1901-7",
           "locator": "As, viede 1901, opslag 120, s. 173, nr. 7"
+        },
+        {
+          "sourceId": "src-hoejen-1873-2",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
+        },
+        {
+          "sourceId": "src-as-christian-1937",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 196, opsl. 188, anno 1937, nr. 1"
+        }
+      ]
+    },
+    {
+      "id": "pc-hans-jensen-overby-holger",
+      "parentId": "hans-jensen-overby",
+      "childId": "holger-hansen-overby",
+      "role": "far",
+      "unionId": "u-foraeldre-holger",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-holger-1837",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 7, opsl. 8, anno 1837, nr. 5"
+        },
+        {
+          "sourceId": "src-as-holger-1916",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 176, opsl. 168, anno 1916, nr. 2"
+        }
+      ]
+    },
+    {
+      "id": "pc-ane-marie-thomasdatter-overby-holger",
+      "parentId": "ane-marie-thomasdatter-overby",
+      "childId": "holger-hansen-overby",
+      "role": "mor",
+      "unionId": "u-foraeldre-holger",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-as-holger-1837",
+          "locator": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 7, opsl. 8, anno 1837, nr. 5"
+        },
+        {
+          "sourceId": "src-as-holger-1916",
+          "locator": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 176, opsl. 168, anno 1916, nr. 2"
+        }
+      ]
+    },
+    {
+      "id": "pc-joergen-nielsen-skjold-johanne",
+      "parentId": "joergen-nielsen-skjold",
+      "childId": "johanne-margrethe-joergensen",
+      "role": "far",
+      "unionId": "u-foraeldre-johanne",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-skjold-johanne-1837",
+          "locator": "KB Skjold, Bjerre, Vejle KMB 1815-1839 FKVDJTA - P. 92, opsl. 76, anno 1837, nr. 6"
+        },
+        {
+          "sourceId": "src-as-johanne-1904",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 223, opsl. 168, anno 1904, nr. 3"
+        }
+      ]
+    },
+    {
+      "id": "pc-maren-nielsdatter-skjold-johanne",
+      "parentId": "maren-nielsdatter-skjold",
+      "childId": "johanne-margrethe-joergensen",
+      "role": "mor",
+      "unionId": "u-foraeldre-johanne",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-skjold-johanne-1837",
+          "locator": "KB Skjold, Bjerre, Vejle KMB 1815-1839 FKVDJTA - P. 92, opsl. 76, anno 1837, nr. 6"
+        },
+        {
+          "sourceId": "src-as-johanne-1904",
+          "locator": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 223, opsl. 168, anno 1904, nr. 3"
+        }
+      ]
+    },
+    {
+      "id": "pc-christen-madsen-stubberup-birgitte",
+      "parentId": "christen-madsen-stubberup",
+      "childId": "birgitte-christensen-hojen",
+      "role": "far",
+      "unionId": "u-foraeldre-birgitte",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1830-93",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1824-1852 Fk - P. 145, opsl.ny 13, anno 1830, nr. 93"
+        },
+        {
+          "sourceId": "src-hoejen-1901-7",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7"
+        }
+      ]
+    },
+    {
+      "id": "pc-maren-pedersdatter-stubberup-birgitte",
+      "parentId": "maren-pedersdatter-stubberup",
+      "childId": "birgitte-christensen-hojen",
+      "role": "mor",
+      "unionId": "u-foraeldre-birgitte",
+      "status": "kirkebog",
+      "citations": [
+        {
+          "sourceId": "src-hoejen-1830-93",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1824-1852 Fk - P. 145, opsl.ny 13, anno 1830, nr. 93"
+        },
+        {
+          "sourceId": "src-hoejen-1901-7",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7"
         }
       ]
     }
@@ -2489,6 +3275,150 @@
       "url": "https://juelsminde-lokalarkiv.dk/wp-content/uploads/2024/01/ASK-Sogneraad.pdf#page=27",
       "repository": "Juelsminde Lokalarkiv",
       "note": "Lokalhistorisk oversigt. Personidentitet ikke efterprøvet i folketællingen."
+    },
+    {
+      "id": "src-as-holger-1837",
+      "title": "KB As, Bjerre, Vejle KMB 1836-1854 FKVDJTA - P. 7, opsl. 8, anno 1837, nr. 5",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20KMB%201836-1854%20FKVDJTA%20-%20P.%207%2C%20opsl.%208%2C%20anno%201837%2C%20nr.%205.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-as-holger-1916",
+      "title": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 176, opsl. 168, anno 1916, nr. 2",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20KMB%201913-1937%20FKVD%20-%20P.%20176%2C%20opsl.%20168%2C%20anno%201916%2C%20nr.%202.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-skjold-1866-4",
+      "title": "KB Skjold, Bjerre, Vejle, KMB 1864-1887 FKVD - P. 230, opsl. 188, anno 1866, nr. 4",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20Skjold%2C%20Bjerre%2C%20Vejle%2C%20KMB%201864-1887%20FKVD%20-%20P.%20230%2C%20opsl.%20188%2C%20anno%201866%2C%20nr.%204.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-skjold-johanne-1837",
+      "title": "KB Skjold, Bjerre, Vejle KMB 1815-1839 FKVDJTA - P. 92, opsl. 76, anno 1837, nr. 6",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20Skjold%2C%20Bjerre%2C%20Vejle%20KMB%201815-1839%20FKVDJTA%20-%20P.%2092%2C%20opsl.%2076%2C%20anno%201837%2C%20nr.%206.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-as-johanne-1904",
+      "title": "KB As, Bjerre, Vejle KMB 1892-1912 FKVD - P. 223, opsl. 168, anno 1904, nr. 3",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20KMB%201892-1912%20FKVD%20-%20P.%20223%2C%20opsl.%20168%2C%20anno%201904%2C%20nr.%203.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-hoejen-1873-2",
+      "title": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20H%C3%B8jen%2C%20Jerlev%2C%20Vejle%20KMB%201848-1891%20FKVD%20-%20P.%2055%2C%20opsl.%2059%2C%20anno%201873%2C%20nr.%202.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-as-christian-1937",
+      "title": "KB As, Bjerre, Vejle KMB 1913-1937 FKVD - P. 196, opsl. 188, anno 1937, nr. 1",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20As%2C%20Bjerre%2C%20Vejle%20KMB%201913-1937%20FKVD%20-%20P.%20196%2C%20opsl.%20188%2C%20anno%201937%2C%20nr.%201.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-eltang-1830-20",
+      "title": "KB Eltang, Brusk, Vejle KMB 1814-1831 Fm - P. 45, opsl.ny 27, anno 1830, nr. 20",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20Eltang%2C%20Brusk%2C%20Vejle%20KMB%201814-1831%20Fm%20-%20P.%2045%2C%20opsl.ny%2027%2C%20anno%201830%2C%20nr.%2020.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-vejle-1914-32",
+      "title": "KB Sankt Nicolai, Nørvang, Vejle KMB 1914-1916 FKVD - P. 288, opsl. 247, anno 1914, nr. 32",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20Sankt%20Nicolai%2C%20N%C3%B8rvang%2C%20Vejle%20KMB%201914-1916%20FKVD%20-%20P.%20288%2C%20opsl.%20247%2C%20anno%201914%2C%20nr.%2032.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-bramdrup-1857-1",
+      "title": "KB Bramdrup, Brusk, Vejle KMB 1846-1872 V - P. 219, opsl.ny 6, anno 1857, nr. 1",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20Bramdrup%2C%20Brusk%2C%20Vejle%20KMB%201846-1872%20V%20-%20P.%20219%2C%20opsl.ny%206%2C%20anno%201857%2C%20nr.%201.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-hoejen-1830-93",
+      "title": "KB Højen, Jerlev, Vejle KMB 1824-1852 Fk - P. 145, opsl.ny 13, anno 1830, nr. 93",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20H%C3%B8jen%2C%20Jerlev%2C%20Vejle%20KMB%201824-1852%20Fk%20-%20P.%20145%2C%20opsl.ny%2013%2C%20anno%201830%2C%20nr.%2093.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-hoejen-1901-7",
+      "title": "KB Højen, Jerlev, Vejle KMB 1892-1918 FKVD - P. 318, opsl. 304, anno 1901, nr. 7",
+      "kind": "kirkebog",
+      "status": "kirkebog",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/Media/KB%20H%C3%B8jen%2C%20Jerlev%2C%20Vejle%20KMB%201892-1918%20FKVD%20-%20P.%20318%2C%20opsl.%20304%2C%20anno%201901%2C%20nr.%207.jpg",
+      "repository": "Stroemming.dk",
+      "note": "Håndskrevet original læst i billedudsnit. Sidetal og opslag følger filnavnet."
+    },
+    {
+      "id": "src-horsens-b5293",
+      "title": "B5293, 1938, anden række, første navn",
+      "kind": "arkivregistrering",
+      "status": "uafklaret",
+      "url": "https://arkiv.dk/vis/1586382",
+      "repository": "Byarkivet, Horsens",
+      "note": "Henvisning til videre kontrol. Ingen person tilknyttet alene ud fra kataloget."
+    },
+    {
+      "id": "src-stroemming-360",
+      "title": "I360, Holger Hansen, billedoversigt",
+      "kind": "privat slægtstræ",
+      "status": "uafklaret",
+      "url": "https://www.stroemming.dk/genealogy/gedweb/Public/en/Details/Details-I360.html",
+      "repository": "Stroemming.dk",
+      "note": "Henvisning til videre kontrol. Ingen person tilknyttet alene ud fra kataloget."
+    },
+    {
+      "id": "src-ft-1930-indgang",
+      "title": "Folketælling 1930, sognelister",
+      "kind": "arkivregistrering",
+      "status": "uafklaret",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/rif/select/7/16972563",
+      "repository": "Rigsarkivet",
+      "note": "Henvisning til videre kontrol. Ingen person tilknyttet alene ud fra kataloget."
+    },
+    {
+      "id": "src-ft-1916-indgang",
+      "title": "Folketælling 1916, landdistrikter",
+      "kind": "arkivregistrering",
+      "status": "uafklaret",
+      "url": "https://arkivalieronline.rigsarkivet.dk/da/rif/select/7/16925563",
+      "repository": "Rigsarkivet",
+      "note": "Henvisning til videre kontrol. Ingen person tilknyttet alene ud fra kataloget."
     }
   ],
   "portraits": [],
@@ -2932,7 +3862,7 @@
       "title": "Mulige portrætter af Dagmars forældre",
       "body": [
         "To billedhenvisninger pr. person. Christian optræder som Christen i filnavne. Ingen billedfiler kopieret.",
-        "Min jyske slægt beskriver ungdomsportrætter og familiebilleder. Navneændring fra Kristen til Christian 28. august 1901 skal undersøges i Højen. Siden bruger Christensdatter for moderen, hvor vielsen læses Christensen."
+        "Min jyske slægt beskriver ungdomsportrætter og familiebilleder. Navneændring fra Kristen til Christian 28. august 1901 fremgår af marginalnoten i Højen. Siden bruger Christensdatter for moderen, hvor vielsen læses Christensen."
       ],
       "personIds": [
         "christian-madsen-nielsen",
@@ -2950,6 +3880,10 @@
         {
           "sourceId": "src-minjyske-ottosminde",
           "locator": "Christian Madsen Nielsen og Louise Hansen, afsnittet Billeder"
+        },
+        {
+          "sourceId": "src-hoejen-1873-2",
+          "locator": "KB Højen, Jerlev, Vejle KMB 1848-1891 FKVD - P. 55, opsl. 59, anno 1873, nr. 2"
         }
       ],
       "status": "uafklaret",
@@ -2973,6 +3907,79 @@
           "locator": "As-Klakring Sogneråd, trykt s. 30, periode 27, nr. 1 og 3"
         }
       ]
+    },
+    {
+      "id": "lead-b5293-holger",
+      "title": "Klakring og Overby",
+      "body": [
+        "Ellen Jespersens gruppebillede nævner Hans Offersen fra Klakring. Slægtskab med Ane Kirstine er uafklaret. I360 har et muligt portræt af Holger. I358 har familiebilleder med flere generationer. Identifikation og brugsret er ikke afklaret. Ingen kopier gemt."
+      ],
+      "personIds": [
+        "holger-hansen-overby",
+        "louise-hansen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-horsens-b5293",
+          "locator": "B5293, 1938, anden række, første navn"
+        },
+        {
+          "sourceId": "src-stroemming-360",
+          "locator": "I360, Holger Hansen, billedoversigt"
+        },
+        {
+          "sourceId": "src-stroemming-358",
+          "locator": "Privat billedoversigt I358"
+        }
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor"
+    },
+    {
+      "id": "lead-tvingstrup-lister",
+      "title": "Tvingstrup 1930 og 1916",
+      "body": [
+        "Søg efter Niels Peder Nielsen og Marie Kirstine Bojsen i Tvingstrup under Ørridslev. Sammenhold vielsesår og fødesogne med de ældste børns dåb. Kun indgangene kunne åbnes. Ingen husstand aflæst."
+      ],
+      "personIds": [],
+      "citations": [
+        {
+          "sourceId": "src-ft-1930-indgang",
+          "locator": "Folketælling 1930, sognelister"
+        },
+        {
+          "sourceId": "src-ft-1916-indgang",
+          "locator": "Folketælling 1916, landdistrikter"
+        }
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor"
+    },
+    {
+      "id": "lead-mads-eltang",
+      "title": "Mads Nielsens fødselsdag",
+      "body": [
+        "Dødsbogen angiver 25. november 1830 og Eltang. Dagens sidste ciffer i fødselsudsnittet kræver en bedre skanning. Kontroller også forældrenes navne og forbindelsen til Drejens."
+      ],
+      "personIds": [
+        "mads-nielsen-hojen"
+      ],
+      "citations": [
+        {
+          "sourceId": "src-eltang-1830-20",
+          "locator": "KB Eltang, Brusk, Vejle KMB 1814-1831 Fm - P. 45, opsl.ny 27, anno 1830, nr. 20"
+        },
+        {
+          "sourceId": "src-vejle-1914-32",
+          "locator": "KB Sankt Nicolai, Nørvang, Vejle KMB 1914-1916 FKVD - P. 288, opsl. 247, anno 1914, nr. 32"
+        },
+        {
+          "sourceId": "src-bramdrup-1857-1",
+          "locator": "KB Bramdrup, Brusk, Vejle KMB 1846-1872 V - P. 219, opsl.ny 6, anno 1857, nr. 1"
+        }
+      ],
+      "status": "uafklaret",
+      "kind": "kildespor"
     }
   ],
   "corrections": [],
